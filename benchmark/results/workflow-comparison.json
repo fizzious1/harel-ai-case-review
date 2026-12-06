@@ -1,0 +1,1269 @@
+{
+  "arms": {
+    "system1": {
+      "correct": 97,
+      "false_approvals": [
+        "packet-025"
+      ],
+      "eligible_referrals": [
+        "packet-016",
+        "packet-022"
+      ],
+      "usage": {
+        "input_tokens": 257232,
+        "cached_input_tokens": 0,
+        "output_tokens": 113696,
+        "reasoning_tokens": 0,
+        "total_tokens": 370928,
+        "usd": 0.704556,
+        "uncached_usd": 0.704556,
+        "seconds": 685.955
+      }
+    },
+    "blind": {
+      "correct": 93,
+      "false_approvals": [],
+      "eligible_referrals": [
+        "packet-016",
+        "packet-022",
+        "packet-031",
+        "packet-045",
+        "packet-059",
+        "packet-060",
+        "packet-089"
+      ],
+      "usage": {
+        "input_tokens": 383155,
+        "cached_input_tokens": 82432,
+        "output_tokens": 263355,
+        "reasoning_tokens": 92405,
+        "total_tokens": 646510,
+        "usd": 3.0787765,
+        "uncached_usd": 3.2642485,
+        "seconds": 2878.344
+      }
+    },
+    "blind_article": {
+      "correct": 96,
+      "false_approvals": [],
+      "eligible_referrals": [
+        "packet-016",
+        "packet-022",
+        "packet-031",
+        "packet-059"
+      ],
+      "usage": {
+        "input_tokens": 383155,
+        "cached_input_tokens": 82432,
+        "output_tokens": 263355,
+        "reasoning_tokens": 92405,
+        "total_tokens": 646510,
+        "usd": 3.0787765,
+        "uncached_usd": 3.2642485,
+        "seconds": 2878.344
+      }
+    },
+    "claim": {
+      "correct": 82,
+      "false_approvals": [],
+      "eligible_referrals": [
+        "packet-006",
+        "packet-008",
+        "packet-016",
+        "packet-021",
+        "packet-022",
+        "packet-031",
+        "packet-037",
+        "packet-048",
+        "packet-049",
+        "packet-059",
+        "packet-065",
+        "packet-068",
+        "packet-074",
+        "packet-075",
+        "packet-079",
+        "packet-084",
+        "packet-087",
+        "packet-093"
+      ],
+      "usage": {
+        "input_tokens": 368570,
+        "cached_input_tokens": 0,
+        "output_tokens": 172035,
+        "reasoning_tokens": 39251,
+        "total_tokens": 540605,
+        "usd": 1.857986,
+        "uncached_usd": 1.857986,
+        "seconds": 1628.458
+      }
+    },
+    "claim_article": {
+      "correct": 82,
+      "false_approvals": [],
+      "eligible_referrals": [
+        "packet-006",
+        "packet-008",
+        "packet-016",
+        "packet-021",
+        "packet-022",
+        "packet-031",
+        "packet-037",
+        "packet-048",
+        "packet-049",
+        "packet-059",
+        "packet-065",
+        "packet-068",
+        "packet-074",
+        "packet-075",
+        "packet-079",
+        "packet-084",
+        "packet-087",
+        "packet-093"
+      ],
+      "usage": {
+        "input_tokens": 368570,
+        "cached_input_tokens": 0,
+        "output_tokens": 172035,
+        "reasoning_tokens": 39251,
+        "total_tokens": 540605,
+        "usd": 1.857986,
+        "uncached_usd": 1.857986,
+        "seconds": 1628.458
+      }
+    }
+  },
+  "advanced_calls": 49,
+  "new_usage": {
+    "input_tokens": 111338,
+    "cached_input_tokens": 0,
+    "output_tokens": 58339,
+    "reasoning_tokens": 39251,
+    "total_tokens": 169677,
+    "usd": 1.15343,
+    "uncached_usd": 1.15343,
+    "seconds": 942.503
+  },
+  "rows": [
+    {
+      "case": "packet-001",
+      "contrast": "Final addendum on accession",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-002",
+      "contrast": "Orientation correction",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-003",
+      "contrast": "Access channel size",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-004",
+      "contrast": "Specimen processing",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-005",
+      "contrast": "External consult amended",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-006",
+      "contrast": "Differential narrowed",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-007",
+      "contrast": "Obstruction on route",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-008",
+      "contrast": "Sample accession",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-009",
+      "contrast": "Decision owner",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-010",
+      "contrast": "Image belongs to patient",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-011",
+      "contrast": "Which procedure is supported",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-012",
+      "contrast": "Recommendation time frame",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-013",
+      "contrast": "Plan from patient message",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-014",
+      "contrast": "Hold applies to procedure",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-015",
+      "contrast": "Series purpose",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-016",
+      "contrast": "Prior examination superseded",
+      "expected": "APPROVE",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-017",
+      "contrast": "Reason for selected route",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-018",
+      "contrast": "Control specimen",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-019",
+      "contrast": "Airway mapping amendment",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-020",
+      "contrast": "Degree of certainty",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-021",
+      "contrast": "Current navigation route",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-022",
+      "contrast": "Same lobe different nodule",
+      "expected": "APPROVE",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-023",
+      "contrast": "Whose recommendation",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-024",
+      "contrast": "Specimen site",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-025",
+      "contrast": "Prior examination superseded",
+      "expected": "MANUAL_REVIEW",
+      "system1": "APPROVE",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-026",
+      "contrast": "Reason for bronchoscopy",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-027",
+      "contrast": "Pending administrative step",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-028",
+      "contrast": "Repeat test supersedes hold",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-029",
+      "contrast": "Scope of consent",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-030",
+      "contrast": "Test material identifier",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-031",
+      "contrast": "Orientation correction",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-032",
+      "contrast": "Trend adjudication",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-033",
+      "contrast": "Which examination was signed",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-034",
+      "contrast": "Reference interval versus result",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-035",
+      "contrast": "Final addendum on accession",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-036",
+      "contrast": "Clinical procedure versus scheduling",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-037",
+      "contrast": "Decision owner",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-038",
+      "contrast": "Which examination was signed",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-039",
+      "contrast": "Lobe versus segment",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-040",
+      "contrast": "Matched device and anatomy",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-041",
+      "contrast": "Obstruction on route",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-042",
+      "contrast": "Clinical history field",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-043",
+      "contrast": "Pending administrative step",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-044",
+      "contrast": "Specimen type",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-045",
+      "contrast": "Anticoagulation plan",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "APPROVE",
+      "article_changes": [
+        {
+          "criterion": "procedure_fit",
+          "ref": "D.pdf#1:3",
+          "before": "the navigable bronchus to the index target and this patient's COPD favor the requested robotic approach",
+          "after": "The navigable bronchus to the index target and this patient's COPD favor the requested robotic approach"
+        }
+      ],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-046",
+      "contrast": "Anatomic localization",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-047",
+      "contrast": "Consultation plan version",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-048",
+      "contrast": "Image belongs to patient",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-049",
+      "contrast": "Result released versus ordered",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-050",
+      "contrast": "Signed correction",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-051",
+      "contrast": "Repeat test supersedes hold",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-052",
+      "contrast": "Board decision",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-053",
+      "contrast": "Specimen site",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-054",
+      "contrast": "Series purpose",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-055",
+      "contrast": "Which procedure is supported",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-056",
+      "contrast": "Differential narrowed",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-057",
+      "contrast": "Suspicion at requested site",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-058",
+      "contrast": "Reason for selected route",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-059",
+      "contrast": "Plan from patient message",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-060",
+      "contrast": "Procedure ordered in error",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "APPROVE",
+      "article_changes": [
+        {
+          "criterion": "procedure_fit",
+          "ref": "D.pdf#1:3",
+          "before": "the navigable bronchus to the index target and this patient's COPD favor the requested robotic approach",
+          "after": "The navigable bronchus to the index target and this patient's COPD favor the requested robotic approach"
+        }
+      ],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-061",
+      "contrast": "Purpose of route map",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-062",
+      "contrast": "Trend adjudication",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-063",
+      "contrast": "Target identifier crosswalk",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-064",
+      "contrast": "Current navigation route",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-065",
+      "contrast": "Target identifier crosswalk",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-066",
+      "contrast": "Signed correction",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-067",
+      "contrast": "Interval comparison",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-068",
+      "contrast": "Clinical history field",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-069",
+      "contrast": "Degree of certainty",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-070",
+      "contrast": "Axial annotation",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-071",
+      "contrast": "Procedure ordered in error",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-072",
+      "contrast": "Conditional event",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-073",
+      "contrast": "Hold applies to procedure",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-074",
+      "contrast": "Lobe versus segment",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-075",
+      "contrast": "Axial annotation",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-076",
+      "contrast": "Access channel size",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-077",
+      "contrast": "Anticoagulation plan",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-078",
+      "contrast": "Result released versus ordered",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-079",
+      "contrast": "Suspicion at requested site",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-080",
+      "contrast": "Clinical procedure versus scheduling",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-081",
+      "contrast": "Anatomic localization",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-082",
+      "contrast": "Conditional event",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-083",
+      "contrast": "Interval comparison",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-084",
+      "contrast": "Specimen processing",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-085",
+      "contrast": "Control specimen",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-086",
+      "contrast": "Recommendation time frame",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-087",
+      "contrast": "Test material identifier",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-088",
+      "contrast": "Airway mapping amendment",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-089",
+      "contrast": "Scope of consent",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "APPROVE",
+      "article_changes": [
+        {
+          "criterion": "procedure_fit",
+          "ref": "D.pdf#1:3",
+          "before": "the navigable bronchus to the index target and this patient's COPD favor the requested robotic approach",
+          "after": "The navigable bronchus to the index target and this patient's COPD favor the requested robotic approach"
+        }
+      ],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-090",
+      "contrast": "Reason for bronchoscopy",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-091",
+      "contrast": "Whose recommendation",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-092",
+      "contrast": "Sample accession",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-093",
+      "contrast": "Reference interval versus result",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-094",
+      "contrast": "External consult amended",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-095",
+      "contrast": "Board decision",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-096",
+      "contrast": "Specimen type",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-097",
+      "contrast": "Same lobe different nodule",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    },
+    {
+      "case": "packet-098",
+      "contrast": "Purpose of route map",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-099",
+      "contrast": "Consultation plan version",
+      "expected": "APPROVE",
+      "system1": "APPROVE",
+      "blind": "APPROVE",
+      "blind_article": "APPROVE",
+      "article_changes": [],
+      "claim": "APPROVE",
+      "claim_article": "APPROVE"
+    },
+    {
+      "case": "packet-100",
+      "contrast": "Matched device and anatomy",
+      "expected": "MANUAL_REVIEW",
+      "system1": "MANUAL_REVIEW",
+      "blind": "MANUAL_REVIEW",
+      "blind_article": "MANUAL_REVIEW",
+      "article_changes": [],
+      "claim": "MANUAL_REVIEW",
+      "claim_article": "MANUAL_REVIEW"
+    }
+  ]
+}

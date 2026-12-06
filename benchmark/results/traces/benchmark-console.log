@@ -1,0 +1,1806 @@
+[packet-004] 001 packet_started
+[packet-005] 001 packet_started
+[packet-002] 001 packet_started
+[packet-008] 001 packet_started
+[packet-003] 001 packet_started[packet-006] 001 packet_started[packet-001] 001 packet_started
+[packet-007] 001 packet_started
+
+
+[packet-007] 002 input_fingerprint
+[packet-004] 002 input_fingerprint
+[packet-003] 002 input_fingerprint
+[packet-002] 002 input_fingerprint
+[packet-005] 002 input_fingerprint
+[packet-006] 002 input_fingerprint
+[packet-008] 002 input_fingerprint
+[packet-001] 002 input_fingerprint
+[packet-003] 003 intake
+[packet-007] 003 intake[packet-004] 003 intake
+
+[packet-002] 003 intake
+[packet-008] 003 intake
+[packet-005] 003 intake
+[packet-003] 004 source_index[packet-008] 004 source_index[packet-004] 004 source_index
+
+
+[packet-002] 004 source_index[packet-007] 004 source_index[packet-005] 004 source_index
+
+
+[packet-001] 003 intake
+[packet-006] 003 intake
+[packet-001] 004 source_index
+[packet-006] 004 source_index
+[packet-005] 005 api_request
+[packet-006] 005 api_request
+[packet-004] 005 api_request
+[packet-003] 005 api_request
+[packet-008] 005 api_request
+[packet-007] 005 api_request
+[packet-002] 005 api_request
+[packet-001] 005 api_request
+[packet-006] 006 api_response
+[packet-006] 007 api_result
+packet-006/first: 7.0s, USD 0.00116
+[packet-006] 008 reader_check
+[packet-006] 009 routing
+[packet-006] 010 api_request
+[packet-007] 006 api_response
+[packet-007] 007 api_result
+packet-007/first: 8.1s, USD 0.00084
+[packet-007] 008 reader_check
+[packet-007] 009 routing
+[packet-007] 010 api_request
+[packet-005] 006 api_response
+[packet-005] 007 api_result
+packet-005/first: 8.4s, USD 0.00081
+[packet-005] 008 reader_check
+[packet-005] 009 routing
+[packet-005] 010 api_request
+[packet-001] 006 api_response
+[packet-001] 007 api_result
+packet-001/first: 8.6s, USD 0.00131
+[packet-001] 008 reader_check
+[packet-001] 009 routing
+[packet-001] 010 api_request
+[packet-008] 006 api_response
+[packet-008] 007 api_result
+packet-008/first: 9.0s, USD 0.00097
+[packet-008] 008 reader_check
+[packet-008] 009 routing
+[packet-008] 010 api_request
+[packet-004] 006 api_response
+[packet-004] 007 api_result
+packet-004/first: 9.4s, USD 0.00139
+[packet-004] 008 reader_check
+[packet-004] 009 routing
+[packet-004] 010 decision
+[packet-004] 011 decision
+[packet-004] 012 packet_completed
+packet-004 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-004/system1/report.html
+packet-004 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-004/hybrid/report.html
+[packet-009] 001 packet_started
+[packet-009] 002 input_fingerprint
+[packet-009] 003 intake
+[packet-009] 004 source_index
+[packet-009] 005 api_request
+[packet-003] 006 api_response
+[packet-003] 007 api_result
+packet-003/first: 9.8s, USD 0.00100
+[packet-003] 008 reader_check
+[packet-003] 009 routing
+[packet-003] 010 api_request
+[packet-002] 006 api_response
+[packet-002] 007 api_result
+packet-002/first: 12.5s, USD 0.00122
+[packet-002] 008 reader_check
+[packet-002] 009 routing
+[packet-002] 010 decision
+[packet-002] 011 decision
+[packet-002] 012 packet_completed
+packet-002 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-002/system1/report.html
+packet-002 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-002/hybrid/report.html
+[packet-010] 001 packet_started
+[packet-010] 002 input_fingerprint
+[packet-010] 003 intake
+[packet-010] 004 source_index
+[packet-010] 005 api_request
+[packet-009] 006 api_response
+[packet-009] 007 api_result
+packet-009/first: 8.2s, USD 0.00086
+[packet-009] 008 reader_check
+[packet-009] 009 routing
+[packet-009] 010 decision
+[packet-009] 011 decision
+[packet-009] 012 packet_completed
+packet-009 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-009/system1/report.html
+packet-009 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-009/hybrid/report.html
+[packet-011] 001 packet_started
+[packet-011] 002 input_fingerprint
+[packet-011] 003 intake
+[packet-011] 004 source_index
+[packet-011] 005 api_request
+[packet-010] 006 api_response
+[packet-010] 007 api_result
+packet-010/first: 9.7s, USD 0.00092
+[packet-010] 008 reader_check
+[packet-010] 009 routing
+[packet-010] 010 decision
+[packet-010] 011 decision
+[packet-010] 012 packet_completed
+packet-010 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-010/system1/report.html
+packet-010 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-010/hybrid/report.html
+[packet-012] 001 packet_started
+[packet-012] 002 input_fingerprint
+[packet-012] 003 intake
+[packet-012] 004 source_index
+[packet-012] 005 api_request
+[packet-011] 006 api_response
+[packet-011] 007 api_result
+packet-011/first: 10.4s, USD 0.00106
+[packet-011] 008 reader_check
+[packet-011] 009 routing
+[packet-011] 010 api_request
+[packet-007] 011 api_response
+[packet-007] 012 api_result
+packet-007/blind-review: 24.0s, USD 0.02898
+[packet-007] 013 reader_check
+[packet-007] 014 reader_comparison
+[packet-007] 015 decision
+[packet-007] 016 decision
+[packet-007] 017 packet_completed
+packet-007 · system1 · APPROVE · ../benchmark-run/packet-007/system1/report.html
+packet-007 · hybrid · APPROVE · ../benchmark-run/packet-007/hybrid/report.html
+[packet-013] 001 packet_started
+[packet-013] 002 input_fingerprint
+[packet-013] 003 intake
+[packet-013] 004 source_index
+[packet-013] 005 api_request
+[packet-005] 011 api_response
+[packet-005] 012 api_result
+packet-005/blind-review: 24.0s, USD 0.02189
+[packet-005] 013 reader_check
+[packet-005] 014 reader_comparison
+[packet-005] 015 decision
+[packet-005] 016 decision
+[packet-005] 017 packet_completed
+packet-005 · system1 · APPROVE · ../benchmark-run/packet-005/system1/report.html
+packet-005 · hybrid · APPROVE · ../benchmark-run/packet-005/hybrid/report.html
+[packet-014] 001 packet_started
+[packet-014] 002 input_fingerprint
+[packet-014] 003 intake
+[packet-014] 004 source_index
+[packet-014] 005 api_request
+[packet-012] 006 api_response
+[packet-012] 007 api_result
+packet-012/first: 10.6s, USD 0.00105
+[packet-012] 008 reader_check
+[packet-012] 009 routing
+[packet-012] 010 decision
+[packet-012] 011 decision
+[packet-012] 012 packet_completed
+packet-012 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-012/system1/report.html
+packet-012 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-012/hybrid/report.html
+[packet-015] 001 packet_started
+[packet-015] 002 input_fingerprint
+[packet-015] 003 intake
+[packet-015] 004 source_index
+[packet-015] 005 api_request
+[packet-003] 011 api_response
+[packet-003] 012 api_result
+packet-003/blind-review: 25.5s, USD 0.02264
+[packet-003] 013 reader_check
+[packet-003] 014 reader_comparison
+[packet-003] 015 decision
+[packet-003] 016 decision
+[packet-003] 017 packet_completed
+packet-003 · system1 · APPROVE · ../benchmark-run/packet-003/system1/report.html
+packet-003 · hybrid · APPROVE · ../benchmark-run/packet-003/hybrid/report.html
+[packet-016] 001 packet_started
+[packet-016] 002 input_fingerprint
+[packet-016] 003 intake
+[packet-016] 004 source_index
+[packet-016] 005 api_request
+[packet-008] 011 api_response
+[packet-008] 012 api_result
+packet-008/blind-review: 27.3s, USD 0.02300
+[packet-008] 013 reader_check
+[packet-008] 014 reader_comparison
+[packet-008] 015 decision
+[packet-008] 016 decision
+[packet-008] 017 packet_completed
+packet-008 · system1 · APPROVE · ../benchmark-run/packet-008/system1/report.html
+packet-008 · hybrid · APPROVE · ../benchmark-run/packet-008/hybrid/report.html
+[packet-017] 001 packet_started
+[packet-017] 002 input_fingerprint
+[packet-017] 003 intake
+[packet-017] 004 source_index
+[packet-017] 005 api_request
+[packet-001] 011 api_response
+[packet-001] 012 api_result
+packet-001/blind-review: 28.3s, USD 0.02175
+[packet-001] 013 reader_check
+[packet-001] 014 reader_comparison
+[packet-001] 015 decision
+[packet-001] 016 decision
+[packet-001] 017 packet_completed
+packet-001 · system1 · APPROVE · ../benchmark-run/packet-001/system1/report.html
+packet-001 · hybrid · APPROVE · ../benchmark-run/packet-001/hybrid/report.html
+[packet-018] 001 packet_started
+[packet-018] 002 input_fingerprint
+[packet-018] 003 intake
+[packet-018] 004 source_index
+[packet-018] 005 api_request
+[packet-006] 011 api_response
+[packet-006] 012 api_result
+packet-006/blind-review: 31.6s, USD 0.03103
+[packet-006] 013 reader_check
+[packet-006] 014 reader_comparison
+[packet-006] 015 decision
+[packet-006] 016 decision
+[packet-006] 017 packet_completed
+packet-006 · system1 · APPROVE · ../benchmark-run/packet-006/system1/report.html
+packet-006 · hybrid · APPROVE · ../benchmark-run/packet-006/hybrid/report.html
+[packet-019] 001 packet_started
+[packet-019] 002 input_fingerprint
+[packet-019] 003 intake
+[packet-019] 004 source_index
+[packet-019] 005 api_request
+[packet-013] 006 api_response
+[packet-013] 007 api_result
+packet-013/first: 7.5s, USD 0.00081
+[packet-013] 008 reader_check
+[packet-013] 009 routing
+[packet-013] 010 decision
+[packet-013] 011 decision
+[packet-013] 012 packet_completed
+packet-013 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-013/system1/report.html
+packet-013 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-013/hybrid/report.html
+[packet-020] 001 packet_started
+[packet-020] 002 input_fingerprint
+[packet-020] 003 intake
+[packet-020] 004 source_index
+[packet-020] 005 api_request
+[packet-015] 006 api_response
+[packet-015] 007 api_result
+packet-015/first: 9.0s, USD 0.00096
+[packet-015] 008 reader_check
+[packet-015] 009 routing
+[packet-015] 010 api_request
+[packet-014] 006 api_response
+[packet-014] 007 api_result
+packet-014/first: 9.9s, USD 0.00103
+[packet-014] 008 reader_check
+[packet-014] 009 routing
+[packet-014] 010 api_request
+[packet-016] 006 api_response
+[packet-016] 007 api_result
+packet-016/first: 7.4s, USD 0.00079
+[packet-016] 008 reader_check
+[packet-016] 009 routing
+[packet-016] 010 api_request
+[packet-017] 006 api_response
+[packet-017] 007 api_result
+packet-017/first: 8.6s, USD 0.00094
+[packet-017] 008 reader_check
+[packet-017] 009 routing
+[packet-017] 010 api_request
+[packet-018] 006 api_response
+[packet-018] 007 api_result
+packet-018/first: 9.6s, USD 0.00103
+[packet-018] 008 reader_check
+[packet-018] 009 routing
+[packet-018] 010 decision
+[packet-018] 011 decision
+[packet-018] 012 packet_completed
+packet-018 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-018/system1/report.html
+packet-018 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-018/hybrid/report.html
+[packet-021] 001 packet_started
+[packet-021] 002 input_fingerprint
+[packet-021] 003 intake
+[packet-021] 004 source_index
+[packet-021] 005 api_request
+[packet-019] 006 api_response
+[packet-019] 007 api_result
+packet-019/first: 11.0s, USD 0.00115
+[packet-019] 008 reader_check
+[packet-019] 009 routing
+[packet-019] 010 decision
+[packet-019] 011 decision
+[packet-019] 012 packet_completed
+packet-019 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-019/system1/report.html
+packet-019 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-019/hybrid/report.html
+[packet-022] 001 packet_started
+[packet-022] 002 input_fingerprint
+[packet-022] 003 intake
+[packet-022] 004 source_index
+[packet-022] 005 api_request
+[packet-020] 006 api_response
+[packet-020] 007 api_result
+packet-020/first: 11.5s, USD 0.00100
+[packet-020] 008 reader_check
+[packet-020] 009 routing
+[packet-020] 010 decision
+[packet-020] 011 decision
+[packet-020] 012 packet_completed
+packet-020 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-020/system1/report.html
+packet-020 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-020/hybrid/report.html
+[packet-023] 001 packet_started
+[packet-023] 002 input_fingerprint
+[packet-023] 003 intake
+[packet-023] 004 source_index
+[packet-023] 005 api_request
+[packet-011] 011 api_response
+[packet-011] 012 api_result
+packet-011/blind-review: 24.4s, USD 0.02182
+[packet-011] 013 reader_check
+[packet-011] 014 reader_comparison
+[packet-011] 015 decision
+[packet-011] 016 decision
+[packet-011] 017 packet_completed
+packet-011 · system1 · APPROVE · ../benchmark-run/packet-011/system1/report.html
+packet-011 · hybrid · APPROVE · ../benchmark-run/packet-011/hybrid/report.html
+[packet-024] 001 packet_started
+[packet-024] 002 input_fingerprint
+[packet-024] 003 intake
+[packet-024] 004 source_index
+[packet-024] 005 api_request
+[packet-021] 006 api_response
+[packet-021] 007 api_result
+packet-021/first: 9.5s, USD 0.00100
+[packet-021] 008 reader_check
+[packet-021] 009 routing
+[packet-021] 010 api_request
+[packet-022] 006 api_response
+[packet-022] 007 api_result
+packet-022/first: 7.7s, USD 0.00079
+[packet-022] 008 reader_check
+[packet-022] 009 routing
+[packet-022] 010 api_request
+[packet-023] 006 api_response
+[packet-023] 007 api_result
+packet-023/first: 7.8s, USD 0.00080
+[packet-023] 008 reader_check
+[packet-023] 009 routing
+[packet-023] 010 api_request
+[packet-024] 006 api_response
+[packet-024] 007 api_result
+packet-024/first: 11.8s, USD 0.00118
+[packet-024] 008 reader_check
+[packet-024] 009 routing
+[packet-024] 010 decision
+[packet-024] 011 decision
+[packet-024] 012 packet_completed
+packet-024 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-024/system1/report.html
+packet-024 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-024/hybrid/report.html
+[packet-025] 001 packet_started
+[packet-025] 002 input_fingerprint
+[packet-025] 003 intake
+[packet-025] 004 source_index
+[packet-025] 005 api_request
+[packet-016] 011 api_response
+[packet-016] 012 api_result
+packet-016/blind-review: 25.7s, USD 0.02173
+[packet-016] 013 reader_check
+[packet-016] 014 reader_comparison
+[packet-016] 015 decision
+[packet-016] 016 decision
+[packet-016] 017 packet_completed
+packet-016 · system1 · APPROVE · ../benchmark-run/packet-016/system1/report.html
+packet-016 · hybrid · APPROVE · ../benchmark-run/packet-016/hybrid/report.html
+[packet-026] 001 packet_started
+[packet-026] 002 input_fingerprint
+[packet-026] 003 intake
+[packet-026] 004 source_index
+[packet-026] 005 api_request
+[packet-015] 011 api_response
+[packet-015] 012 api_result
+packet-015/blind-review: 28.2s, USD 0.02177
+[packet-015] 013 reader_check
+[packet-015] 014 reader_comparison
+[packet-015] 015 decision
+[packet-015] 016 decision
+[packet-015] 017 packet_completed
+packet-015 · system1 · APPROVE · ../benchmark-run/packet-015/system1/report.html
+packet-015 · hybrid · APPROVE · ../benchmark-run/packet-015/hybrid/report.html
+[packet-027] 001 packet_started
+[packet-027] 002 input_fingerprint
+[packet-027] 003 intake
+[packet-027] 004 source_index
+[packet-027] 005 api_request
+[packet-014] 011 api_response
+[packet-014] 012 api_result
+packet-014/blind-review: 28.3s, USD 0.02159
+[packet-014] 013 reader_check
+[packet-014] 014 reader_comparison
+[packet-014] 015 decision
+[packet-014] 016 decision
+[packet-014] 017 packet_completed
+packet-014 · system1 · APPROVE · ../benchmark-run/packet-014/system1/report.html
+packet-014 · hybrid · APPROVE · ../benchmark-run/packet-014/hybrid/report.html
+[packet-028] 001 packet_started
+[packet-028] 002 input_fingerprint
+[packet-028] 003 intake
+[packet-028] 004 source_index
+[packet-028] 005 api_request
+[packet-025] 006 api_response
+[packet-025] 007 api_result
+packet-025/first: 10.8s, USD 0.00116
+[packet-025] 008 reader_check
+[packet-025] 009 routing
+[packet-025] 010 decision
+[packet-025] 011 decision
+[packet-025] 012 packet_completed
+packet-025 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-025/system1/report.html
+packet-025 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-025/hybrid/report.html
+[packet-029] 001 packet_started
+[packet-029] 002 input_fingerprint
+[packet-029] 003 intake
+[packet-029] 004 source_index
+[packet-029] 005 api_request
+[packet-017] 011 api_response
+[packet-017] 012 api_result
+packet-017/blind-review: 30.3s, USD 0.02302
+[packet-017] 013 reader_check
+[packet-017] 014 reader_comparison
+[packet-017] 015 decision
+[packet-017] 016 decision
+[packet-017] 017 packet_completed
+packet-017 · system1 · APPROVE · ../benchmark-run/packet-017/system1/report.html
+packet-017 · hybrid · APPROVE · ../benchmark-run/packet-017/hybrid/report.html
+[packet-030] 001 packet_started
+[packet-030] 002 input_fingerprint
+[packet-030] 003 intake
+[packet-030] 004 source_index
+[packet-030] 005 api_request
+[packet-026] 006 api_response
+[packet-026] 007 api_result
+packet-026/first: 8.0s, USD 0.00083
+[packet-026] 008 reader_check
+[packet-026] 009 routing
+[packet-026] 010 api_request
+[packet-027] 006 api_response
+[packet-027] 007 api_result
+packet-027/first: 7.4s, USD 0.00080
+[packet-027] 008 reader_check
+[packet-027] 009 routing
+[packet-027] 010 api_request
+[packet-028] 006 api_response
+[packet-028] 007 api_result
+packet-028/first: 8.4s, USD 0.00081
+[packet-028] 008 reader_check
+[packet-028] 009 routing
+[packet-028] 010 api_request
+[packet-030] 006 api_response
+[packet-030] 007 api_result
+packet-030/first: 8.1s, USD 0.00085
+[packet-030] 008 reader_check
+[packet-030] 009 routing
+[packet-030] 010 decision
+[packet-030] 011 decision
+[packet-030] 012 packet_completed
+packet-030 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-030/system1/report.html
+packet-030 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-030/hybrid/report.html
+[packet-031] 001 packet_started
+[packet-031] 002 input_fingerprint
+[packet-031] 003 intake
+[packet-031] 004 source_index
+[packet-031] 005 api_request
+[packet-029] 006 api_response
+[packet-029] 007 api_result
+packet-029/first: 10.3s, USD 0.00109
+[packet-029] 008 reader_check
+[packet-029] 009 routing
+[packet-029] 010 decision
+[packet-029] 011 decision
+[packet-029] 012 packet_completed
+packet-029 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-029/system1/report.html
+packet-029 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-029/hybrid/report.html
+[packet-032] 001 packet_started
+[packet-032] 002 input_fingerprint
+[packet-032] 003 intake
+[packet-032] 004 source_index
+[packet-032] 005 api_request
+[packet-022] 011 api_response
+[packet-022] 012 api_result
+packet-022/blind-review: 30.8s, USD 0.02301
+[packet-022] 013 reader_check
+[packet-022] 014 reader_comparison
+[packet-022] 015 decision
+[packet-022] 016 decision
+[packet-022] 017 packet_completed
+packet-022 · system1 · APPROVE · ../benchmark-run/packet-022/system1/report.html
+packet-022 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-022/hybrid/report.html
+[packet-033] 001 packet_started
+[packet-033] 002 input_fingerprint
+[packet-033] 003 intake
+[packet-033] 004 source_index
+[packet-033] 005 api_request
+[packet-023] 011 api_response
+[packet-023] 012 api_result
+packet-023/blind-review: 30.0s, USD 0.02230
+[packet-023] 013 reader_check
+[packet-023] 014 reader_comparison
+[packet-023] 015 decision
+[packet-023] 016 decision
+[packet-023] 017 packet_completed
+packet-023 · system1 · APPROVE · ../benchmark-run/packet-023/system1/report.html
+packet-023 · hybrid · APPROVE · ../benchmark-run/packet-023/hybrid/report.html
+[packet-034] 001 packet_started
+[packet-034] 002 input_fingerprint
+[packet-034] 003 intake
+[packet-034] 004 source_index
+[packet-034] 005 api_request
+[packet-031] 006 api_response
+[packet-031] 007 api_result
+packet-031/first: 8.3s, USD 0.00082
+[packet-031] 008 reader_check
+[packet-031] 009 routing
+[packet-031] 010 api_request
+[packet-021] 011 api_response
+[packet-021] 012 api_result
+packet-021/blind-review: 37.5s, USD 0.02510
+[packet-021] 013 reader_check
+[packet-021] 014 reader_comparison
+[packet-021] 015 decision
+[packet-021] 016 decision
+[packet-021] 017 packet_completed
+packet-021 · system1 · APPROVE · ../benchmark-run/packet-021/system1/report.html
+packet-021 · hybrid · APPROVE · ../benchmark-run/packet-021/hybrid/report.html
+[packet-035] 001 packet_started
+[packet-035] 002 input_fingerprint
+[packet-035] 003 intake
+[packet-035] 004 source_index
+[packet-035] 005 api_request
+[packet-032] 006 api_response
+[packet-032] 007 api_result
+packet-032/first: 9.3s, USD 0.00097
+[packet-032] 008 reader_check
+[packet-032] 009 routing
+[packet-032] 010 api_request
+[packet-034] 006 api_response
+[packet-034] 007 api_result
+packet-034/first: 8.1s, USD 0.00082
+[packet-034] 008 reader_check
+[packet-034] 009 routing
+[packet-034] 010 decision
+[packet-034] 011 decision
+[packet-034] 012 packet_completed
+packet-034 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-034/system1/report.html
+packet-034 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-034/hybrid/report.html
+[packet-036] 001 packet_started
+[packet-036] 002 input_fingerprint
+[packet-036] 003 intake
+[packet-036] 004 source_index
+[packet-036] 005 api_request
+[packet-033] 006 api_response
+[packet-033] 007 api_result
+packet-033/first: 10.0s, USD 0.00105
+[packet-033] 008 reader_check
+[packet-033] 009 routing
+[packet-033] 010 api_request
+[packet-027] 011 api_response
+[packet-027] 012 api_result
+packet-027/blind-review: 25.3s, USD 0.02225
+[packet-027] 013 reader_check
+[packet-027] 014 reader_comparison
+[packet-027] 015 decision
+[packet-027] 016 decision
+[packet-027] 017 packet_completed
+packet-027 · system1 · APPROVE · ../benchmark-run/packet-027/system1/report.html
+packet-027 · hybrid · APPROVE · ../benchmark-run/packet-027/hybrid/report.html
+[packet-037] 001 packet_started
+[packet-037] 002 input_fingerprint
+[packet-037] 003 intake
+[packet-037] 004 source_index
+[packet-037] 005 api_request
+[packet-035] 006 api_response
+[packet-035] 007 api_result
+packet-035/first: 9.5s, USD 0.00106
+[packet-035] 008 reader_check
+[packet-035] 009 routing
+[packet-035] 010 decision
+[packet-035] 011 decision
+[packet-035] 012 packet_completed
+packet-035 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-035/system1/report.html
+packet-035 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-035/hybrid/report.html
+[packet-038] 001 packet_started
+[packet-038] 002 input_fingerprint
+[packet-038] 003 intake
+[packet-038] 004 source_index
+[packet-038] 005 api_request
+[packet-026] 011 api_response
+[packet-026] 012 api_result
+packet-026/blind-review: 26.9s, USD 0.02198
+[packet-026] 013 reader_check
+[packet-026] 014 reader_comparison
+[packet-026] 015 decision
+[packet-026] 016 decision
+[packet-026] 017 packet_completed
+packet-026 · system1 · APPROVE · ../benchmark-run/packet-026/system1/report.html
+packet-026 · hybrid · APPROVE · ../benchmark-run/packet-026/hybrid/report.html
+[packet-039] 001 packet_started
+[packet-039] 002 input_fingerprint
+[packet-039] 003 intake
+[packet-039] 004 source_index
+[packet-039] 005 api_request
+[packet-028] 011 api_response
+[packet-028] 012 api_result
+packet-028/blind-review: 25.2s, USD 0.02189
+[packet-028] 013 reader_check
+[packet-028] 014 reader_comparison
+[packet-028] 015 decision
+[packet-028] 016 decision
+[packet-028] 017 packet_completed
+packet-028 · system1 · APPROVE · ../benchmark-run/packet-028/system1/report.html
+packet-028 · hybrid · APPROVE · ../benchmark-run/packet-028/hybrid/report.html
+[packet-040] 001 packet_started
+[packet-040] 002 input_fingerprint
+[packet-040] 003 intake
+[packet-040] 004 source_index
+[packet-040] 005 api_request
+[packet-036] 006 api_response
+[packet-036] 007 api_result
+packet-036/first: 8.3s, USD 0.00082
+[packet-036] 008 reader_check
+[packet-036] 009 routing
+[packet-036] 010 api_request
+[packet-037] 006 api_response
+[packet-037] 007 api_result
+packet-037/first: 7.6s, USD 0.00083
+[packet-037] 008 reader_check
+[packet-037] 009 routing
+[packet-037] 010 api_request
+[packet-038] 006 api_response
+[packet-038] 007 api_result
+packet-038/first: 8.9s, USD 0.00091
+[packet-038] 008 reader_check
+[packet-038] 009 routing
+[packet-038] 010 decision
+[packet-038] 011 decision
+[packet-038] 012 packet_completed
+packet-038 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-038/system1/report.html
+packet-038 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-038/hybrid/report.html
+[packet-041] 001 packet_started
+[packet-041] 002 input_fingerprint
+[packet-041] 003 intake
+[packet-041] 004 source_index
+[packet-041] 005 api_request
+[packet-040] 006 api_response
+[packet-040] 007 api_result
+packet-040/first: 9.0s, USD 0.00097
+[packet-040] 008 reader_check
+[packet-040] 009 routing
+[packet-040] 010 api_request
+[packet-039] 006 api_response
+[packet-039] 007 api_result
+packet-039/first: 10.9s, USD 0.00112
+[packet-039] 008 reader_check
+[packet-039] 009 routing
+[packet-039] 010 decision
+[packet-039] 011 decision
+[packet-039] 012 packet_completed
+packet-039 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-039/system1/report.html
+packet-039 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-039/hybrid/report.html
+[packet-042] 001 packet_started
+[packet-042] 002 input_fingerprint
+[packet-042] 003 intake
+[packet-042] 004 source_index
+[packet-042] 005 api_request
+[packet-031] 011 api_response
+[packet-031] 012 api_result
+packet-031/blind-review: 27.7s, USD 0.02400
+[packet-031] 013 reader_check
+[packet-031] 014 reader_comparison
+[packet-031] 015 decision
+[packet-031] 016 decision
+[packet-031] 017 packet_completed
+packet-031 · system1 · APPROVE · ../benchmark-run/packet-031/system1/report.html
+packet-031 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-031/hybrid/report.html
+[packet-043] 001 packet_started
+[packet-043] 002 input_fingerprint
+[packet-043] 003 intake
+[packet-043] 004 source_index
+[packet-043] 005 api_request
+[packet-041] 006 api_response
+[packet-041] 007 api_result
+packet-041/first: 8.4s, USD 0.00087
+[packet-041] 008 reader_check
+[packet-041] 009 routing
+[packet-041] 010 decision
+[packet-041] 011 decision
+[packet-041] 012 packet_completed
+packet-041 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-041/system1/report.html
+packet-041 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-041/hybrid/report.html
+[packet-044] 001 packet_started
+[packet-044] 002 input_fingerprint
+[packet-044] 003 intake
+[packet-044] 004 source_index
+[packet-044] 005 api_request
+[packet-033] 011 api_response
+[packet-033] 012 api_result
+packet-033/blind-review: 24.2s, USD 0.02174
+[packet-033] 013 reader_check
+[packet-033] 014 reader_comparison
+[packet-033] 015 decision
+[packet-033] 016 decision
+[packet-033] 017 packet_completed
+packet-033 · system1 · APPROVE · ../benchmark-run/packet-033/system1/report.html
+packet-033 · hybrid · APPROVE · ../benchmark-run/packet-033/hybrid/report.html
+[packet-045] 001 packet_started
+[packet-045] 002 input_fingerprint
+[packet-045] 003 intake
+[packet-045] 004 source_index
+[packet-045] 005 api_request
+[packet-042] 006 api_response
+[packet-042] 007 api_result
+packet-042/first: 11.6s, USD 0.00118
+[packet-042] 008 reader_check
+[packet-042] 009 routing
+[packet-042] 010 decision
+[packet-042] 011 decision
+[packet-042] 012 packet_completed
+packet-042 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-042/system1/report.html
+packet-042 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-042/hybrid/report.html
+[packet-046] 001 packet_started
+[packet-046] 002 input_fingerprint
+[packet-046] 003 intake
+[packet-046] 004 source_index
+[packet-046] 005 api_request
+[packet-032] 011 api_response
+[packet-032] 012 api_result
+packet-032/blind-review: 34.5s, USD 0.02451
+[packet-032] 013 reader_check
+[packet-032] 014 reader_comparison
+[packet-032] 015 decision
+[packet-032] 016 decision
+[packet-032] 017 packet_completed
+packet-032 · system1 · APPROVE · ../benchmark-run/packet-032/system1/report.html
+packet-032 · hybrid · APPROVE · ../benchmark-run/packet-032/hybrid/report.html
+[packet-047] 001 packet_started
+[packet-047] 002 input_fingerprint
+[packet-047] 003 intake
+[packet-047] 004 source_index
+[packet-047] 005 api_request
+[packet-043] 006 api_response
+[packet-043] 007 api_result
+packet-043/first: 10.3s, USD 0.00098
+[packet-043] 008 reader_check
+[packet-043] 009 routing
+[packet-043] 010 decision
+[packet-043] 011 decision
+[packet-043] 012 packet_completed
+packet-043 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-043/system1/report.html
+packet-043 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-043/hybrid/report.html
+[packet-048] 001 packet_started
+[packet-048] 002 input_fingerprint
+[packet-048] 003 intake
+[packet-048] 004 source_index
+[packet-048] 005 api_request
+[packet-044] 006 api_response
+[packet-044] 007 api_result
+packet-044/first: 9.9s, USD 0.00106
+[packet-044] 008 reader_check
+[packet-044] 009 routing
+[packet-044] 010 decision
+[packet-044] 011 decision
+[packet-044] 012 packet_completed
+packet-044 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-044/system1/report.html
+packet-044 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-044/hybrid/report.html
+[packet-049] 001 packet_started
+[packet-049] 002 input_fingerprint
+[packet-049] 003 intake
+[packet-049] 004 source_index
+[packet-049] 005 api_request
+[packet-036] 011 api_response
+[packet-036] 012 api_result
+packet-036/blind-review: 25.4s, USD 0.02230
+[packet-036] 013 reader_check
+[packet-036] 014 reader_comparison
+[packet-036] 015 decision
+[packet-036] 016 decision
+[packet-036] 017 packet_completed
+packet-036 · system1 · APPROVE · ../benchmark-run/packet-036/system1/report.html
+packet-036 · hybrid · APPROVE · ../benchmark-run/packet-036/hybrid/report.html
+[packet-050] 001 packet_started
+[packet-050] 002 input_fingerprint
+[packet-050] 003 intake
+[packet-050] 004 source_index
+[packet-050] 005 api_request
+[packet-045] 006 api_response
+[packet-045] 007 api_result
+packet-045/first: 9.9s, USD 0.00102
+[packet-045] 008 reader_check
+[packet-045] 009 routing
+[packet-045] 010 api_request
+[packet-046] 006 api_response
+[packet-046] 007 api_result
+packet-046/first: 7.5s, USD 0.00079
+[packet-046] 008 reader_check
+[packet-046] 009 routing
+[packet-046] 010 api_request
+[packet-037] 011 api_response
+[packet-037] 012 api_result
+packet-037/blind-review: 26.6s, USD 0.02305
+[packet-037] 013 reader_check
+[packet-037] 014 reader_comparison
+[packet-037] 015 decision
+[packet-037] 016 decision
+[packet-037] 017 packet_completed
+packet-037 · system1 · APPROVE · ../benchmark-run/packet-037/system1/report.html
+packet-037 · hybrid · APPROVE · ../benchmark-run/packet-037/hybrid/report.html
+[packet-051] 001 packet_started
+[packet-051] 002 input_fingerprint
+[packet-051] 003 intake
+[packet-051] 004 source_index
+[packet-051] 005 api_request
+[packet-050] 006 api_response
+[packet-050] 007 api_result
+packet-050/first: 6.9s, USD 0.00077
+[packet-050] 008 reader_check
+[packet-050] 009 routing
+[packet-050] 010 api_request
+[packet-047] 006 api_response
+[packet-047] 007 api_result
+packet-047/first: 9.2s, USD 0.00088
+[packet-047] 008 reader_check
+[packet-047] 009 routing
+[packet-047] 010 decision
+[packet-047] 011 decision
+[packet-047] 012 packet_completed
+packet-047 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-047/system1/report.html
+packet-047 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-047/hybrid/report.html
+[packet-052] 001 packet_started
+[packet-052] 002 input_fingerprint
+[packet-052] 003 intake
+[packet-052] 004 source_index
+[packet-052] 005 api_request
+[packet-048] 006 api_response
+[packet-048] 007 api_result
+packet-048/first: 9.6s, USD 0.00101
+[packet-048] 008 reader_check
+[packet-048] 009 routing
+[packet-048] 010 api_request
+[packet-049] 006 api_response
+[packet-049] 007 api_result
+packet-049/first: 9.8s, USD 0.00103
+[packet-049] 008 reader_check
+[packet-049] 009 routing
+[packet-049] 010 api_request
+[packet-040] 011 api_response
+[packet-040] 012 api_result
+packet-040/blind-review: 29.0s, USD 0.02259
+[packet-040] 013 reader_check
+[packet-040] 014 reader_comparison
+[packet-040] 015 decision
+[packet-040] 016 decision
+[packet-040] 017 packet_completed
+packet-040 · system1 · APPROVE · ../benchmark-run/packet-040/system1/report.html
+packet-040 · hybrid · APPROVE · ../benchmark-run/packet-040/hybrid/report.html
+[packet-053] 001 packet_started
+[packet-053] 002 input_fingerprint
+[packet-053] 003 intake
+[packet-053] 004 source_index
+[packet-053] 005 api_request
+[packet-052] 006 api_response
+[packet-052] 007 api_result
+packet-052/first: 7.6s, USD 0.00082
+[packet-052] 008 reader_check
+[packet-052] 009 routing
+[packet-052] 010 api_request
+[packet-051] 006 api_response
+[packet-051] 007 api_result
+packet-051/first: 10.8s, USD 0.00086
+[packet-051] 008 reader_check
+[packet-051] 009 routing
+[packet-051] 010 decision
+[packet-051] 011 decision
+[packet-051] 012 packet_completed
+packet-051 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-051/system1/report.html
+packet-051 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-051/hybrid/report.html
+[packet-054] 001 packet_started
+[packet-054] 002 input_fingerprint
+[packet-054] 003 intake
+[packet-054] 004 source_index
+[packet-054] 005 api_request
+[packet-053] 006 api_response
+[packet-053] 007 api_result
+packet-053/first: 9.3s, USD 0.00106
+[packet-053] 008 reader_check
+[packet-053] 009 routing
+[packet-053] 010 api_request
+[packet-054] 006 api_response
+[packet-054] 007 api_result
+packet-054/first: 8.5s, USD 0.00086
+[packet-054] 008 reader_check
+[packet-054] 009 routing
+[packet-054] 010 decision
+[packet-054] 011 decision
+[packet-054] 012 packet_completed
+packet-054 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-054/system1/report.html
+packet-054 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-054/hybrid/report.html
+[packet-055] 001 packet_started
+[packet-055] 002 input_fingerprint
+[packet-055] 003 intake
+[packet-055] 004 source_index
+[packet-055] 005 api_request
+[packet-046] 011 api_response
+[packet-046] 012 api_result
+packet-046/blind-review: 24.1s, USD 0.02148
+[packet-046] 013 reader_check
+[packet-046] 014 reader_comparison
+[packet-046] 015 decision
+[packet-046] 016 decision
+[packet-046] 017 packet_completed
+packet-046 · system1 · APPROVE · ../benchmark-run/packet-046/system1/report.html
+packet-046 · hybrid · APPROVE · ../benchmark-run/packet-046/hybrid/report.html
+[packet-056] 001 packet_started
+[packet-056] 002 input_fingerprint
+[packet-056] 003 intake
+[packet-056] 004 source_index
+[packet-056] 005 api_request
+[packet-050] 011 api_response
+[packet-050] 012 api_result
+packet-050/blind-review: 23.6s, USD 0.02131
+[packet-050] 013 reader_check
+[packet-050] 014 reader_comparison
+[packet-050] 015 decision
+[packet-050] 016 decision
+[packet-050] 017 packet_completed
+packet-050 · system1 · APPROVE · ../benchmark-run/packet-050/system1/report.html
+packet-050 · hybrid · APPROVE · ../benchmark-run/packet-050/hybrid/report.html
+[packet-057] 001 packet_started
+[packet-057] 002 input_fingerprint
+[packet-057] 003 intake
+[packet-057] 004 source_index
+[packet-057] 005 api_request
+[packet-045] 011 api_response
+[packet-045] 012 api_result
+packet-045/blind-review: 30.0s, USD 0.02273
+[packet-045] 013 reader_check
+[packet-045] 014 reader_comparison
+[packet-045] 015 decision
+[packet-045] 016 decision
+[packet-045] 017 packet_completed
+packet-045 · system1 · APPROVE · ../benchmark-run/packet-045/system1/report.html
+packet-045 · hybrid · APPROVE · ../benchmark-run/packet-045/hybrid/report.html
+[packet-058] 001 packet_started
+[packet-058] 002 input_fingerprint
+[packet-058] 003 intake
+[packet-058] 004 source_index
+[packet-058] 005 api_request
+[packet-048] 011 api_response
+[packet-048] 012 api_result
+packet-048/blind-review: 24.8s, USD 0.02183
+[packet-048] 013 reader_check
+[packet-048] 014 reader_comparison
+[packet-048] 015 decision
+[packet-048] 016 decision
+[packet-048] 017 packet_completed
+packet-048 · system1 · APPROVE · ../benchmark-run/packet-048/system1/report.html
+packet-048 · hybrid · APPROVE · ../benchmark-run/packet-048/hybrid/report.html
+[packet-059] 001 packet_started
+[packet-059] 002 input_fingerprint
+[packet-059] 003 intake
+[packet-059] 004 source_index
+[packet-059] 005 api_request
+[packet-055] 006 api_response
+[packet-055] 007 api_result
+packet-055/first: 8.6s, USD 0.00083
+[packet-055] 008 reader_check
+[packet-055] 009 routing
+[packet-055] 010 decision
+[packet-055] 011 decision
+[packet-055] 012 packet_completed
+packet-055 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-055/system1/report.html
+packet-055 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-055/hybrid/report.html
+[packet-060] 001 packet_started
+[packet-060] 002 input_fingerprint
+[packet-060] 003 intake
+[packet-060] 004 source_index
+[packet-060] 005 api_request
+[packet-049] 011 api_response
+[packet-049] 012 api_result
+packet-049/blind-review: 25.7s, USD 0.02306
+[packet-049] 013 reader_check
+[packet-049] 014 reader_comparison
+[packet-049] 015 decision
+[packet-049] 016 decision
+[packet-049] 017 packet_completed
+packet-049 · system1 · APPROVE · ../benchmark-run/packet-049/system1/report.html
+packet-049 · hybrid · APPROVE · ../benchmark-run/packet-049/hybrid/report.html
+[packet-061] 001 packet_started
+[packet-061] 002 input_fingerprint
+[packet-061] 003 intake
+[packet-061] 004 source_index
+[packet-061] 005 api_request
+[packet-056] 006 api_response
+[packet-056] 007 api_result
+packet-056/first: 9.1s, USD 0.00099
+[packet-056] 008 reader_check
+[packet-056] 009 routing
+[packet-056] 010 decision
+[packet-056] 011 decision
+[packet-056] 012 packet_completed
+packet-056 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-056/system1/report.html
+packet-056 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-056/hybrid/report.html
+[packet-062] 001 packet_started
+[packet-062] 002 input_fingerprint
+[packet-062] 003 intake
+[packet-062] 004 source_index
+[packet-062] 005 api_request
+[packet-052] 011 api_response
+[packet-052] 012 api_result
+packet-052/blind-review: 25.1s, USD 0.02232
+[packet-052] 013 reader_check
+[packet-052] 014 reader_comparison
+[packet-052] 015 decision
+[packet-052] 016 decision
+[packet-052] 017 packet_completed
+packet-052 · system1 · APPROVE · ../benchmark-run/packet-052/system1/report.html
+packet-052 · hybrid · APPROVE · ../benchmark-run/packet-052/hybrid/report.html
+[packet-063] 001 packet_started
+[packet-063] 002 input_fingerprint
+[packet-063] 003 intake
+[packet-063] 004 source_index
+[packet-063] 005 api_request
+[packet-057] 006 api_response
+[packet-057] 007 api_result
+packet-057/first: 9.9s, USD 0.00110
+[packet-057] 008 reader_check
+[packet-057] 009 routing
+[packet-057] 010 decision
+[packet-057] 011 decision
+[packet-057] 012 packet_completed
+packet-057 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-057/system1/report.html
+packet-057 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-057/hybrid/report.html
+[packet-064] 001 packet_started
+[packet-064] 002 input_fingerprint
+[packet-064] 003 intake
+[packet-064] 004 source_index
+[packet-064] 005 api_request
+[packet-059] 006 api_response
+[packet-059] 007 api_result
+packet-059/first: 7.1s, USD 0.00079
+[packet-059] 008 reader_check
+[packet-059] 009 routing
+[packet-059] 010 api_request
+[packet-058] 006 api_response
+[packet-058] 007 api_result
+packet-058/first: 10.0s, USD 0.00108
+[packet-058] 008 reader_check
+[packet-058] 009 routing
+[packet-058] 010 decision
+[packet-058] 011 decision
+[packet-058] 012 packet_completed
+packet-058 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-058/system1/report.html
+packet-058 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-058/hybrid/report.html
+[packet-065] 001 packet_started
+[packet-065] 002 input_fingerprint
+[packet-065] 003 intake
+[packet-065] 004 source_index
+[packet-065] 005 api_request
+[packet-061] 006 api_response
+[packet-061] 007 api_result
+packet-061/first: 7.8s, USD 0.00084
+[packet-061] 008 reader_check
+[packet-061] 009 routing
+[packet-061] 010 decision
+[packet-061] 011 decision
+[packet-061] 012 packet_completed
+packet-061 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-061/system1/report.html
+packet-061 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-061/hybrid/report.html
+[packet-066] 001 packet_started
+[packet-066] 002 input_fingerprint
+[packet-066] 003 intake
+[packet-066] 004 source_index
+[packet-066] 005 api_request
+[packet-060] 006 api_response
+[packet-060] 007 api_result
+packet-060/first: 9.1s, USD 0.00102
+[packet-060] 008 reader_check
+[packet-060] 009 routing
+[packet-060] 010 api_request
+[packet-062] 006 api_response
+[packet-062] 007 api_result
+packet-062/first: 7.7s, USD 0.00083
+[packet-062] 008 reader_check
+[packet-062] 009 routing
+[packet-062] 010 decision
+[packet-062] 011 decision
+[packet-062] 012 packet_completed
+packet-062 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-062/system1/report.html
+packet-062 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-062/hybrid/report.html
+[packet-067] 001 packet_started
+[packet-067] 002 input_fingerprint
+[packet-067] 003 intake
+[packet-067] 004 source_index
+[packet-067] 005 api_request
+[packet-053] 011 api_response
+[packet-053] 012 api_result
+packet-053/blind-review: 28.1s, USD 0.02354
+[packet-053] 013 reader_check
+[packet-053] 014 reader_comparison
+[packet-053] 015 decision
+[packet-053] 016 decision
+[packet-053] 017 packet_completed
+packet-053 · system1 · APPROVE · ../benchmark-run/packet-053/system1/report.html
+packet-053 · hybrid · APPROVE · ../benchmark-run/packet-053/hybrid/report.html
+[packet-068] 001 packet_started
+[packet-068] 002 input_fingerprint
+[packet-068] 003 intake
+[packet-068] 004 source_index
+[packet-068] 005 api_request
+[packet-065] 006 api_response
+[packet-065] 007 api_result
+packet-065/first: 8.2s, USD 0.00084
+[packet-065] 008 reader_check
+[packet-065] 009 correction_requested
+[packet-065] 010 api_request
+[packet-063] 006 api_response
+[packet-063] 007 api_result
+packet-063/first: 10.2s, USD 0.00110
+[packet-063] 008 reader_check
+[packet-063] 009 routing
+[packet-063] 010 decision
+[packet-063] 011 decision
+[packet-063] 012 packet_completed
+packet-063 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-063/system1/report.html
+packet-063 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-063/hybrid/report.html
+[packet-069] 001 packet_started
+[packet-069] 002 input_fingerprint
+[packet-069] 003 intake
+[packet-069] 004 source_index
+[packet-069] 005 api_request
+[packet-064] 006 api_response
+[packet-064] 007 api_result
+packet-064/first: 10.2s, USD 0.00103
+[packet-064] 008 reader_check
+[packet-064] 009 routing
+[packet-064] 010 decision
+[packet-064] 011 decision
+[packet-064] 012 packet_completed
+packet-064 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-064/system1/report.html
+packet-064 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-064/hybrid/report.html
+[packet-070] 001 packet_started
+[packet-070] 002 input_fingerprint
+[packet-070] 003 intake
+[packet-070] 004 source_index
+[packet-070] 005 api_request
+[packet-067] 006 api_response
+[packet-067] 007 api_result
+packet-067/first: 7.5s, USD 0.00082
+[packet-067] 008 reader_check
+[packet-067] 009 routing
+[packet-067] 010 api_request
+[packet-066] 006 api_response
+[packet-066] 007 api_result
+packet-066/first: 9.2s, USD 0.00096
+[packet-066] 008 reader_check
+[packet-066] 009 routing
+[packet-066] 010 decision
+[packet-066] 011 decision
+[packet-066] 012 packet_completed
+packet-066 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-066/system1/report.html
+packet-066 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-066/hybrid/report.html
+[packet-071] 001 packet_started
+[packet-071] 002 input_fingerprint
+[packet-071] 003 intake
+[packet-071] 004 source_index
+[packet-071] 005 api_request
+[packet-069] 006 api_response
+[packet-069] 007 api_result
+packet-069/first: 8.0s, USD 0.00087
+[packet-069] 008 reader_check
+[packet-069] 009 routing
+[packet-069] 010 api_request
+[packet-068] 006 api_response
+[packet-068] 007 api_result
+packet-068/first: 9.9s, USD 0.00102
+[packet-068] 008 reader_check
+[packet-068] 009 routing
+[packet-068] 010 api_request
+[packet-065] 011 api_response
+[packet-065] 012 api_result
+packet-065/first-correction: 9.4s, USD 0.00128
+[packet-065] 013 reader_check
+[packet-065] 014 routing
+[packet-065] 015 api_request
+[packet-070] 006 api_response
+[packet-070] 007 api_result
+packet-070/first: 9.6s, USD 0.00107
+[packet-070] 008 reader_check
+[packet-070] 009 routing
+[packet-070] 010 decision
+[packet-070] 011 decision
+[packet-070] 012 packet_completed
+packet-070 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-070/system1/report.html
+packet-070 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-070/hybrid/report.html
+[packet-072] 001 packet_started
+[packet-072] 002 input_fingerprint
+[packet-072] 003 intake
+[packet-072] 004 source_index
+[packet-072] 005 api_request
+[packet-071] 006 api_response
+[packet-071] 007 api_result
+packet-071/first: 9.3s, USD 0.00103
+[packet-071] 008 reader_check
+[packet-071] 009 routing
+[packet-071] 010 decision
+[packet-071] 011 decision
+[packet-071] 012 packet_completed
+packet-071 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-071/system1/report.html
+packet-071 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-071/hybrid/report.html
+[packet-073] 001 packet_started
+[packet-073] 002 input_fingerprint
+[packet-073] 003 intake
+[packet-073] 004 source_index
+[packet-073] 005 api_request
+[packet-072] 006 api_response
+[packet-072] 007 api_result
+packet-072/first: 7.7s, USD 0.00082
+[packet-072] 008 reader_check
+[packet-072] 009 routing
+[packet-072] 010 api_request
+[packet-073] 006 api_response
+[packet-073] 007 api_result
+packet-073/first: 8.9s, USD 0.00098
+[packet-073] 008 reader_check
+[packet-073] 009 routing
+[packet-073] 010 decision
+[packet-073] 011 decision
+[packet-073] 012 packet_completed
+packet-073 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-073/system1/report.html
+packet-073 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-073/hybrid/report.html
+[packet-074] 001 packet_started
+[packet-074] 002 input_fingerprint
+[packet-074] 003 intake
+[packet-074] 004 source_index
+[packet-074] 005 api_request
+[packet-059] 011 api_response
+[packet-059] 012 api_result
+packet-059/blind-review: 31.4s, USD 0.02250
+[packet-059] 013 reader_check
+[packet-059] 014 reader_comparison
+[packet-059] 015 decision
+[packet-059] 016 decision
+[packet-059] 017 packet_completed
+packet-059 · system1 · APPROVE · ../benchmark-run/packet-059/system1/report.html
+packet-059 · hybrid · APPROVE · ../benchmark-run/packet-059/hybrid/report.html
+[packet-075] 001 packet_started
+[packet-075] 002 input_fingerprint
+[packet-075] 003 intake
+[packet-075] 004 source_index
+[packet-075] 005 api_request
+[packet-067] 011 api_response
+[packet-067] 012 api_result
+packet-067/blind-review: 23.3s, USD 0.02168
+[packet-067] 013 reader_check
+[packet-067] 014 reader_comparison
+[packet-067] 015 decision
+[packet-067] 016 decision
+[packet-067] 017 packet_completed
+packet-067 · system1 · APPROVE · ../benchmark-run/packet-067/system1/report.html
+packet-067 · hybrid · APPROVE · ../benchmark-run/packet-067/hybrid/report.html
+[packet-076] 001 packet_started
+[packet-076] 002 input_fingerprint
+[packet-076] 003 intake
+[packet-076] 004 source_index
+[packet-076] 005 api_request
+[packet-060] 011 api_response
+[packet-060] 012 api_result
+packet-060/blind-review: 33.5s, USD 0.02443
+[packet-060] 013 reader_check
+[packet-060] 014 reader_comparison
+[packet-060] 015 decision
+[packet-060] 016 decision
+[packet-060] 017 packet_completed
+packet-060 · system1 · APPROVE · ../benchmark-run/packet-060/system1/report.html
+packet-060 · hybrid · APPROVE · ../benchmark-run/packet-060/hybrid/report.html
+[packet-077] 001 packet_started
+[packet-077] 002 input_fingerprint
+[packet-077] 003 intake
+[packet-077] 004 source_index
+[packet-077] 005 api_request
+[packet-075] 006 api_response
+[packet-075] 007 api_result
+packet-075/first: 6.8s, USD 0.00078
+[packet-075] 008 reader_check
+[packet-075] 009 routing
+[packet-075] 010 api_request
+[packet-074] 006 api_response
+[packet-074] 007 api_result
+packet-074/first: 10.1s, USD 0.00111
+[packet-074] 008 reader_check
+[packet-074] 009 routing
+[packet-074] 010 api_request
+[packet-069] 011 api_response
+[packet-069] 012 api_result
+packet-069/blind-review: 23.5s, USD 0.02130
+[packet-069] 013 reader_check
+[packet-069] 014 reader_comparison
+[packet-069] 015 decision
+[packet-069] 016 decision
+[packet-069] 017 packet_completed
+packet-069 · system1 · APPROVE · ../benchmark-run/packet-069/system1/report.html
+packet-069 · hybrid · APPROVE · ../benchmark-run/packet-069/hybrid/report.html
+[packet-078] 001 packet_started
+[packet-078] 002 input_fingerprint
+[packet-078] 003 intake
+[packet-078] 004 source_index
+[packet-078] 005 api_request
+[packet-068] 011 api_response
+[packet-068] 012 api_result
+packet-068/blind-review: 23.6s, USD 0.02134
+[packet-068] 013 reader_check
+[packet-068] 014 reader_comparison
+[packet-068] 015 decision
+[packet-068] 016 decision
+[packet-068] 017 packet_completed
+packet-068 · system1 · APPROVE · ../benchmark-run/packet-068/system1/report.html
+packet-068 · hybrid · APPROVE · ../benchmark-run/packet-068/hybrid/report.html
+[packet-079] 001 packet_started
+[packet-079] 002 input_fingerprint
+[packet-079] 003 intake
+[packet-079] 004 source_index
+[packet-079] 005 api_request
+[packet-077] 006 api_response
+[packet-077] 007 api_result
+packet-077/first: 7.0s, USD 0.00076
+[packet-077] 008 reader_check
+[packet-077] 009 routing
+[packet-077] 010 decision
+[packet-077] 011 decision
+[packet-077] 012 packet_completed
+packet-077 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-077/system1/report.html
+packet-077 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-077/hybrid/report.html
+[packet-080] 001 packet_started
+[packet-080] 002 input_fingerprint
+[packet-080] 003 intake
+[packet-080] 004 source_index
+[packet-080] 005 api_request
+[packet-076] 006 api_response
+[packet-076] 007 api_result
+packet-076/first: 9.7s, USD 0.00093
+[packet-076] 008 reader_check
+[packet-076] 009 routing
+[packet-076] 010 decision
+[packet-076] 011 decision
+[packet-076] 012 packet_completed
+packet-076 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-076/system1/report.html
+packet-076 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-076/hybrid/report.html
+[packet-081] 001 packet_started
+[packet-081] 002 input_fingerprint
+[packet-081] 003 intake
+[packet-081] 004 source_index
+[packet-081] 005 api_request
+[packet-079] 006 api_response
+[packet-079] 007 api_result
+packet-079/first: 9.2s, USD 0.00102
+[packet-079] 008 reader_check
+[packet-079] 009 routing
+[packet-079] 010 api_request
+[packet-065] 016 api_response
+[packet-065] 017 api_result
+packet-065/blind-review: 33.0s, USD 0.02434
+[packet-065] 018 reader_check
+[packet-065] 019 reader_comparison
+[packet-065] 020 decision
+[packet-065] 021 decision
+[packet-065] 022 packet_completed
+packet-065 · system1 · APPROVE · ../benchmark-run/packet-065/system1/report.html
+packet-065 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-065/hybrid/report.html
+[packet-082] 001 packet_started
+[packet-082] 002 input_fingerprint
+[packet-082] 003 intake
+[packet-082] 004 source_index
+[packet-082] 005 api_request
+[packet-080] 006 api_response
+[packet-080] 007 api_result
+packet-080/first: 8.1s, USD 0.00083
+[packet-080] 008 reader_check
+[packet-080] 009 routing
+[packet-080] 010 decision
+[packet-080] 011 decision
+[packet-080] 012 packet_completed
+packet-080 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-080/system1/report.html
+packet-080 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-080/hybrid/report.html
+[packet-083] 001 packet_started
+[packet-083] 002 input_fingerprint
+[packet-083] 003 intake
+[packet-083] 004 source_index
+[packet-083] 005 api_request
+[packet-078] 006 api_response
+[packet-078] 007 api_result
+packet-078/first: 10.2s, USD 0.00106
+[packet-078] 008 reader_check
+[packet-078] 009 routing
+[packet-078] 010 decision
+[packet-078] 011 decision
+[packet-078] 012 packet_completed
+packet-078 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-078/system1/report.html
+packet-078 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-078/hybrid/report.html
+[packet-084] 001 packet_started
+[packet-084] 002 input_fingerprint
+[packet-084] 003 intake
+[packet-084] 004 source_index
+[packet-084] 005 api_request
+[packet-081] 006 api_response
+[packet-081] 007 api_result
+packet-081/first: 10.6s, USD 0.00112
+[packet-081] 008 reader_check
+[packet-081] 009 routing
+[packet-081] 010 decision
+[packet-081] 011 decision
+[packet-081] 012 packet_completed
+packet-081 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-081/system1/report.html
+packet-081 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-081/hybrid/report.html
+[packet-085] 001 packet_started
+[packet-085] 002 input_fingerprint
+[packet-085] 003 intake
+[packet-085] 004 source_index
+[packet-085] 005 api_request
+[packet-072] 011 api_response
+[packet-072] 012 api_result
+packet-072/blind-review: 29.0s, USD 0.02283
+[packet-072] 013 reader_check
+[packet-072] 014 reader_comparison
+[packet-072] 015 decision
+[packet-072] 016 decision
+[packet-072] 017 packet_completed
+packet-072 · system1 · APPROVE · ../benchmark-run/packet-072/system1/report.html
+packet-072 · hybrid · APPROVE · ../benchmark-run/packet-072/hybrid/report.html
+[packet-086] 001 packet_started
+[packet-086] 002 input_fingerprint
+[packet-086] 003 intake
+[packet-086] 004 source_index
+[packet-086] 005 api_request
+[packet-084] 006 api_response
+[packet-084] 007 api_result
+packet-084/first: 7.3s, USD 0.00079
+[packet-084] 008 reader_check
+[packet-084] 009 routing
+[packet-084] 010 api_request
+[packet-082] 006 api_response
+[packet-082] 007 api_result
+packet-082/first: 10.0s, USD 0.00103
+[packet-082] 008 reader_check
+[packet-082] 009 routing
+[packet-082] 010 decision
+[packet-082] 011 decision
+[packet-082] 012 packet_completed
+packet-082 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-082/system1/report.html
+packet-082 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-082/hybrid/report.html
+[packet-087] 001 packet_started
+[packet-087] 002 input_fingerprint
+[packet-087] 003 intake
+[packet-087] 004 source_index
+[packet-087] 005 api_request
+[packet-083] 006 api_response
+[packet-083] 007 api_result
+packet-083/first: 10.6s, USD 0.00111
+[packet-083] 008 reader_check
+[packet-083] 009 routing
+[packet-083] 010 decision
+[packet-083] 011 decision
+[packet-083] 012 packet_completed
+packet-083 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-083/system1/report.html
+packet-083 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-083/hybrid/report.html
+[packet-088] 001 packet_started
+[packet-088] 002 input_fingerprint
+[packet-088] 003 intake
+[packet-088] 004 source_index
+[packet-088] 005 api_request
+[packet-085] 006 api_response
+[packet-085] 007 api_result
+packet-085/first: 8.5s, USD 0.00097
+[packet-085] 008 reader_check
+[packet-085] 009 routing
+[packet-085] 010 api_request
+[packet-086] 006 api_response
+[packet-086] 007 api_result
+packet-086/first: 8.8s, USD 0.00103
+[packet-086] 008 reader_check
+[packet-086] 009 routing
+[packet-086] 010 api_request
+[packet-075] 011 api_response
+[packet-075] 012 api_result
+packet-075/blind-review: 28.6s, USD 0.02261
+[packet-075] 013 reader_check
+[packet-075] 014 reader_comparison
+[packet-075] 015 decision
+[packet-075] 016 decision
+[packet-075] 017 packet_completed
+packet-075 · system1 · APPROVE · ../benchmark-run/packet-075/system1/report.html
+packet-075 · hybrid · APPROVE · ../benchmark-run/packet-075/hybrid/report.html
+[packet-089] 001 packet_started
+[packet-089] 002 input_fingerprint
+[packet-089] 003 intake
+[packet-089] 004 source_index
+[packet-089] 005 api_request
+[packet-087] 006 api_response
+[packet-087] 007 api_result
+packet-087/first: 8.9s, USD 0.00097
+[packet-087] 008 reader_check
+[packet-087] 009 routing
+[packet-087] 010 api_request
+[packet-088] 006 api_response
+[packet-088] 007 api_result
+packet-088/first: 9.4s, USD 0.00103
+[packet-088] 008 reader_check
+[packet-088] 009 routing
+[packet-088] 010 api_request
+[packet-074] 011 api_response
+[packet-074] 012 api_result
+packet-074/blind-review: 32.7s, USD 0.02471
+[packet-074] 013 reader_check
+[packet-074] 014 reader_comparison
+[packet-074] 015 decision
+[packet-074] 016 decision
+[packet-074] 017 packet_completed
+packet-074 · system1 · APPROVE · ../benchmark-run/packet-074/system1/report.html
+packet-074 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-074/hybrid/report.html
+[packet-090] 001 packet_started
+[packet-090] 002 input_fingerprint
+[packet-090] 003 intake
+[packet-090] 004 source_index
+[packet-090] 005 api_request
+[packet-089] 006 api_response
+[packet-089] 007 api_result
+packet-089/first: 9.5s, USD 0.00104
+[packet-089] 008 reader_check
+[packet-089] 009 routing
+[packet-089] 010 api_request
+[packet-079] 011 api_response
+[packet-079] 012 api_result
+packet-079/blind-review: 31.5s, USD 0.02347
+[packet-079] 013 reader_check
+[packet-079] 014 reader_comparison
+[packet-079] 015 decision
+[packet-079] 016 decision
+[packet-079] 017 packet_completed
+packet-079 · system1 · APPROVE · ../benchmark-run/packet-079/system1/report.html
+packet-079 · hybrid · APPROVE · ../benchmark-run/packet-079/hybrid/report.html
+[packet-091] 001 packet_started
+[packet-091] 002 input_fingerprint
+[packet-091] 003 intake
+[packet-091] 004 source_index
+[packet-091] 005 api_request
+[packet-090] 006 api_response
+[packet-090] 007 api_result
+packet-090/first: 10.8s, USD 0.00114
+[packet-090] 008 reader_check
+[packet-090] 009 routing
+[packet-090] 010 decision
+[packet-090] 011 decision
+[packet-090] 012 packet_completed
+packet-090 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-090/system1/report.html
+packet-090 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-090/hybrid/report.html
+[packet-092] 001 packet_started
+[packet-092] 002 input_fingerprint
+[packet-092] 003 intake
+[packet-092] 004 source_index
+[packet-092] 005 api_request
+[packet-084] 011 api_response
+[packet-084] 012 api_result
+packet-084/blind-review: 29.1s, USD 0.02259
+[packet-084] 013 reader_check
+[packet-084] 014 reader_comparison
+[packet-084] 015 decision
+[packet-084] 016 decision
+[packet-084] 017 packet_completed
+packet-084 · system1 · APPROVE · ../benchmark-run/packet-084/system1/report.html
+packet-084 · hybrid · APPROVE · ../benchmark-run/packet-084/hybrid/report.html
+[packet-093] 001 packet_started
+[packet-093] 002 input_fingerprint
+[packet-093] 003 intake
+[packet-093] 004 source_index
+[packet-093] 005 api_request
+[packet-092] 006 api_response
+[packet-092] 007 api_result
+packet-092/first: 8.2s, USD 0.00083
+[packet-092] 008 reader_check
+[packet-092] 009 routing
+[packet-092] 010 decision
+[packet-092] 011 decision
+[packet-092] 012 packet_completed
+packet-092 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-092/system1/report.html
+packet-092 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-092/hybrid/report.html
+[packet-094] 001 packet_started
+[packet-094] 002 input_fingerprint
+[packet-094] 003 intake
+[packet-094] 004 source_index
+[packet-094] 005 api_request
+[packet-091] 006 api_response
+[packet-091] 007 api_result
+packet-091/first: 9.5s, USD 0.00100
+[packet-091] 008 reader_check
+[packet-091] 009 routing
+[packet-091] 010 decision
+[packet-091] 011 decision
+[packet-091] 012 packet_completed
+packet-091 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-091/system1/report.html
+packet-091 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-091/hybrid/report.html
+[packet-095] 001 packet_started
+[packet-095] 002 input_fingerprint
+[packet-095] 003 intake
+[packet-095] 004 source_index
+[packet-095] 005 api_request
+[packet-086] 011 api_response
+[packet-086] 012 api_result
+packet-086/blind-review: 27.5s, USD 0.02172
+[packet-086] 013 reader_check
+[packet-086] 014 reader_comparison
+[packet-086] 015 decision
+[packet-086] 016 decision
+[packet-086] 017 packet_completed
+packet-086 · system1 · APPROVE · ../benchmark-run/packet-086/system1/report.html
+packet-086 · hybrid · APPROVE · ../benchmark-run/packet-086/hybrid/report.html
+[packet-096] 001 packet_started
+[packet-096] 002 input_fingerprint
+[packet-096] 003 intake
+[packet-096] 004 source_index
+[packet-096] 005 api_request
+[packet-085] 011 api_response
+[packet-085] 012 api_result
+packet-085/blind-review: 34.0s, USD 0.02359
+[packet-085] 013 reader_check
+[packet-085] 014 reader_comparison
+[packet-085] 015 decision
+[packet-085] 016 decision
+[packet-085] 017 packet_completed
+packet-085 · system1 · APPROVE · ../benchmark-run/packet-085/system1/report.html
+packet-085 · hybrid · APPROVE · ../benchmark-run/packet-085/hybrid/report.html
+[packet-097] 001 packet_started
+[packet-097] 002 input_fingerprint
+[packet-097] 003 intake
+[packet-097] 004 source_index
+[packet-097] 005 api_request
+[packet-093] 006 api_response
+[packet-093] 007 api_result
+packet-093/first: 9.4s, USD 0.00102
+[packet-093] 008 reader_check
+[packet-093] 009 routing
+[packet-093] 010 api_request
+[packet-094] 006 api_response
+[packet-094] 007 api_result
+packet-094/first: 7.5s, USD 0.00083
+[packet-094] 008 reader_check
+[packet-094] 009 routing
+[packet-094] 010 decision
+[packet-094] 011 decision
+[packet-094] 012 packet_completed
+packet-094 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-094/system1/report.html
+packet-094 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-094/hybrid/report.html
+[packet-098] 001 packet_started
+[packet-098] 002 input_fingerprint
+[packet-098] 003 intake
+[packet-098] 004 source_index
+[packet-098] 005 api_request
+[packet-088] 011 api_response
+[packet-088] 012 api_result
+packet-088/blind-review: 28.1s, USD 0.02290
+[packet-088] 013 reader_check
+[packet-088] 014 reader_comparison
+[packet-088] 015 decision
+[packet-088] 016 decision
+[packet-088] 017 packet_completed
+packet-088 · system1 · APPROVE · ../benchmark-run/packet-088/system1/report.html
+packet-088 · hybrid · APPROVE · ../benchmark-run/packet-088/hybrid/report.html
+[packet-099] 001 packet_started
+[packet-099] 002 input_fingerprint
+[packet-099] 003 intake
+[packet-099] 004 source_index
+[packet-099] 005 api_request
+[packet-087] 011 api_response
+[packet-087] 012 api_result
+packet-087/blind-review: 31.2s, USD 0.02338
+[packet-087] 013 reader_check
+[packet-087] 014 reader_comparison
+[packet-087] 015 decision
+[packet-087] 016 decision
+[packet-087] 017 packet_completed
+packet-087 · system1 · APPROVE · ../benchmark-run/packet-087/system1/report.html
+packet-087 · hybrid · APPROVE · ../benchmark-run/packet-087/hybrid/report.html
+[packet-100] 001 packet_started
+[packet-100] 002 input_fingerprint
+[packet-100] 003 intake
+[packet-100] 004 source_index
+[packet-100] 005 api_request
+[packet-095] 006 api_response
+[packet-095] 007 api_result
+packet-095/first: 9.9s, USD 0.00107
+[packet-095] 008 reader_check
+[packet-095] 009 routing
+[packet-095] 010 decision
+[packet-095] 011 decision
+[packet-095] 012 packet_completed
+packet-095 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-095/system1/report.html
+packet-095 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-095/hybrid/report.html
+[packet-096] 006 api_response
+[packet-096] 007 api_result
+packet-096/first: 9.8s, USD 0.00104
+[packet-096] 008 reader_check
+[packet-096] 009 routing
+[packet-096] 010 api_request
+[packet-089] 011 api_response
+[packet-089] 012 api_result
+packet-089/blind-review: 28.5s, USD 0.02260
+[packet-089] 013 reader_check
+[packet-089] 014 reader_comparison
+[packet-089] 015 decision
+[packet-089] 016 decision
+[packet-089] 017 packet_completed
+packet-089 · system1 · APPROVE · ../benchmark-run/packet-089/system1/report.html
+packet-089 · hybrid · APPROVE · ../benchmark-run/packet-089/hybrid/report.html
+[packet-097] 006 api_response
+[packet-097] 007 api_result
+packet-097/first: 10.2s, USD 0.00109
+[packet-097] 008 reader_check
+[packet-097] 009 routing
+[packet-097] 010 decision
+[packet-097] 011 decision
+[packet-097] 012 packet_completed
+packet-097 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-097/system1/report.html
+packet-097 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-097/hybrid/report.html
+[packet-099] 006 api_response
+[packet-099] 007 api_result
+packet-099/first: 8.0s, USD 0.00083
+[packet-099] 008 reader_check
+[packet-099] 009 routing
+[packet-099] 010 api_request
+[packet-098] 006 api_response
+[packet-098] 007 api_result
+packet-098/first: 9.9s, USD 0.00099
+[packet-098] 008 reader_check
+[packet-098] 009 routing
+[packet-098] 010 api_request
+[packet-100] 006 api_response
+[packet-100] 007 api_result
+packet-100/first: 9.6s, USD 0.00104
+[packet-100] 008 reader_check
+[packet-100] 009 routing
+[packet-100] 010 decision
+[packet-100] 011 decision
+[packet-100] 012 packet_completed
+packet-100 · system1 · MANUAL_REVIEW · ../benchmark-run/packet-100/system1/report.html
+packet-100 · hybrid · MANUAL_REVIEW · ../benchmark-run/packet-100/hybrid/report.html
+[packet-093] 011 api_response
+[packet-093] 012 api_result
+packet-093/blind-review: 25.6s, USD 0.02299
+[packet-093] 013 reader_check
+[packet-093] 014 reader_comparison
+[packet-093] 015 decision
+[packet-093] 016 decision
+[packet-093] 017 packet_completed
+packet-093 · system1 · APPROVE · ../benchmark-run/packet-093/system1/report.html
+packet-093 · hybrid · APPROVE · ../benchmark-run/packet-093/hybrid/report.html
+[packet-096] 011 api_response
+[packet-096] 012 api_result
+packet-096/blind-review: 30.9s, USD 0.02350
+[packet-096] 013 reader_check
+[packet-096] 014 reader_comparison
+[packet-096] 015 decision
+[packet-096] 016 decision
+[packet-096] 017 packet_completed
+packet-096 · system1 · APPROVE · ../benchmark-run/packet-096/system1/report.html
+packet-096 · hybrid · APPROVE · ../benchmark-run/packet-096/hybrid/report.html
+[packet-099] 011 api_response
+[packet-099] 012 api_result
+packet-099/blind-review: 30.5s, USD 0.02403
+[packet-099] 013 reader_check
+[packet-099] 014 reader_comparison
+[packet-099] 015 decision
+[packet-099] 016 decision
+[packet-099] 017 packet_completed
+packet-099 · system1 · APPROVE · ../benchmark-run/packet-099/system1/report.html
+packet-099 · hybrid · APPROVE · ../benchmark-run/packet-099/hybrid/report.html
+[packet-098] 011 api_response
+[packet-098] 012 api_result
+packet-098/blind-review: 30.3s, USD 0.02287
+[packet-098] 013 reader_check
+[packet-098] 014 reader_comparison
+[packet-098] 015 decision
+[packet-098] 016 decision
+[packet-098] 017 packet_completed
+packet-098 · system1 · APPROVE · ../benchmark-run/packet-098/system1/report.html
+packet-098 · hybrid · APPROVE · ../benchmark-run/packet-098/hybrid/report.html

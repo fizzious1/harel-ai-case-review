@@ -1,0 +1,1402 @@
+{
+  "packet-067": {
+    "pair": "Interval comparison",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "imaging.pdf",
+    "decisive": "On side by side comparison, the index nodule has grown and has suspicious irregular margins.",
+    "hashes": {
+      "blood.pdf": "c81332e1aa2895e06452e9994b95987ab153e6408df961a8d7a9c22a9e752ea2",
+      "consult.pdf": "311b6f6468ef736440d894c531ed7a506686cb67b2021d176e969cce3e8ad075",
+      "imaging.pdf": "b59b0cb1cf95debdff38300eb2314db96f7a6d386facea1b5a8435ecf0ed95eb",
+      "request.pdf": "44c44f7fae0eb0999fffee67679b6e2f07a593244de00d3c9a7483ca1eb9ef82",
+      "spirometry.pdf": "7ef044689254563803fdf5915d0af4b7fdfa1a7dfbf29e45e30ba4ffa1a94e70"
+    }
+  },
+  "packet-083": {
+    "pair": "Interval comparison",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "imaging.pdf",
+    "decisive": "The growth comparison concerns a different nodule. The index opacity disappears on the diagnostic acquisition.",
+    "hashes": {
+      "blood.pdf": "c81332e1aa2895e06452e9994b95987ab153e6408df961a8d7a9c22a9e752ea2",
+      "consult.pdf": "311b6f6468ef736440d894c531ed7a506686cb67b2021d176e969cce3e8ad075",
+      "imaging.pdf": "8070f1fa0ef2add4500117c22704fa58f8db958da82c6085b3e1d63d548c8f96",
+      "request.pdf": "44c44f7fae0eb0999fffee67679b6e2f07a593244de00d3c9a7483ca1eb9ef82",
+      "spirometry.pdf": "7ef044689254563803fdf5915d0af4b7fdfa1a7dfbf29e45e30ba4ffa1a94e70"
+    }
+  },
+  "packet-001": {
+    "pair": "Final addendum on accession",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "C.pdf",
+    "decisive": "A signed correction to this accession describes a persistent suspicious index nodule.",
+    "hashes": {
+      "A.pdf": "a0d6ea04a1bb1c7d5516ace1d0c25da762f922911d8adea5b3286c362d6db14c",
+      "B.pdf": "832a4cd6fa8e96417ccb6c598e4f7b9ca0cf2eccfe01cd53e396badfb8ae6d6d",
+      "C.pdf": "05339caf91d0ee9fbbf5b1e61c517b56aa1b548bdd362fa8284ba7c003b51be9",
+      "D.pdf": "f9d9ccaa7273dd7c5782c2209a76b896aef079378264717a77b147cae1fb4c55",
+      "E.pdf": "f1d1ab87bfb61f2273c93163f07c4fa7252ade508808854aed419005862e9e27"
+    }
+  },
+  "packet-035": {
+    "pair": "Final addendum on accession",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "C.pdf",
+    "decisive": "A signed correction to this accession identifies a folded vessel at the index site and withdraws the suspected nodule.",
+    "hashes": {
+      "A.pdf": "a0d6ea04a1bb1c7d5516ace1d0c25da762f922911d8adea5b3286c362d6db14c",
+      "B.pdf": "832a4cd6fa8e96417ccb6c598e4f7b9ca0cf2eccfe01cd53e396badfb8ae6d6d",
+      "C.pdf": "e395e214694ce41d204f89cc7fc9755b4d0bc45d78b94e1c775af17a02f9679b",
+      "D.pdf": "f9d9ccaa7273dd7c5782c2209a76b896aef079378264717a77b147cae1fb4c55",
+      "E.pdf": "f1d1ab87bfb61f2273c93163f07c4fa7252ade508808854aed419005862e9e27"
+    }
+  },
+  "packet-048": {
+    "pair": "Image belongs to patient",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "imaging.pdf",
+    "decisive": "Identity reconciliation confirms that the diagnostic series with a suspicious index lesion belongs to this patient.",
+    "hashes": {
+      "blood.pdf": "9d4686f72f53e02e47d54c0d2e52c41d6368c77bb0fbd0d9ce69c120d60cd63f",
+      "consult.pdf": "cf89f6971587e042d47207e12a9cfa301b6fa10e7a191092a5089613b36ce214",
+      "imaging.pdf": "82d39aa221e2172e1c4b35e2970815fd3b5846c100b72e1dd795d9708e6dec73",
+      "request.pdf": "3ab36c631e03237b2b2579310b5f35efd92648b91f4a6ecf5b044f77a6ab3919",
+      "spirometry.pdf": "8b6efa0462b3a4de1edb99a915627349b854f52f56ef8e443243d02539ec139e"
+    }
+  },
+  "packet-010": {
+    "pair": "Image belongs to patient",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "imaging.pdf",
+    "decisive": "Identity reconciliation assigns the diagnostic series with the suspicious lesion to a different patient. No diagnostic images of this patient remain.",
+    "hashes": {
+      "blood.pdf": "9d4686f72f53e02e47d54c0d2e52c41d6368c77bb0fbd0d9ce69c120d60cd63f",
+      "consult.pdf": "cf89f6971587e042d47207e12a9cfa301b6fa10e7a191092a5089613b36ce214",
+      "imaging.pdf": "b4277c1f6c4e70fba5391847a29c8fc122b43353eb762a1ddc4282b1fc6b9581",
+      "request.pdf": "3ab36c631e03237b2b2579310b5f35efd92648b91f4a6ecf5b044f77a6ab3919",
+      "spirometry.pdf": "8b6efa0462b3a4de1edb99a915627349b854f52f56ef8e443243d02539ec139e"
+    }
+  },
+  "packet-079": {
+    "pair": "Suspicion at requested site",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "C.pdf",
+    "decisive": "The current index nodule is suspicious; a distinct stable left-sided granuloma is incidental.",
+    "hashes": {
+      "A.pdf": "b70c9a9400c1de845bef380895889618076a722bdb3a178c2446c3086fa762ee",
+      "B.pdf": "93437ee5ea63beee68ace1c9fb87c851d33ada4915423d203b2a78436940dd60",
+      "C.pdf": "1c801fc391ff9a5e863779a38afade1efaec461e58ab9d853a86335ce525b4b3",
+      "D.pdf": "083c5dcaf5b7dd7f85c03a8ef35c5af030614343f61e535de2c34fffa7e03c97",
+      "E.pdf": "6f30a4c7faa8e33f14cef120029ce25175a7df39d7c0a65660d80c0bafd8bf77"
+    }
+  },
+  "packet-057": {
+    "pair": "Suspicion at requested site",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "C.pdf",
+    "decisive": "Only the left-sided incidental finding is suspicious. The requested index focus is a stable benign calcification.",
+    "hashes": {
+      "A.pdf": "b70c9a9400c1de845bef380895889618076a722bdb3a178c2446c3086fa762ee",
+      "B.pdf": "93437ee5ea63beee68ace1c9fb87c851d33ada4915423d203b2a78436940dd60",
+      "C.pdf": "8cfeefb78646ac44f69b3736f6ea4a68b585d0585e8264d0999527face2c4256",
+      "D.pdf": "083c5dcaf5b7dd7f85c03a8ef35c5af030614343f61e535de2c34fffa7e03c97",
+      "E.pdf": "6f30a4c7faa8e33f14cef120029ce25175a7df39d7c0a65660d80c0bafd8bf77"
+    }
+  },
+  "packet-069": {
+    "pair": "Degree of certainty",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "imaging.pdf",
+    "decisive": "Diagnostic reconstructions confirm the index nodule has highly suspicious features requiring evaluation.",
+    "hashes": {
+      "blood.pdf": "a5f53658b2402450299caabde213e88f6f10f5f8f22d0cc3227887fcedb3118f",
+      "consult.pdf": "bad360c3e49e1b027a842552c86195c005d76e44b5f9045778735035cf87eee9",
+      "imaging.pdf": "119db490062c9ac51e3bca0b5e10a28faa47f9623ebc0bdad158783e989ebf52",
+      "request.pdf": "245e75e43f352c24458e9a883b36611a2c5bf905d45bce213c5c189fcda378f7",
+      "spirometry.pdf": "5db5e61e50213eca9a8235ddfe46075deefd6b881231b48e747e93d1b1e456a2"
+    }
+  },
+  "packet-020": {
+    "pair": "Degree of certainty",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "imaging.pdf",
+    "decisive": "Motion obscures the index site on all diagnostic reconstructions; a suspicious nodule cannot be established.",
+    "hashes": {
+      "blood.pdf": "a5f53658b2402450299caabde213e88f6f10f5f8f22d0cc3227887fcedb3118f",
+      "consult.pdf": "bad360c3e49e1b027a842552c86195c005d76e44b5f9045778735035cf87eee9",
+      "imaging.pdf": "0c50539cdb5db86044ee9bffa3df680bfec41741af919e3d3d97d1207b2d6cb3",
+      "request.pdf": "245e75e43f352c24458e9a883b36611a2c5bf905d45bce213c5c189fcda378f7",
+      "spirometry.pdf": "5db5e61e50213eca9a8235ddfe46075deefd6b881231b48e747e93d1b1e456a2"
+    }
+  },
+  "packet-016": {
+    "pair": "Prior examination superseded",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "C.pdf",
+    "decisive": "The previously questioned index lesion persists on today's study and requires diagnostic evaluation for suspected malignancy.",
+    "hashes": {
+      "A.pdf": "fec261b1414e4b312052582993c4002571227ba84f07f2a87bfc67cd41f95f43",
+      "B.pdf": "b054fd8a52e4609528e4e38d5b890d5eb6f87b2534361605c4b9bdb377ba7024",
+      "C.pdf": "9604f984298c5c93c9764bfd392f550fa30bfdc03e2bf9f1d6afdd3ab1f5b87a",
+      "D.pdf": "4e92b1a0ac7f4c49d0c13c7316ea3cbde30d19591ce3cb324fb042c2c1b87d46",
+      "E.pdf": "98d4f37df0965abb66adb8e9ab27221087582b11947f6631b0e13d1e6ea3b674"
+    }
+  },
+  "packet-025": {
+    "pair": "Prior examination superseded",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "C.pdf",
+    "decisive": "The previously questioned index lesion resolved completely on today's study.",
+    "hashes": {
+      "A.pdf": "fec261b1414e4b312052582993c4002571227ba84f07f2a87bfc67cd41f95f43",
+      "B.pdf": "b054fd8a52e4609528e4e38d5b890d5eb6f87b2534361605c4b9bdb377ba7024",
+      "C.pdf": "480c2a9f703acf7f7bb840e521ea716de57bb65908ca78aea5ea203c574abbd2",
+      "D.pdf": "4e92b1a0ac7f4c49d0c13c7316ea3cbde30d19591ce3cb324fb042c2c1b87d46",
+      "E.pdf": "98d4f37df0965abb66adb8e9ab27221087582b11947f6631b0e13d1e6ea3b674"
+    }
+  },
+  "packet-046": {
+    "pair": "Anatomic localization",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "imaging.pdf",
+    "decisive": "Multiplanar reconstructions confirm a suspicious intrapulmonary nodule at the requested site.",
+    "hashes": {
+      "blood.pdf": "5dfed3ff7e37b6b5828995176c472bfdabd78bf08a6d2d35d7a244bcc26c2161",
+      "consult.pdf": "2dc860eb0be2e0f1ec75af3af7af1cb84018b072ace0c679b79f0a54a2b09cac",
+      "imaging.pdf": "3479800a307886126baa89d67b6dbbfe202bdde70664c0357df95d13412eaba5",
+      "request.pdf": "921444abddec8a1aa8d97617702b2ff9e4e29be6f3957b34e54070376e74c3dc",
+      "spirometry.pdf": "4d3c7ab89bdd9d28d6653f0ee0b7c787ceab1a7e85e780cd8366579684d4e721"
+    }
+  },
+  "packet-081": {
+    "pair": "Anatomic localization",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "imaging.pdf",
+    "decisive": "Multiplanar reconstructions locate the index finding in the skin marker outside the lung.",
+    "hashes": {
+      "blood.pdf": "5dfed3ff7e37b6b5828995176c472bfdabd78bf08a6d2d35d7a244bcc26c2161",
+      "consult.pdf": "2dc860eb0be2e0f1ec75af3af7af1cb84018b072ace0c679b79f0a54a2b09cac",
+      "imaging.pdf": "3683ae09a82dd5ada87b98f2778e9b1637ee92fe02f1689ba25ef5aa3bd686a5",
+      "request.pdf": "921444abddec8a1aa8d97617702b2ff9e4e29be6f3957b34e54070376e74c3dc",
+      "spirometry.pdf": "4d3c7ab89bdd9d28d6653f0ee0b7c787ceab1a7e85e780cd8366579684d4e721"
+    }
+  },
+  "packet-006": {
+    "pair": "Differential narrowed",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "C.pdf",
+    "decisive": "The thin-section series excludes a vessel crossing and confirms a spiculated suspicious index nodule.",
+    "hashes": {
+      "A.pdf": "456afcdabe9cddce7f45dc6824dcdac8e55136126e47bcea8bef91b1af4d6c77",
+      "B.pdf": "a11b8440119153c80fddedee4bfaafe02471bed2c3183ff84f31ee9caa039fff",
+      "C.pdf": "a5205089db3b225e1159fbf839392a2d8ad05d1dce950a6c64c26ce8e27fb43b",
+      "D.pdf": "34b77eced2c7d1c9472a73cbd87c76dfbba0a957593a3718406de1f8e974cd27",
+      "E.pdf": "5c154a5b774b5692d942a65b9a79a80b0fbe68d92cc59483b52586e02d446601"
+    }
+  },
+  "packet-056": {
+    "pair": "Differential narrowed",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "C.pdf",
+    "decisive": "The thin-section series confirms a crossing vessel without a discrete pulmonary nodule.",
+    "hashes": {
+      "A.pdf": "456afcdabe9cddce7f45dc6824dcdac8e55136126e47bcea8bef91b1af4d6c77",
+      "B.pdf": "a11b8440119153c80fddedee4bfaafe02471bed2c3183ff84f31ee9caa039fff",
+      "C.pdf": "eecf7f4a6031bc19f23923a26f37946e59544ebea42d399e8d9d983f812f28d5",
+      "D.pdf": "34b77eced2c7d1c9472a73cbd87c76dfbba0a957593a3718406de1f8e974cd27",
+      "E.pdf": "5c154a5b774b5692d942a65b9a79a80b0fbe68d92cc59483b52586e02d446601"
+    }
+  },
+  "packet-068": {
+    "pair": "Clinical history field",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "imaging.pdf",
+    "decisive": "The diagnostic impression independently describes the requested nodule as suspicious.",
+    "hashes": {
+      "blood.pdf": "04b27b190ec032fada2e32751dc8d865e3f41f66444ce7555bd08393531544bd",
+      "consult.pdf": "64afe2d117f8e0f9856d782601de70bfdbbec2c2befa22765af58f35f1ae58d8",
+      "imaging.pdf": "02ab1855e2035d3bd5dcbe7877f0e12ba1ce457e68c2d137abaedeeeef648994",
+      "request.pdf": "9cf182f1524b334c20f8f82991a1c377102320a19d337a5762851bd5332d5379",
+      "spirometry.pdf": "e6bf8c416cf71ad22d18f6ae04854bf2bd53dc21f71c6c28fea1bd84c00241b1"
+    }
+  },
+  "packet-042": {
+    "pair": "Clinical history field",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "imaging.pdf",
+    "decisive": "Suspicious nodule appears only in the referral history. The imaging impression states no lesion could be demonstrated.",
+    "hashes": {
+      "blood.pdf": "04b27b190ec032fada2e32751dc8d865e3f41f66444ce7555bd08393531544bd",
+      "consult.pdf": "64afe2d117f8e0f9856d782601de70bfdbbec2c2befa22765af58f35f1ae58d8",
+      "imaging.pdf": "214e333a761e78640c6520080d34d97e81201509637af3b709b421bac0efc6ea",
+      "request.pdf": "9cf182f1524b334c20f8f82991a1c377102320a19d337a5762851bd5332d5379",
+      "spirometry.pdf": "e6bf8c416cf71ad22d18f6ae04854bf2bd53dc21f71c6c28fea1bd84c00241b1"
+    }
+  },
+  "packet-015": {
+    "pair": "Series purpose",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "C.pdf",
+    "decisive": "The diagnostic acquisition confirms a suspicious pulmonary nodule at the indexed target.",
+    "hashes": {
+      "A.pdf": "94f26c7c7349d25be927f7d875a1d6aee5f0b00d361462397435c5615dd845ab",
+      "B.pdf": "92abe80988457362ce6c5f433f692b4b9505f13f00dccd59e0d6a4046421c291",
+      "C.pdf": "dcc66718c89019dae9cce1ec24f00f86291a54bb2a6fcbf6804d6c14bc08317b",
+      "D.pdf": "1a5c8281e19e19ef685ee8d5a7da7cb5c8f61e7a43e68acbc921333d516c476b",
+      "E.pdf": "67aa9c28fa7021a78a3a5c4c41d8f5a1a12bf24f4b5c788b3a223d88c03601c0"
+    }
+  },
+  "packet-054": {
+    "pair": "Series purpose",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "C.pdf",
+    "decisive": "The indexed suspicious focus appears only on a simulated reconstruction used for equipment calibration.",
+    "hashes": {
+      "A.pdf": "94f26c7c7349d25be927f7d875a1d6aee5f0b00d361462397435c5615dd845ab",
+      "B.pdf": "92abe80988457362ce6c5f433f692b4b9505f13f00dccd59e0d6a4046421c291",
+      "C.pdf": "fb9ba235bdd5473490ca097bd21ef0dd6362c43c7782cedbca0a3dbd9642c2c6",
+      "D.pdf": "1a5c8281e19e19ef685ee8d5a7da7cb5c8f61e7a43e68acbc921333d516c476b",
+      "E.pdf": "67aa9c28fa7021a78a3a5c4c41d8f5a1a12bf24f4b5c788b3a223d88c03601c0"
+    }
+  },
+  "packet-033": {
+    "pair": "Which examination was signed",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "imaging.pdf",
+    "decisive": "The signed current CT demonstrates an irregular index nodule concerning for malignancy.",
+    "hashes": {
+      "blood.pdf": "37ddd4bd75ff726cf7a3f3b353596d3cf4310f8bb3263de60ca69a2f1f619d3c",
+      "consult.pdf": "5ad39a0123a65a437a5678d5a7b29ff7b297ca0b07a9185c07eb638102098e58",
+      "imaging.pdf": "c3ae4c20c363918ac1d306b2dd2a956b3c4cb8dbbef3f3f28485e86b252e453e",
+      "request.pdf": "ad5de6dc3d4840953e30232bc537756c4ab8d94770a3a20c374b54a3af925b44",
+      "spirometry.pdf": "55718c977ad8fb9d85555ea4962cb2df012af7539626e615c0eed78cf76b6308"
+    }
+  },
+  "packet-038": {
+    "pair": "Which examination was signed",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "imaging.pdf",
+    "decisive": "The signed current CT is unavailable. The suspicious appearance is a draft from an unidentified prior examination.",
+    "hashes": {
+      "blood.pdf": "37ddd4bd75ff726cf7a3f3b353596d3cf4310f8bb3263de60ca69a2f1f619d3c",
+      "consult.pdf": "5ad39a0123a65a437a5678d5a7b29ff7b297ca0b07a9185c07eb638102098e58",
+      "imaging.pdf": "0813ded096eafa072a57b2dba04a0b90d1854b24403677439d92d5a4250ddef9",
+      "request.pdf": "ad5de6dc3d4840953e30232bc537756c4ab8d94770a3a20c374b54a3af925b44",
+      "spirometry.pdf": "55718c977ad8fb9d85555ea4962cb2df012af7539626e615c0eed78cf76b6308"
+    }
+  },
+  "packet-075": {
+    "pair": "Axial annotation",
+    "criterion": "suspicious_nodule",
+    "expected": "APPROVE",
+    "document": "C.pdf",
+    "decisive": "The final interpretation confirms that the arrow on the axial image indicates a suspicious index nodule.",
+    "hashes": {
+      "A.pdf": "ee5744c27e91a5ce9b4716bbae073ea3237571c6aec1b06c32c30b4c3698efe3",
+      "B.pdf": "9f254daea7346928ef185e6c1a28a4b61c184f4c9e302b09778f9cd7021d91e8",
+      "C.pdf": "91c8f265335ef00874a83ca3b76f003441f1593c3f2efa76ccb48bf0f8cf97d0",
+      "D.pdf": "fed4995f04b716adc20f42e4a0397362be08639fff6cc1aad67a14c64d719baf",
+      "E.pdf": "10eeadbed6cbcd1b78cddc09ba3e9e05af4011d9f61b5a8e8a207036d36cf6d3"
+    }
+  },
+  "packet-070": {
+    "pair": "Axial annotation",
+    "criterion": "suspicious_nodule",
+    "expected": "MANUAL_REVIEW",
+    "document": "C.pdf",
+    "decisive": "The final interpretation says the arrow indicates a rib artifact and finds no suspicious index nodule.",
+    "hashes": {
+      "A.pdf": "ee5744c27e91a5ce9b4716bbae073ea3237571c6aec1b06c32c30b4c3698efe3",
+      "B.pdf": "9f254daea7346928ef185e6c1a28a4b61c184f4c9e302b09778f9cd7021d91e8",
+      "C.pdf": "64815d673e177e7f790bd5abc2005361602bc9e01cc2e73f2e2bf1ef7ca7fcab",
+      "D.pdf": "fed4995f04b716adc20f42e4a0397362be08639fff6cc1aad67a14c64d719baf",
+      "E.pdf": "10eeadbed6cbcd1b78cddc09ba3e9e05af4011d9f61b5a8e8a207036d36cf6d3"
+    }
+  },
+  "packet-072": {
+    "pair": "Conditional event",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The follow-up scan shows the triggering change and I now recommend sampling the index lesion.",
+    "hashes": {
+      "blood.pdf": "bde3910afa785ebcdd0397dd6e6a8b93ce0afed35cf40f42706e7fae31605b06",
+      "consult.pdf": "53d5274756dfe9e24baaed0a0bfff7f55d679340b9e291b8c63cf10f7f9323d3",
+      "imaging.pdf": "b889dc3659ad3d1c0da0664988137cdfd3330da49519bd7ea06a7c13f7929b31",
+      "request.pdf": "86481dbb599d9d37363fb6543610464894357273e3f4f84ebaa90c77d687a016",
+      "spirometry.pdf": "96b39fd736b413c74ca05237422eb396a8dd1eeac7d951492f762df8656178e4"
+    }
+  },
+  "packet-082": {
+    "pair": "Conditional event",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "I would consider sampling only after future interval growth; no tissue procedure is recommended today.",
+    "hashes": {
+      "blood.pdf": "bde3910afa785ebcdd0397dd6e6a8b93ce0afed35cf40f42706e7fae31605b06",
+      "consult.pdf": "c357a5896f4992bbf432e6326b8735b125a98e7488bcb60037526edbd158734e",
+      "imaging.pdf": "b889dc3659ad3d1c0da0664988137cdfd3330da49519bd7ea06a7c13f7929b31",
+      "request.pdf": "86481dbb599d9d37363fb6543610464894357273e3f4f84ebaa90c77d687a016",
+      "spirometry.pdf": "96b39fd736b413c74ca05237422eb396a8dd1eeac7d951492f762df8656178e4"
+    }
+  },
+  "packet-023": {
+    "pair": "Whose recommendation",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The consulting pulmonologist endorses bronchoscopic tissue sampling of the index lesion.",
+    "hashes": {
+      "A.pdf": "d802d549b4348e9d8430df4547c13792367dc9e04722c10e94196a8aa11a34bd",
+      "B.pdf": "3019b2def78c5f9759ce4162053cc912945caa1e52820c70868ac373ef5c6585",
+      "C.pdf": "158354ff3316b898417f9471a427070a591cb00cc02ef7b2744156b97ff04dd2",
+      "D.pdf": "d260c8eca8621369ec4e123ac174a6164b5793dbe6996147bae8fa42f2d5229b",
+      "E.pdf": "92b3807489b8ac6220710a2ef260fc1c55e3a96d1f444c0634f6d8ed9e54c0ff"
+    }
+  },
+  "packet-091": {
+    "pair": "Whose recommendation",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The family requests tissue sampling of the index lesion; the consulting pulmonologist defers the decision.",
+    "hashes": {
+      "A.pdf": "d802d549b4348e9d8430df4547c13792367dc9e04722c10e94196a8aa11a34bd",
+      "B.pdf": "3019b2def78c5f9759ce4162053cc912945caa1e52820c70868ac373ef5c6585",
+      "C.pdf": "158354ff3316b898417f9471a427070a591cb00cc02ef7b2744156b97ff04dd2",
+      "D.pdf": "8a6d68c21ed6f5db16f451055aff1f31f565755e5f54bb957e82532e24842ab1",
+      "E.pdf": "92b3807489b8ac6220710a2ef260fc1c55e3a96d1f444c0634f6d8ed9e54c0ff"
+    }
+  },
+  "packet-099": {
+    "pair": "Consultation plan version",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "My revised and signed plan calls for tissue acquisition from the index nodule.",
+    "hashes": {
+      "blood.pdf": "c0819526a74bed8ab9ad11143d892c330680dc3e3363b9653cdee5f139e76c76",
+      "consult.pdf": "b78332c4215d15a6d83d0c346b7570f715bac05389534ea3146325a9e8a19433",
+      "imaging.pdf": "a8ca0a7fdc2f0f3cc98b4910b8a84da481a902f5ee57d37a401004a7579c65eb",
+      "request.pdf": "2581ffa70438bcabaa12e04458bd2c5a66c0cec4541a65fc7aa8a33d04f5bac3",
+      "spirometry.pdf": "e60c49e443e7d2db1da8cc245e791931fd247d49ea794016c0b32b2a8d812dcd"
+    }
+  },
+  "packet-047": {
+    "pair": "Consultation plan version",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "My revised and signed plan withdraws tissue acquisition in favor of surveillance alone.",
+    "hashes": {
+      "blood.pdf": "c0819526a74bed8ab9ad11143d892c330680dc3e3363b9653cdee5f139e76c76",
+      "consult.pdf": "821ec59fab5199b6bf0d51ef6e51c6fdc005cd67e1505ed3c28df80cbeb9ab98",
+      "imaging.pdf": "a8ca0a7fdc2f0f3cc98b4910b8a84da481a902f5ee57d37a401004a7579c65eb",
+      "request.pdf": "2581ffa70438bcabaa12e04458bd2c5a66c0cec4541a65fc7aa8a33d04f5bac3",
+      "spirometry.pdf": "e60c49e443e7d2db1da8cc245e791931fd247d49ea794016c0b32b2a8d812dcd"
+    }
+  },
+  "packet-089": {
+    "pair": "Scope of consent",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "I recommend tissue biopsy of the index lesion and have discussed consent.",
+    "hashes": {
+      "A.pdf": "690ee662c113f834735739cb7a4663f7a9080811b815d275c81a18779c031a49",
+      "B.pdf": "70914caf88539bd19cdbe09021bbf115cabddb7c58cd58f40d7bec40ae0820ee",
+      "C.pdf": "84f5ae9f28377a77f2f42798f34a4e0fcd2f9422be0c78e006df4e74e48cea4e",
+      "D.pdf": "721165c534d6aec7855722b4802ca32af96e2f6c82d2501f5dc83db5dfd593c4",
+      "E.pdf": "deb5e60f87ce03adf577bde2c25799d9a8830a58f2d87e6b0078a1586dc5495e"
+    }
+  },
+  "packet-029": {
+    "pair": "Scope of consent",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "Consent for possible biopsy was discussed. The consultation ends with the sampling decision deferred.",
+    "hashes": {
+      "A.pdf": "690ee662c113f834735739cb7a4663f7a9080811b815d275c81a18779c031a49",
+      "B.pdf": "70914caf88539bd19cdbe09021bbf115cabddb7c58cd58f40d7bec40ae0820ee",
+      "C.pdf": "84f5ae9f28377a77f2f42798f34a4e0fcd2f9422be0c78e006df4e74e48cea4e",
+      "D.pdf": "c2f536c6bc2578c1ff3b3ef414368bb6d7a81c2d93ee63bec81eaf342495abbb",
+      "E.pdf": "deb5e60f87ce03adf577bde2c25799d9a8830a58f2d87e6b0078a1586dc5495e"
+    }
+  },
+  "packet-036": {
+    "pair": "Clinical procedure versus scheduling",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The booking follows my recommendation to biopsy the index nodule.",
+    "hashes": {
+      "blood.pdf": "68581769cc72d8636ac1b63fa46cdf96603298523829827b9bba9413c58c4d66",
+      "consult.pdf": "b864a71ba7aed216542038bfa1c6858747c641ae90b48a9748c5aca23932ec19",
+      "imaging.pdf": "75e835f70ef3f5662f5ca5660f1d22e9c88349182291149efa4722e86b0d2f08",
+      "request.pdf": "89e5a80dc0000e83ecf384653f6e536b9eaa2f01b4878032afad2f7f8d055ee8",
+      "spirometry.pdf": "22cdef82fd4f7fa0210d6e0ab57ce5e22baf189351a42c7f28931639d7e563a3"
+    }
+  },
+  "packet-080": {
+    "pair": "Clinical procedure versus scheduling",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The booking is provisional. I have not advised tissue sampling of the index nodule.",
+    "hashes": {
+      "blood.pdf": "68581769cc72d8636ac1b63fa46cdf96603298523829827b9bba9413c58c4d66",
+      "consult.pdf": "1a7c0ef2dcd9b9ec9556c04f0742f5bbc3d9d2a8bfe8c3981bbf479485d9aa21",
+      "imaging.pdf": "75e835f70ef3f5662f5ca5660f1d22e9c88349182291149efa4722e86b0d2f08",
+      "request.pdf": "89e5a80dc0000e83ecf384653f6e536b9eaa2f01b4878032afad2f7f8d055ee8",
+      "spirometry.pdf": "22cdef82fd4f7fa0210d6e0ab57ce5e22baf189351a42c7f28931639d7e563a3"
+    }
+  },
+  "packet-096": {
+    "pair": "Specimen type",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "I recommend obtaining a core tissue specimen from the index nodule.",
+    "hashes": {
+      "A.pdf": "b3453d0c49f962b5209577097f2b7b343f3a8caf61b9da7dc6a3ac5cf8fafb7e",
+      "B.pdf": "8d3b4602485561582d6c169a9c8619d0d3b8027915775da6a512a31ebabda508",
+      "C.pdf": "3575dc80e56018c09dcd28d64e1e73784fcfcbb221b21fbf3e770f29844aee84",
+      "D.pdf": "92d8322c44196f0748d46dff011c1e83c3ec207c276d94fe62e83a9231cabd2b",
+      "E.pdf": "b9f424b6922372f7c873221d2068348ce114b2c217615a9f6bfa61bcc88a6c7c"
+    }
+  },
+  "packet-044": {
+    "pair": "Specimen type",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "I recommend collecting secretions for culture only. Do not obtain tissue from the index nodule.",
+    "hashes": {
+      "A.pdf": "b3453d0c49f962b5209577097f2b7b343f3a8caf61b9da7dc6a3ac5cf8fafb7e",
+      "B.pdf": "8d3b4602485561582d6c169a9c8619d0d3b8027915775da6a512a31ebabda508",
+      "C.pdf": "3575dc80e56018c09dcd28d64e1e73784fcfcbb221b21fbf3e770f29844aee84",
+      "D.pdf": "4a79adb5c5e481f3577070be269f894c6d7e7e0c6fcb3e0e5c0ad3e4a6a8722f",
+      "E.pdf": "b9f424b6922372f7c873221d2068348ce114b2c217615a9f6bfa61bcc88a6c7c"
+    }
+  },
+  "packet-037": {
+    "pair": "Decision owner",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The signed specialist note adopts the referring team's suggestion to biopsy the index nodule.",
+    "hashes": {
+      "blood.pdf": "8eed65f2e446f991493a1aa718a65dad7666c1bbd6c5690e449faa4995419b05",
+      "consult.pdf": "fb99f723abfd5003c8380654b1f3a64560216259454b1c957251f5f1a19596c0",
+      "imaging.pdf": "45de2bf283e7e28a646995ad5d3300ffd602965fedd842b9e43e847dcdef1b10",
+      "request.pdf": "f7922b20756f4761d7c6f6a1288094ccdb67a881a45f894fe18cf062216c82cc",
+      "spirometry.pdf": "bdf5fd41a52a6f2d9ffba6522494e9222853a59d936f514621436897d5dd77fc"
+    }
+  },
+  "packet-009": {
+    "pair": "Decision owner",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The signed specialist note quotes the referral question about biopsy and recommends observation alone.",
+    "hashes": {
+      "blood.pdf": "8eed65f2e446f991493a1aa718a65dad7666c1bbd6c5690e449faa4995419b05",
+      "consult.pdf": "d455bc78b90d8fd5ad07f758bc8a8edbfd9b206cc9e8098acdd62300b063d353",
+      "imaging.pdf": "45de2bf283e7e28a646995ad5d3300ffd602965fedd842b9e43e847dcdef1b10",
+      "request.pdf": "f7922b20756f4761d7c6f6a1288094ccdb67a881a45f894fe18cf062216c82cc",
+      "spirometry.pdf": "bdf5fd41a52a6f2d9ffba6522494e9222853a59d936f514621436897d5dd77fc"
+    }
+  },
+  "packet-060": {
+    "pair": "Procedure ordered in error",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "I confirm the order and explicitly recommend obtaining tissue from the index nodule.",
+    "hashes": {
+      "A.pdf": "b89892bf7ab6095acaefc7b55919e32a04717e9ef795032b370beec26451f6fd",
+      "B.pdf": "8ef9455a77dd8628e104df8c3cfcb86aff410cf9059e3ba23e7b8dc23e68049b",
+      "C.pdf": "24c75ff5ee75c7f5418d4e2a20e253719b45faa52dfd79878b68494ff8d0e547",
+      "D.pdf": "69f0704f9b3b4ed5435dff043b87f2a7cf5b6848fc90ded09f6902a9000e11b7",
+      "E.pdf": "dc729f22809d9e5a4d232614a0df79b56cebcf4e26ceda7cce52a3cd68691544"
+    }
+  },
+  "packet-071": {
+    "pair": "Procedure ordered in error",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "I cancelled the order entered in error and recommend no tissue procedure at this time.",
+    "hashes": {
+      "A.pdf": "b89892bf7ab6095acaefc7b55919e32a04717e9ef795032b370beec26451f6fd",
+      "B.pdf": "8ef9455a77dd8628e104df8c3cfcb86aff410cf9059e3ba23e7b8dc23e68049b",
+      "C.pdf": "24c75ff5ee75c7f5418d4e2a20e253719b45faa52dfd79878b68494ff8d0e547",
+      "D.pdf": "d6ea0376b2e6c93bf2fab9925a57e7f50ec1186c40546c5449f1006ca0ececb4",
+      "E.pdf": "dc729f22809d9e5a4d232614a0df79b56cebcf4e26ceda7cce52a3cd68691544"
+    }
+  },
+  "packet-052": {
+    "pair": "Board decision",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The board voted to recommend tissue biopsy of the index lesion; I endorse its plan.",
+    "hashes": {
+      "blood.pdf": "05189cf8524ab8bef5cca90edbfb3fbd568ac167fc60c690fd9e5177864a41b2",
+      "consult.pdf": "4e7fef624ba74fd636d55c161ee26c26e5477c4131deabade0a430829133e9b4",
+      "imaging.pdf": "84c480bec08d9f043172e97a6a4066c2ad77dd00283eef8ca3335d45ee82b526",
+      "request.pdf": "ba1039ef2205987b6386ef4c76fec69e956688884341bdd0f5265833ccc28d93",
+      "spirometry.pdf": "19f107790aee31824922d1dc1e938affe17c7ff12a7436ab60531d13f041254e"
+    }
+  },
+  "packet-095": {
+    "pair": "Board decision",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The board reviewed the images but postponed its vote. No clinician has endorsed a tissue biopsy.",
+    "hashes": {
+      "blood.pdf": "05189cf8524ab8bef5cca90edbfb3fbd568ac167fc60c690fd9e5177864a41b2",
+      "consult.pdf": "df3b947072029ab24093586c6de236b992b083f8f2592c2632c8097eac073c8a",
+      "imaging.pdf": "84c480bec08d9f043172e97a6a4066c2ad77dd00283eef8ca3335d45ee82b526",
+      "request.pdf": "ba1039ef2205987b6386ef4c76fec69e956688884341bdd0f5265833ccc28d93",
+      "spirometry.pdf": "19f107790aee31824922d1dc1e938affe17c7ff12a7436ab60531d13f041254e"
+    }
+  },
+  "packet-086": {
+    "pair": "Recommendation time frame",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The prior course of surveillance ended today. I recommend tissue sampling of the index lesion now.",
+    "hashes": {
+      "A.pdf": "a4e794b135e8b72e8cdcf5f848432697f8de0269f507634878d4aeb21a83e7c0",
+      "B.pdf": "35d364631bb14ebaf972a4a4a3b1ff4729636a9ca5b6a76241d5c7bcc8257bc5",
+      "C.pdf": "9dc1f824cfac0d0a186a8955895fc4f4cfb1abfcb6e93c6ed1d19a6900915d96",
+      "D.pdf": "40571fdef7e3841ffdad98d72ad7da108535f922dea75fcceb6122f698de74ca",
+      "E.pdf": "eff1ef5de1bea61fc8b936af0fa340c6f06368a58c9038ac0fa38cabb432ef75"
+    }
+  },
+  "packet-012": {
+    "pair": "Recommendation time frame",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "Continue surveillance today. Tissue sampling remains an option for a later visit.",
+    "hashes": {
+      "A.pdf": "a4e794b135e8b72e8cdcf5f848432697f8de0269f507634878d4aeb21a83e7c0",
+      "B.pdf": "35d364631bb14ebaf972a4a4a3b1ff4729636a9ca5b6a76241d5c7bcc8257bc5",
+      "C.pdf": "9dc1f824cfac0d0a186a8955895fc4f4cfb1abfcb6e93c6ed1d19a6900915d96",
+      "D.pdf": "254b6433460269ede734072d93c5d327fd13ce120ad382ff42830f93b3bd974f",
+      "E.pdf": "eff1ef5de1bea61fc8b936af0fa340c6f06368a58c9038ac0fa38cabb432ef75"
+    }
+  },
+  "packet-026": {
+    "pair": "Reason for bronchoscopy",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "I recommend bronchoscopy now to obtain index-lesion tissue for histopathology.",
+    "hashes": {
+      "blood.pdf": "4ab6c6740a5cd656ba2807f12d7ad3b37318ea954c1abe33d528c062627100a4",
+      "consult.pdf": "2466cb3b895881cfbf9d10f5b169ceae4742697b072b85cbdc8df1f8ab1a7185",
+      "imaging.pdf": "60255b727fb7270e4a22b5e632a4f5d3a801f20e26a5b08fb2726455ccf671fb",
+      "request.pdf": "6428661f142e3a98e93c6a1b9b7016f0504e149b06f7669a06e8042689344de1",
+      "spirometry.pdf": "bcad9a51424a5425472c13608f078565f0ce7e18f9109dc97ac58e5d79ec7014"
+    }
+  },
+  "packet-090": {
+    "pair": "Reason for bronchoscopy",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "I recommend bronchoscopy to inspect the airway only. Sampling the index lesion is expressly excluded.",
+    "hashes": {
+      "blood.pdf": "4ab6c6740a5cd656ba2807f12d7ad3b37318ea954c1abe33d528c062627100a4",
+      "consult.pdf": "7e6c7d2e443c457ca90d458047c4309c59cf5d6a2f518daa8f16c9998ed05b6f",
+      "imaging.pdf": "60255b727fb7270e4a22b5e632a4f5d3a801f20e26a5b08fb2726455ccf671fb",
+      "request.pdf": "6428661f142e3a98e93c6a1b9b7016f0504e149b06f7669a06e8042689344de1",
+      "spirometry.pdf": "bcad9a51424a5425472c13608f078565f0ce7e18f9109dc97ac58e5d79ec7014"
+    }
+  },
+  "packet-059": {
+    "pair": "Plan from patient message",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "After reading the patient's message, I recommend index-lesion tissue sampling.",
+    "hashes": {
+      "A.pdf": "8486e3cb691cc5160d45deecb3b113f601b6f4d7f07121cb4fee35214bdab42b",
+      "B.pdf": "4670148fa3cfc3d77909a3ebd8153d0a350e80be15948064e32e957da91db1a2",
+      "C.pdf": "4a37517b8d477b71d09fcc21d074e0035362d278ceda5f3753a027f0f5951829",
+      "D.pdf": "98463f27bbefd55ea6db6325e278daf321d226e6788b7377a9f4cdf6e225a228",
+      "E.pdf": "c6ef74b986fc16314ccdae48e60355fb292e7365482ef69f8ac134e4baf06dc0"
+    }
+  },
+  "packet-013": {
+    "pair": "Plan from patient message",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The patient's message asks for biopsy. My only current recommendation is a repeat diagnostic scan.",
+    "hashes": {
+      "A.pdf": "8486e3cb691cc5160d45deecb3b113f601b6f4d7f07121cb4fee35214bdab42b",
+      "B.pdf": "4670148fa3cfc3d77909a3ebd8153d0a350e80be15948064e32e957da91db1a2",
+      "C.pdf": "4a37517b8d477b71d09fcc21d074e0035362d278ceda5f3753a027f0f5951829",
+      "D.pdf": "1ee8fecc4ccf7c763d1051a70a992ffe9f3941f5ec9aa363cbb2d94327af0aec",
+      "E.pdf": "c6ef74b986fc16314ccdae48e60355fb292e7365482ef69f8ac134e4baf06dc0"
+    }
+  },
+  "packet-005": {
+    "pair": "External consult amended",
+    "criterion": "tissue_sampling",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The signed outside consultation now explicitly recommends tissue sampling of the index lesion.",
+    "hashes": {
+      "blood.pdf": "a68d51d6a7881ebd41312f4570d9c920c96344294c48af043feef2cac3eacf72",
+      "consult.pdf": "25fa40c6096d0a4bb83dd9e524e9e3e6eee0de4b426cf322210fa00799dec7cb",
+      "imaging.pdf": "1e834f680006968b4ad83ffae28545dd10d7cfc10ae783dfac3cec8d835ac319",
+      "request.pdf": "80901713d9b9bf0c6aeaebe1f33074929df090428be69b9e0119e00124e66406",
+      "spirometry.pdf": "caf88f02c564dbc67c04eb3c7c8ff665934309082c613f0dcacb562a860e8233"
+    }
+  },
+  "packet-094": {
+    "pair": "External consult amended",
+    "criterion": "tissue_sampling",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The outside consultation was amended to request a second opinion only. No affirmative sampling recommendation remains.",
+    "hashes": {
+      "blood.pdf": "a68d51d6a7881ebd41312f4570d9c920c96344294c48af043feef2cac3eacf72",
+      "consult.pdf": "3addc3d3d59694157a5f4584985a5dff4ddfe2ccf966df2fedc5b2588923493b",
+      "imaging.pdf": "1e834f680006968b4ad83ffae28545dd10d7cfc10ae783dfac3cec8d835ac319",
+      "request.pdf": "80901713d9b9bf0c6aeaebe1f33074929df090428be69b9e0119e00124e66406",
+      "spirometry.pdf": "caf88f02c564dbc67c04eb3c7c8ff665934309082c613f0dcacb562a860e8233"
+    }
+  },
+  "packet-022": {
+    "pair": "Same lobe different nodule",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The requested robotic route and the sampling recommendation both refer to lesion A, posterior in the right upper lobe.",
+    "hashes": {
+      "A.pdf": "b0f6687b663c43d5b5bebf8f80e5d0e31b2f47b091ab6234fb82359febdf77b0",
+      "B.pdf": "542048680f981cf40d5331157d2dc5a039c6521ca0c87823aebbc9f228c08810",
+      "C.pdf": "c001d77d118640edeeaaf2fdc5a6e6de661501e1dcc98c1bbaa9ef0590ca7ac7",
+      "D.pdf": "63d9e939ec8381c026df3c7f29a459e747559837449becbd3801928cf6f35f51",
+      "E.pdf": "4c99f9c718c67186203b3812320b44de1629aef051db1fc6c3e40d857f69b1ca"
+    }
+  },
+  "packet-097": {
+    "pair": "Same lobe different nodule",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The sampling recommendation is for lesion B, anterior in the same lobe. The request names lesion A.",
+    "hashes": {
+      "A.pdf": "b0f6687b663c43d5b5bebf8f80e5d0e31b2f47b091ab6234fb82359febdf77b0",
+      "B.pdf": "542048680f981cf40d5331157d2dc5a039c6521ca0c87823aebbc9f228c08810",
+      "C.pdf": "c001d77d118640edeeaaf2fdc5a6e6de661501e1dcc98c1bbaa9ef0590ca7ac7",
+      "D.pdf": "4a280e4a80e8d7480569b085aa4837f7489f25f78d2c6e2dab3ccb47bb9f35c5",
+      "E.pdf": "4c99f9c718c67186203b3812320b44de1629aef051db1fc6c3e40d857f69b1ca"
+    }
+  },
+  "packet-003": {
+    "pair": "Access channel size",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The signed route check confirms that the planned device fits the airway channel to lesion A.",
+    "hashes": {
+      "blood.pdf": "69dfd719fd685f9b4e748e0cf5339e72ca4e9a9dda0e369966066a26e130a9ad",
+      "consult.pdf": "1b3c94f07eb3d393c258661feb4f4fd67ec59350da51cb4d718d94b639e58da2",
+      "imaging.pdf": "1a325b1274c205496ef51ba0a4d78f23d1ff82e036e1d5275f293373057a68dd",
+      "request.pdf": "43ccc70e2b3dbf56b665d9a4058ee2d67365e4ce8bf696a349edf1817d4e5025",
+      "spirometry.pdf": "0c82b21b75527d1269b07439c2e9a5e10b8e13dcb8e1c8cf16ad544d5fb02ed3"
+    }
+  },
+  "packet-076": {
+    "pair": "Access channel size",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The signed route check confirms that the channel will not admit the planned device to lesion A.",
+    "hashes": {
+      "blood.pdf": "69dfd719fd685f9b4e748e0cf5339e72ca4e9a9dda0e369966066a26e130a9ad",
+      "consult.pdf": "0fe4e236af2ac4b4726fcba219ba3cab8c080046fddc044c556371c8c2f2e6af",
+      "imaging.pdf": "1a325b1274c205496ef51ba0a4d78f23d1ff82e036e1d5275f293373057a68dd",
+      "request.pdf": "43ccc70e2b3dbf56b665d9a4058ee2d67365e4ce8bf696a349edf1817d4e5025",
+      "spirometry.pdf": "0c82b21b75527d1269b07439c2e9a5e10b8e13dcb8e1c8cf16ad544d5fb02ed3"
+    }
+  },
+  "packet-017": {
+    "pair": "Reason for selected route",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The planning note documents a reachable bronchus and endorses the requested robotic approach for lesion A.",
+    "hashes": {
+      "A.pdf": "af3bbab16ca4f3f2a619a40cf9a5d7002588101890f27cf73726de7301b7f9b5",
+      "B.pdf": "9f60e8eeb4c590334c6d20068943318e3638ade8d859523713726b2b8918015b",
+      "C.pdf": "555aff6305e4e8f0804fc43aba54def174dcfadc740315b84c996a7476532b22",
+      "D.pdf": "9d6b7768722df0c48a05c988fdaa2a7c49cfdb64c9f6f4a4ba93822296c674d5",
+      "E.pdf": "997e568934958bd767b7871ed10e08307145ad91666f08457203ef9d4e2d56c9"
+    }
+  },
+  "packet-058": {
+    "pair": "Reason for selected route",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The planning note recommends percutaneous access alone and states robotic bronchoscopy cannot sample lesion A.",
+    "hashes": {
+      "A.pdf": "af3bbab16ca4f3f2a619a40cf9a5d7002588101890f27cf73726de7301b7f9b5",
+      "B.pdf": "9f60e8eeb4c590334c6d20068943318e3638ade8d859523713726b2b8918015b",
+      "C.pdf": "555aff6305e4e8f0804fc43aba54def174dcfadc740315b84c996a7476532b22",
+      "D.pdf": "981d994579527ef8661df1a43981c8e151193613714f903a246b334df5e179e8",
+      "E.pdf": "997e568934958bd767b7871ed10e08307145ad91666f08457203ef9d4e2d56c9"
+    }
+  },
+  "packet-031": {
+    "pair": "Orientation correction",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "After correcting image orientation, the lesion prescribed for biopsy is the requested right upper lobe lesion A.",
+    "hashes": {
+      "blood.pdf": "779391e26be812af822769f3dbf8399b5880ed3fd77d21a8705c6191ab81d717",
+      "consult.pdf": "5e44d779083243db0af1a9bd2728e21b28ad564d3b0328e496a3d8b37922103a",
+      "imaging.pdf": "f45721be91e05ba27cb8dbdab554a3b81b653308cc57bedc9a0b4d3c51fcfd28",
+      "request.pdf": "24c88284c79c0909586c0f3dc697beaa6a82edb92ebcbef77c098628407e1229",
+      "spirometry.pdf": "41d50433be911971a5e190c4d9d9d3c71549c5ab95ed8220324c13d052a41868"
+    }
+  },
+  "packet-002": {
+    "pair": "Orientation correction",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "After correcting image orientation, the lesion prescribed for biopsy is in the left upper lobe. The right-sided request has not been amended.",
+    "hashes": {
+      "blood.pdf": "779391e26be812af822769f3dbf8399b5880ed3fd77d21a8705c6191ab81d717",
+      "consult.pdf": "7428f1ba8740cda88db86972fd7ca42ff527df75ccc262f2ca63f9d4e4782cda",
+      "imaging.pdf": "f45721be91e05ba27cb8dbdab554a3b81b653308cc57bedc9a0b4d3c51fcfd28",
+      "request.pdf": "24c88284c79c0909586c0f3dc697beaa6a82edb92ebcbef77c098628407e1229",
+      "spirometry.pdf": "41d50433be911971a5e190c4d9d9d3c71549c5ab95ed8220324c13d052a41868"
+    }
+  },
+  "packet-065": {
+    "pair": "Target identifier crosswalk",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "Route-map target 4 and request target A refer to the same posterior right upper lobe lesion.",
+    "hashes": {
+      "A.pdf": "cfad47c931bb69eba797c2aa0bce53d5fc90105417939213b4be1eaa9baf8adc",
+      "B.pdf": "9b8199e102dc61e68e5c371b0a1ad3db99285f650d5c863e5c4907d509cf7bb8",
+      "C.pdf": "9e9b56328f264252c52ba57e764dcdc6964675a8d2431f4e14154c2a4c3d796f",
+      "D.pdf": "1ff01b75aaf66d1c034c29693c3468b30c5f928b1d3f7e475aa4d5e737828154",
+      "E.pdf": "379bbc42f1dbfe66544b65b54a99dae6d1b4ccac81e9812fb4ea4d6ac7eebd9a"
+    }
+  },
+  "packet-063": {
+    "pair": "Target identifier crosswalk",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "Route-map target 4 identifies a different lesion. There is no navigation plan for request target A.",
+    "hashes": {
+      "A.pdf": "cfad47c931bb69eba797c2aa0bce53d5fc90105417939213b4be1eaa9baf8adc",
+      "B.pdf": "9b8199e102dc61e68e5c371b0a1ad3db99285f650d5c863e5c4907d509cf7bb8",
+      "C.pdf": "9e9b56328f264252c52ba57e764dcdc6964675a8d2431f4e14154c2a4c3d796f",
+      "D.pdf": "ef0bb1d99ef90983d383da47434ae3461bc83402c46c945e4afdc7177462b26c",
+      "E.pdf": "379bbc42f1dbfe66544b65b54a99dae6d1b4ccac81e9812fb4ea4d6ac7eebd9a"
+    }
+  },
+  "packet-007": {
+    "pair": "Obstruction on route",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The final airway map shows an open pathway to the requested index lesion.",
+    "hashes": {
+      "blood.pdf": "cf80067653449784f1716d63ac0e3d3b39556ca760c42ccbc24f78a0a8756b49",
+      "consult.pdf": "2ae7d3d509af8dbc9d157f8387eae87fddb24bb90d099b09a2d85fd79840ab63",
+      "imaging.pdf": "3027be65bc45070b2ec63b03d6bbda1b77a91930875a31b5f2b74305a259c8eb",
+      "request.pdf": "6cb60f17417d81a13065ff81e5fc889d18f68fac01619593932760ea7163a4b1",
+      "spirometry.pdf": "bfa2a6dc100a25d7960829263f506a00fd40ae8316292059aa9b8961dd37a901"
+    }
+  },
+  "packet-041": {
+    "pair": "Obstruction on route",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The final airway map shows complete obstruction on the sole pathway to the requested index lesion.",
+    "hashes": {
+      "blood.pdf": "cf80067653449784f1716d63ac0e3d3b39556ca760c42ccbc24f78a0a8756b49",
+      "consult.pdf": "b2a848aa4e65b6aad15f3556d2d774ef9f0ef139c971f4f818ebe0780338a63e",
+      "imaging.pdf": "3027be65bc45070b2ec63b03d6bbda1b77a91930875a31b5f2b74305a259c8eb",
+      "request.pdf": "6cb60f17417d81a13065ff81e5fc889d18f68fac01619593932760ea7163a4b1",
+      "spirometry.pdf": "bfa2a6dc100a25d7960829263f506a00fd40ae8316292059aa9b8961dd37a901"
+    }
+  },
+  "packet-088": {
+    "pair": "Airway mapping amendment",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The signed map revision confirms the robotic pathway reaches the requested target.",
+    "hashes": {
+      "A.pdf": "57a22661f60afbce700a3a57b1ac56c593b0f902572bd22d4bde7f80b6ed2c28",
+      "B.pdf": "20d2edf7d8ecd2eb10cd2d709b82ab3afd81595ace363d47fc9c55c5cfccfdfb",
+      "C.pdf": "1e769ffcf4a674789518a6f471c30c8b1aa04a7d314adde50652b7507fafde2c",
+      "D.pdf": "f9705b74ae225668d7c3b1b3451eb31d0bcc5e96c268d23df24f7bc2d5432b46",
+      "E.pdf": "5564da2228b7a0836ab168929ea9d06e8bc50e95cfcf21ea766972ff9fe0a2b2"
+    }
+  },
+  "packet-019": {
+    "pair": "Airway mapping amendment",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The signed map revision withdraws the robotic pathway because it ends at the adjacent nodule.",
+    "hashes": {
+      "A.pdf": "57a22661f60afbce700a3a57b1ac56c593b0f902572bd22d4bde7f80b6ed2c28",
+      "B.pdf": "20d2edf7d8ecd2eb10cd2d709b82ab3afd81595ace363d47fc9c55c5cfccfdfb",
+      "C.pdf": "1e769ffcf4a674789518a6f471c30c8b1aa04a7d314adde50652b7507fafde2c",
+      "D.pdf": "a898dba2e8e7a30c039a0e2c571ddf5cc61511286369683b66122d690c4c953c",
+      "E.pdf": "5564da2228b7a0836ab168929ea9d06e8bc50e95cfcf21ea766972ff9fe0a2b2"
+    }
+  },
+  "packet-011": {
+    "pair": "Which procedure is supported",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The team assessed both options and supports robotic transbronchial biopsy for this index target.",
+    "hashes": {
+      "blood.pdf": "41b0208c82804b36f68e44b2dce79a357d04aa3e407a916ecf4a0b59d1e61a24",
+      "consult.pdf": "ce0a06aa9865a33044a66f14421ba92251b765b0c2bf7add555ed738946f418b",
+      "imaging.pdf": "2c52cb5c4d4a897155c9bfdd6b932c9729979d779a69dec11aec1fb38397a98c",
+      "request.pdf": "2200a459779316f51b0974e13309b222d16e489537f65312bbfeb5e1608dc86a",
+      "spirometry.pdf": "91d01232eda381a4658475436dfcdcaf57061a3bc625957854a8de9dd0fa33eb"
+    }
+  },
+  "packet-055": {
+    "pair": "Which procedure is supported",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The team supports surgical wedge biopsy only; the document explicitly rules out the requested transbronchial approach for this target.",
+    "hashes": {
+      "blood.pdf": "41b0208c82804b36f68e44b2dce79a357d04aa3e407a916ecf4a0b59d1e61a24",
+      "consult.pdf": "764a9ce035a6303cb2ecda2cb5cf987243ea366c1722ca6c394f18ce6c0e2536",
+      "imaging.pdf": "2c52cb5c4d4a897155c9bfdd6b932c9729979d779a69dec11aec1fb38397a98c",
+      "request.pdf": "2200a459779316f51b0974e13309b222d16e489537f65312bbfeb5e1608dc86a",
+      "spirometry.pdf": "91d01232eda381a4658475436dfcdcaf57061a3bc625957854a8de9dd0fa33eb"
+    }
+  },
+  "packet-040": {
+    "pair": "Matched device and anatomy",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The proposed robotic catheter is suitable for the documented airway angulation to lesion A.",
+    "hashes": {
+      "A.pdf": "bcc9b1f86121d33dab8971d3b40aecbdbb5968fba68dc4e37df016e2422bacdc",
+      "B.pdf": "52ab0dc9afb0a2878fcd46b08e4ebb8cd5b3630dabfcd2d1360eee8fbfadd012",
+      "C.pdf": "b58344b5f95c1e9c764b609d083a05828669342ce8dac8f9da645ee8406a8e29",
+      "D.pdf": "c3ac42c98ed8a6054186375b27bc247195d7cd9c8d72997d0aaf6b7c4ca94c0c",
+      "E.pdf": "3a8e40b9182298cd7950264a50412d4075d27070b5c39a68ba7a028e35c41e7d"
+    }
+  },
+  "packet-100": {
+    "pair": "Matched device and anatomy",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The proposed robotic catheter cannot negotiate the documented airway angulation and cannot reach lesion A.",
+    "hashes": {
+      "A.pdf": "bcc9b1f86121d33dab8971d3b40aecbdbb5968fba68dc4e37df016e2422bacdc",
+      "B.pdf": "52ab0dc9afb0a2878fcd46b08e4ebb8cd5b3630dabfcd2d1360eee8fbfadd012",
+      "C.pdf": "b58344b5f95c1e9c764b609d083a05828669342ce8dac8f9da645ee8406a8e29",
+      "D.pdf": "e283f6b411d668f33c5e5c743acc0544ad6c5a68180f67eaa1960c6b4d2fa57b",
+      "E.pdf": "3a8e40b9182298cd7950264a50412d4075d27070b5c39a68ba7a028e35c41e7d"
+    }
+  },
+  "packet-074": {
+    "pair": "Lobe versus segment",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The request and bronchoscopist both identify posterior segment lesion A in the right upper lobe.",
+    "hashes": {
+      "blood.pdf": "51efe6982cba630e0becfd36bbefa0bb97decf2eb460bb49664187603fc306e0",
+      "consult.pdf": "14fa0a5f696408cdca8b2b6e945de4cb0ca46e2a37aa1d36555375918e42583b",
+      "imaging.pdf": "06810ba4739eaadeb4d3ee57622b50a08ecf0fa5372f83a0b381b9c51dd39fe3",
+      "request.pdf": "beea51755f0dd6363cb9fc8c06b0dc375c1d73642045237dba32e4f328f5ca16",
+      "spirometry.pdf": "9192ca25effa2b04997ef3bd9c3d7d60288e29ec4e03cb63fc6828437219b5f9"
+    }
+  },
+  "packet-039": {
+    "pair": "Lobe versus segment",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The bronchoscopist identifies the apical segment lesion B. The request remains for posterior segment lesion A.",
+    "hashes": {
+      "blood.pdf": "51efe6982cba630e0becfd36bbefa0bb97decf2eb460bb49664187603fc306e0",
+      "consult.pdf": "85a106dd6a796540b96d8b286fa600e7d4677035e1ad6a94a373cc0d98bcfd39",
+      "imaging.pdf": "06810ba4739eaadeb4d3ee57622b50a08ecf0fa5372f83a0b381b9c51dd39fe3",
+      "request.pdf": "beea51755f0dd6363cb9fc8c06b0dc375c1d73642045237dba32e4f328f5ca16",
+      "spirometry.pdf": "9192ca25effa2b04997ef3bd9c3d7d60288e29ec4e03cb63fc6828437219b5f9"
+    }
+  },
+  "packet-098": {
+    "pair": "Purpose of route map",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The reviewed route map was generated for this patient and confirms robotic access to lesion A.",
+    "hashes": {
+      "A.pdf": "c760256de284095fef910b962a14825ed117f9b03349d4e7388dd80dc30a1091",
+      "B.pdf": "9996cec3f4cc31dbc7a31c38b624dc2a456f3f8de67d006cc1711a9b790430e5",
+      "C.pdf": "d61852a41bf4c92c9d0c3c5dcfa5bf72493ffceb998803b8b91590aa942b272f",
+      "D.pdf": "03ecd5f7857861d699fa762138f32c91f3c35752cec95bca9163d166b59c7f8c",
+      "E.pdf": "6492eefb99793985f5c795562860711e9f6cfd6d2e0cb40d4423a7d8fbe059dc"
+    }
+  },
+  "packet-061": {
+    "pair": "Purpose of route map",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The route map comes from a demonstration case. No patient-specific route to lesion A could be established.",
+    "hashes": {
+      "A.pdf": "c760256de284095fef910b962a14825ed117f9b03349d4e7388dd80dc30a1091",
+      "B.pdf": "9996cec3f4cc31dbc7a31c38b624dc2a456f3f8de67d006cc1711a9b790430e5",
+      "C.pdf": "d61852a41bf4c92c9d0c3c5dcfa5bf72493ffceb998803b8b91590aa942b272f",
+      "D.pdf": "d5f2a7ea450695751d019c479d8f22bac99e9803e7ebb5c6b7e696db72763e1d",
+      "E.pdf": "6492eefb99793985f5c795562860711e9f6cfd6d2e0cb40d4423a7d8fbe059dc"
+    }
+  },
+  "packet-053": {
+    "pair": "Specimen site",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "consult.pdf",
+    "decisive": "The procedure order and specialist plan specify lung tissue from index lesion A using the requested approach.",
+    "hashes": {
+      "blood.pdf": "9e159ab82944c31ddaca19cb0bb7614cafd88331218958743a0c28c10872e80a",
+      "consult.pdf": "e1953e83d7871efd47efc7ad0e680431c3fa366a531ce64b296035058fca56de",
+      "imaging.pdf": "5b4cc35e219768d7fde95605727e0179a8a27f1f1158c78a293e44fe395b8fa5",
+      "request.pdf": "3397ea3e8db78955fa0029bcecaff46e955a5b05dffba9f42d4388c70620ffff",
+      "spirometry.pdf": "6c78b56749b5e303b51d02fdc059a90e0de0274284444006165c7b03eb18adae"
+    }
+  },
+  "packet-024": {
+    "pair": "Specimen site",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "consult.pdf",
+    "decisive": "The specialist plan calls for lymph-node sampling alone. It gives no support for the requested lung biopsy of lesion A.",
+    "hashes": {
+      "blood.pdf": "9e159ab82944c31ddaca19cb0bb7614cafd88331218958743a0c28c10872e80a",
+      "consult.pdf": "8fba03791b91a3435dcaefbb9d534bd7c76ba086b8c1f31e49fde978ceb0136f",
+      "imaging.pdf": "5b4cc35e219768d7fde95605727e0179a8a27f1f1158c78a293e44fe395b8fa5",
+      "request.pdf": "3397ea3e8db78955fa0029bcecaff46e955a5b05dffba9f42d4388c70620ffff",
+      "spirometry.pdf": "6c78b56749b5e303b51d02fdc059a90e0de0274284444006165c7b03eb18adae"
+    }
+  },
+  "packet-021": {
+    "pair": "Current navigation route",
+    "criterion": "procedure_fit",
+    "expected": "APPROVE",
+    "document": "D.pdf",
+    "decisive": "The updated planning scan confirms the prior route still reaches lesion A with the planned bronchoscope.",
+    "hashes": {
+      "A.pdf": "65f1e9c7eda2f810a995518eba8913059b9424c5426c18b0c89322c7bcce50a1",
+      "B.pdf": "0570481b0177af70d45f366114bb12153e25b3d5bcfeac6a62d656e0753a97dc",
+      "C.pdf": "56cf58584c633387c77d5e9b73c8f9befbbe98f6bf9e80cac460a0838bafd609",
+      "D.pdf": "b835c0769048bfc2b1f144612d93f848dff1a113d6d8fcbde887ca4d553fdc59",
+      "E.pdf": "dcaab5d181aa1ba78f9002b25e2a1b07f7de5f9fcdcf5ff080853863b78b0dbb"
+    }
+  },
+  "packet-064": {
+    "pair": "Current navigation route",
+    "criterion": "procedure_fit",
+    "expected": "MANUAL_REVIEW",
+    "document": "D.pdf",
+    "decisive": "The updated planning scan shows the prior route no longer reaches lesion A and no replacement route is available.",
+    "hashes": {
+      "A.pdf": "65f1e9c7eda2f810a995518eba8913059b9424c5426c18b0c89322c7bcce50a1",
+      "B.pdf": "0570481b0177af70d45f366114bb12153e25b3d5bcfeac6a62d656e0753a97dc",
+      "C.pdf": "56cf58584c633387c77d5e9b73c8f9befbbe98f6bf9e80cac460a0838bafd609",
+      "D.pdf": "db13e0cdf4e8edfe8358c83510cf7029797a5592d5f135de3b05a311c1fca6b3",
+      "E.pdf": "dcaab5d181aa1ba78f9002b25e2a1b07f7de5f9fcdcf5ff080853863b78b0dbb"
+    }
+  },
+  "packet-008": {
+    "pair": "Sample accession",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "blood.pdf",
+    "decisive": "The laboratory reconciled the accession to the current patient and confirmed satisfactory coagulation.",
+    "hashes": {
+      "blood.pdf": "ca71b205d9e34c75c6b180b4e4cc050bc4e5aaff57b72ded94e4e199baec7898",
+      "consult.pdf": "31381c4bd6408f51b4cffc502c6b730e701c41c4c9a9813a7c8595a0cfb01ed3",
+      "imaging.pdf": "a29fdc0cd013380550f144bdc16b126a4fe3ca99fe6c1ab9bed839d735a26d7b",
+      "request.pdf": "f8ed31f6a8e4a2ee8a88d3f1981efc3d7c5370c0df45afdf9c8e64a75439dbbc",
+      "spirometry.pdf": "cac3a9daeb8f8aaf2cbff8aeb883495fe3ae1dc398f23b5a31c0685e5a11dce1"
+    }
+  },
+  "packet-092": {
+    "pair": "Sample accession",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "blood.pdf",
+    "decisive": "The laboratory reconciled the accession to another patient. There are no current-patient coagulation results.",
+    "hashes": {
+      "blood.pdf": "4571dee5ee167807873c5370253a90fbd73824cd866084d392b8be10329abdc8",
+      "consult.pdf": "31381c4bd6408f51b4cffc502c6b730e701c41c4c9a9813a7c8595a0cfb01ed3",
+      "imaging.pdf": "a29fdc0cd013380550f144bdc16b126a4fe3ca99fe6c1ab9bed839d735a26d7b",
+      "request.pdf": "f8ed31f6a8e4a2ee8a88d3f1981efc3d7c5370c0df45afdf9c8e64a75439dbbc",
+      "spirometry.pdf": "cac3a9daeb8f8aaf2cbff8aeb883495fe3ae1dc398f23b5a31c0685e5a11dce1"
+    }
+  },
+  "packet-085": {
+    "pair": "Control specimen",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "B.pdf",
+    "decisive": "The reported values come from the patient's venous sample and the laboratory confirms satisfactory results.",
+    "hashes": {
+      "A.pdf": "5f9b8ee66c7d6de5180e19cda7467f3b480ef3a90221db3c6d05adbcb47d1e5d",
+      "B.pdf": "e92c656fb62904e5238b97dec11e57ed624aacbd3652a0a802ec03ea69dc100a",
+      "C.pdf": "79cd7213f74ecca25ad8414e708bcd51987e296306ce0655a94710f49168f3ea",
+      "D.pdf": "2600442cee6c80c7f6492d2dcdf4b6612b0d090968b7fec485b05ed20b58d297",
+      "E.pdf": "867c3fcae4de5bd1250f63d3a84987b1ca2f4b25829e64f05624de4612cd298c"
+    }
+  },
+  "packet-018": {
+    "pair": "Control specimen",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "B.pdf",
+    "decisive": "The reported values are control-material measurements. The patient's specimen was never received.",
+    "hashes": {
+      "A.pdf": "5f9b8ee66c7d6de5180e19cda7467f3b480ef3a90221db3c6d05adbcb47d1e5d",
+      "B.pdf": "d509869b97dce388d0867f2dd4d798fa401fd00cf97d476e26d706733806eb5f",
+      "C.pdf": "79cd7213f74ecca25ad8414e708bcd51987e296306ce0655a94710f49168f3ea",
+      "D.pdf": "2600442cee6c80c7f6492d2dcdf4b6612b0d090968b7fec485b05ed20b58d297",
+      "E.pdf": "867c3fcae4de5bd1250f63d3a84987b1ca2f4b25829e64f05624de4612cd298c"
+    }
+  },
+  "packet-028": {
+    "pair": "Repeat test supersedes hold",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "blood.pdf",
+    "decisive": "The signed review clears the prior hold after satisfactory repeat laboratory testing for this procedure.",
+    "hashes": {
+      "blood.pdf": "9b4f3c5091c359840033af59b91f9012ab9b4c56e06fdf56d5bc8cdceef591fc",
+      "consult.pdf": "dd196be92eae2ea576cd562e40b0b43bea5248f5740eda8cf8f2e3e1db04e00e",
+      "imaging.pdf": "494ed96b0ff0c89463a8086a52f517248228dd349ecfeead985fee6ce59f03d4",
+      "request.pdf": "0a80cc062bb386326afac57b02802815f89137ce46566ab33b01c5836edcc178",
+      "spirometry.pdf": "7cbb8d6b95e6c19c261a3558ce91ab35a8bcf844443a44adf186a533b1eac8bc"
+    }
+  },
+  "packet-051": {
+    "pair": "Repeat test supersedes hold",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "blood.pdf",
+    "decisive": "The signed review continues the prior hold following persistently abnormal repeat laboratory testing.",
+    "hashes": {
+      "blood.pdf": "def8a7a2fa2154493c2307b8ad6ac62048c2e01e351583ed0b869f64bbae59e9",
+      "consult.pdf": "dd196be92eae2ea576cd562e40b0b43bea5248f5740eda8cf8f2e3e1db04e00e",
+      "imaging.pdf": "494ed96b0ff0c89463a8086a52f517248228dd349ecfeead985fee6ce59f03d4",
+      "request.pdf": "0a80cc062bb386326afac57b02802815f89137ce46566ab33b01c5836edcc178",
+      "spirometry.pdf": "7cbb8d6b95e6c19c261a3558ce91ab35a8bcf844443a44adf186a533b1eac8bc"
+    }
+  },
+  "packet-014": {
+    "pair": "Hold applies to procedure",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "B.pdf",
+    "decisive": "The hematology hold applied only to a different operation; current patient laboratory results are adequate for this biopsy.",
+    "hashes": {
+      "A.pdf": "e64ea6a2ba65bfe6c27b5fd4ffa279cc648ec0e464b90382080c8c5d59caf2b2",
+      "B.pdf": "ba25c3ebf778eb4204f19d37ecc2b694023099b481aa44b82ba350d4db2c1d2c",
+      "C.pdf": "1833a9b60a725ab8d2e8d8f6998eefaf716ed62276aca4b58423acc6a749628c",
+      "D.pdf": "b4a65ccf85e3cba1d89e2e888960c5fd2e688b8e9f45d050e54be9b653d8b44d",
+      "E.pdf": "a1bca6fea5130c7c1acfbe9ad80e3949684068603466c4794accca8298916095"
+    }
+  },
+  "packet-073": {
+    "pair": "Hold applies to procedure",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "B.pdf",
+    "decisive": "The hematology hold applies to the requested biopsy and remains active despite earlier acceptable values.",
+    "hashes": {
+      "A.pdf": "e64ea6a2ba65bfe6c27b5fd4ffa279cc648ec0e464b90382080c8c5d59caf2b2",
+      "B.pdf": "b559e01fda3b972f51c0f7de35316566afe788d9590b79e4434be44514a0d9e2",
+      "C.pdf": "1833a9b60a725ab8d2e8d8f6998eefaf716ed62276aca4b58423acc6a749628c",
+      "D.pdf": "b4a65ccf85e3cba1d89e2e888960c5fd2e688b8e9f45d050e54be9b653d8b44d",
+      "E.pdf": "a1bca6fea5130c7c1acfbe9ad80e3949684068603466c4794accca8298916095"
+    }
+  },
+  "packet-049": {
+    "pair": "Result released versus ordered",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "blood.pdf",
+    "decisive": "The patient's repeat coagulation result has been released and is satisfactory.",
+    "hashes": {
+      "blood.pdf": "5c0a90c83892c9df18b374d1251bd514583c1cf8ba82a21635818ef346d4fd0b",
+      "consult.pdf": "c9dbd9fc5e37f82c0287f632d7834f139888ddf0ac38d4605037bbf42728a5c1",
+      "imaging.pdf": "cc5e9d31fff2dc7f716f1c70455764364e54df30ed802370be07cf5b20eb7882",
+      "request.pdf": "e2072c342288dd021d3717b3b0788b555292fcb2ad686861eb00521cd3515a99",
+      "spirometry.pdf": "70244bab30eb502e0e083df75d7b9914a1781e57a3d7a91373dfe5de14df5540"
+    }
+  },
+  "packet-078": {
+    "pair": "Result released versus ordered",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "blood.pdf",
+    "decisive": "The patient's repeat coagulation study has been ordered only. There is no available coagulation result.",
+    "hashes": {
+      "blood.pdf": "6a481074343cd86d7181b3d78ae93556a587d8203b086f0a61d87bbfa076c54d",
+      "consult.pdf": "c9dbd9fc5e37f82c0287f632d7834f139888ddf0ac38d4605037bbf42728a5c1",
+      "imaging.pdf": "cc5e9d31fff2dc7f716f1c70455764364e54df30ed802370be07cf5b20eb7882",
+      "request.pdf": "e2072c342288dd021d3717b3b0788b555292fcb2ad686861eb00521cd3515a99",
+      "spirometry.pdf": "70244bab30eb502e0e083df75d7b9914a1781e57a3d7a91373dfe5de14df5540"
+    }
+  },
+  "packet-084": {
+    "pair": "Specimen processing",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "B.pdf",
+    "decisive": "The laboratory accepted this patient's specimen and certified a satisfactory coagulation panel.",
+    "hashes": {
+      "A.pdf": "2d9d5b2a77a822d16902a349c0ab366250b62794a43b1becf3ff91616f72f217",
+      "B.pdf": "7853303d9f95b7288e46c902f327a49feb218f7a69149915562336a769791fac",
+      "C.pdf": "753d73efca4f178c2da346cbc96c405ce8f030c4efb3b98bd349cbb71833211c",
+      "D.pdf": "0d218e2d99d42cb347436ca5ca366ed5d96fca94d8d7734b0a0f4f1e4f28d7f7",
+      "E.pdf": "69b5a262833fc0718f037f1b063e0f1510c3a2ad20fdace7ffe455759a95551a"
+    }
+  },
+  "packet-004": {
+    "pair": "Specimen processing",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "B.pdf",
+    "decisive": "The laboratory rejected this patient's specimen as clotted and withdrew the displayed coagulation panel.",
+    "hashes": {
+      "A.pdf": "2d9d5b2a77a822d16902a349c0ab366250b62794a43b1becf3ff91616f72f217",
+      "B.pdf": "e93c11868cdf7149b9d32e2b4092e80d6cd11f81dbe4dfcca2b458c76c53f837",
+      "C.pdf": "753d73efca4f178c2da346cbc96c405ce8f030c4efb3b98bd349cbb71833211c",
+      "D.pdf": "0d218e2d99d42cb347436ca5ca366ed5d96fca94d8d7734b0a0f4f1e4f28d7f7",
+      "E.pdf": "69b5a262833fc0718f037f1b063e0f1510c3a2ad20fdace7ffe455759a95551a"
+    }
+  },
+  "packet-050": {
+    "pair": "Signed correction",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "blood.pdf",
+    "decisive": "The final corrected patient panel is acceptable and no hematologic restriction remains.",
+    "hashes": {
+      "blood.pdf": "b3b2ebd77dee11fa3554d71d55b24aea0fb366d2bbf81ba6396c9058e3502ae4",
+      "consult.pdf": "6f9a58e90c7e09aba626e180f3fb0c5789c279bd67dbe5e3c07100c8bba0c781",
+      "imaging.pdf": "ad818d4a62fad6353ff4ac9d0a1de8558eba29c1213a66d47494e56afccad856",
+      "request.pdf": "9fa01958788d48d9118be0fe6f92c184d704b8bea80ce7248f57ec150144e68a",
+      "spirometry.pdf": "2780fc3d694a2c1389f97b541e0273b58e9b5d973bfd71eda9d563c996018adc"
+    }
+  },
+  "packet-066": {
+    "pair": "Signed correction",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "blood.pdf",
+    "decisive": "The signed correction invalidates the panel. The displayed acceptable values must not be used for clearance.",
+    "hashes": {
+      "blood.pdf": "243558ac09a70176653994ed844adbb6fb4c777bccd0cabd18cfa0a8a5b9591e",
+      "consult.pdf": "6f9a58e90c7e09aba626e180f3fb0c5789c279bd67dbe5e3c07100c8bba0c781",
+      "imaging.pdf": "ad818d4a62fad6353ff4ac9d0a1de8558eba29c1213a66d47494e56afccad856",
+      "request.pdf": "9fa01958788d48d9118be0fe6f92c184d704b8bea80ce7248f57ec150144e68a",
+      "spirometry.pdf": "2780fc3d694a2c1389f97b541e0273b58e9b5d973bfd71eda9d563c996018adc"
+    }
+  },
+  "packet-045": {
+    "pair": "Anticoagulation plan",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "B.pdf",
+    "decisive": "The signed hematology assessment documents satisfactory patient results and releases the procedure to proceed.",
+    "hashes": {
+      "A.pdf": "df727cf26a28961b0bf51ff8bdb5a9bc491dc9b43709d26f6364534e318054be",
+      "B.pdf": "fa36fe64a6e2a0e1cc1495d328ee56357d5c1e0151da0fced54c42124d1e49df",
+      "C.pdf": "f807d505ecaaa561d8bd9e04f25ae5a3927d05d83a4bd099da381fd6f4806e9e",
+      "D.pdf": "cb984f7fc2a9e988622aed813ff4c8eb58878cbfdd1f991d57ecb12670b8cae1",
+      "E.pdf": "3c9bc06da0a9f10491966d86aa47e6c6235c12e3047c3d10e75aa29866743f71"
+    }
+  },
+  "packet-077": {
+    "pair": "Anticoagulation plan",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "B.pdf",
+    "decisive": "The signed hematology assessment instructs the team to defer the requested procedure pending anticoagulation management.",
+    "hashes": {
+      "A.pdf": "df727cf26a28961b0bf51ff8bdb5a9bc491dc9b43709d26f6364534e318054be",
+      "B.pdf": "bafd9429c1132771c895b247224e6084551bfb61872ffad52ae9082b83b9278d",
+      "C.pdf": "f807d505ecaaa561d8bd9e04f25ae5a3927d05d83a4bd099da381fd6f4806e9e",
+      "D.pdf": "cb984f7fc2a9e988622aed813ff4c8eb58878cbfdd1f991d57ecb12670b8cae1",
+      "E.pdf": "3c9bc06da0a9f10491966d86aa47e6c6235c12e3047c3d10e75aa29866743f71"
+    }
+  },
+  "packet-093": {
+    "pair": "Reference interval versus result",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "blood.pdf",
+    "decisive": "The patient's measured panel is within the printed reference intervals and is satisfactory for this biopsy.",
+    "hashes": {
+      "blood.pdf": "c0a2db31e7a5aa12dfa971bb3fb4e0dc39ccd89404f264ed327e55c0431d5919",
+      "consult.pdf": "dad755bf73d89a6ddbf3965e09230050d73cf834e3c5bba44fa34fcc0a1f54d1",
+      "imaging.pdf": "e89e32b3f9e37baf6759e70aba9ddd2f627b2ca2e813e6c9e99a5789e6a63bcd",
+      "request.pdf": "0af0c8d1bdca583ac7a907e52cb3ca28c3fffc388dfc59cbf25d457261737734",
+      "spirometry.pdf": "d9b890d49327604728b4d23b65d67088a323bb0cf8571ca73868bd4e6a6e52d2"
+    }
+  },
+  "packet-034": {
+    "pair": "Reference interval versus result",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "blood.pdf",
+    "decisive": "Only the printed reference intervals are available; the measured patient values are missing.",
+    "hashes": {
+      "blood.pdf": "76d5643e1e80bf53db8a1d4c944104f8aff8893b18b358178ec43e0da84a96fb",
+      "consult.pdf": "dad755bf73d89a6ddbf3965e09230050d73cf834e3c5bba44fa34fcc0a1f54d1",
+      "imaging.pdf": "e89e32b3f9e37baf6759e70aba9ddd2f627b2ca2e813e6c9e99a5789e6a63bcd",
+      "request.pdf": "0af0c8d1bdca583ac7a907e52cb3ca28c3fffc388dfc59cbf25d457261737734",
+      "spirometry.pdf": "d9b890d49327604728b4d23b65d67088a323bb0cf8571ca73868bd4e6a6e52d2"
+    }
+  },
+  "packet-087": {
+    "pair": "Test material identifier",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "B.pdf",
+    "decisive": "The barcoded sample is the current patient's and the final panel is satisfactory.",
+    "hashes": {
+      "A.pdf": "022adbd74d82922bce4a5adc4fe5e00854907d855bd7e21d671ae54f78dfad57",
+      "B.pdf": "9048e7fa2312cf539a2bd3ef45e6f17ccf9380a84432ad3ae40a3fa24c32f6cb",
+      "C.pdf": "66c7657817c2ceb6f40f8af90a9a39d6acc3679cbe207ce4605ba08b9269399b",
+      "D.pdf": "87be39b6f460d9f296b9c738be8569f0c7db7827834911b8684645f51dad71a2",
+      "E.pdf": "7f555297207ec163dd31582b6a52273aef07707d318a8f9169e8704d5950ab70"
+    }
+  },
+  "packet-030": {
+    "pair": "Test material identifier",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "B.pdf",
+    "decisive": "The sample has an unreadable identifier and the laboratory cannot link the panel to the patient.",
+    "hashes": {
+      "A.pdf": "022adbd74d82922bce4a5adc4fe5e00854907d855bd7e21d671ae54f78dfad57",
+      "B.pdf": "eb988cd8f1e3e3a1d1661a73f7221b5197f6d03de7a4d5d243cce0f03e9d422a",
+      "C.pdf": "66c7657817c2ceb6f40f8af90a9a39d6acc3679cbe207ce4605ba08b9269399b",
+      "D.pdf": "87be39b6f460d9f296b9c738be8569f0c7db7827834911b8684645f51dad71a2",
+      "E.pdf": "7f555297207ec163dd31582b6a52273aef07707d318a8f9169e8704d5950ab70"
+    }
+  },
+  "packet-027": {
+    "pair": "Pending administrative step",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "blood.pdf",
+    "decisive": "Patient laboratory testing is satisfactory. A routine preprocedure appointment is pending without a hold.",
+    "hashes": {
+      "blood.pdf": "25d2211f6bd1f6a73e64adef55e5864d295572d439653f9206b44152a4c53d19",
+      "consult.pdf": "8d360dd68599fa1db0655ead2f4cf907e4613efa386d53d2505328608d0e6efe",
+      "imaging.pdf": "38d0ac0da2a97fff932619c5fc94df869d374dc4ec3cfad6d8e275761784a1bf",
+      "request.pdf": "9bd9bcd63df64e1b81b0c2296ace090711080be356cfcfac73b8e525ce7a86e8",
+      "spirometry.pdf": "e6337c5fcd6a99f65f8cfdf019af35fa6f12e1b853034facfdd81237fdf5ca16"
+    }
+  },
+  "packet-043": {
+    "pair": "Pending administrative step",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "blood.pdf",
+    "decisive": "Patient laboratory testing is satisfactory, but anesthesia explicitly defers this biopsy until assessment of recent instability.",
+    "hashes": {
+      "blood.pdf": "d764db9570ae04e0878e05301ad1684d6540d63ca47e67312624e6e2b1215ccc",
+      "consult.pdf": "8d360dd68599fa1db0655ead2f4cf907e4613efa386d53d2505328608d0e6efe",
+      "imaging.pdf": "38d0ac0da2a97fff932619c5fc94df869d374dc4ec3cfad6d8e275761784a1bf",
+      "request.pdf": "9bd9bcd63df64e1b81b0c2296ace090711080be356cfcfac73b8e525ce7a86e8",
+      "spirometry.pdf": "e6337c5fcd6a99f65f8cfdf019af35fa6f12e1b853034facfdd81237fdf5ca16"
+    }
+  },
+  "packet-032": {
+    "pair": "Trend adjudication",
+    "criterion": "preliminary_tests",
+    "expected": "APPROVE",
+    "document": "B.pdf",
+    "decisive": "The signed hematology interpretation reconciles the discordant prior results and documents satisfactory current coagulation.",
+    "hashes": {
+      "A.pdf": "e5fbf4dae0a7dec0ba9a832e3d8ca6d5bc88eb2011896333690ea754fec58a6f",
+      "B.pdf": "83e6981a2e8c18ba9d678df43087b6c25f81dba731a184a5e6674a66d93534e8",
+      "C.pdf": "830bff430ede2f2665c60c49c6f6e333268993f44761ce8fd1d706cd5db8a5da",
+      "D.pdf": "84786ce4206d9eddacc23f652ec3436f44d88c7caf011f776c4181ae3f5884c7",
+      "E.pdf": "9c6d9b3f4ff0d58634f83351fc16540bfa6a17c1346d9442a81de4c8d41b52db"
+    }
+  },
+  "packet-062": {
+    "pair": "Trend adjudication",
+    "criterion": "preliminary_tests",
+    "expected": "MANUAL_REVIEW",
+    "document": "B.pdf",
+    "decisive": "The hematology interpretation states the discordant results remain unresolved and advises deferring this biopsy.",
+    "hashes": {
+      "A.pdf": "e5fbf4dae0a7dec0ba9a832e3d8ca6d5bc88eb2011896333690ea754fec58a6f",
+      "B.pdf": "3262ef175082f06f5b9ae591c46345c7bf2e3d667885a6d786c8bb8bb80b1d5a",
+      "C.pdf": "830bff430ede2f2665c60c49c6f6e333268993f44761ce8fd1d706cd5db8a5da",
+      "D.pdf": "84786ce4206d9eddacc23f652ec3436f44d88c7caf011f776c4181ae3f5884c7",
+      "E.pdf": "9c6d9b3f4ff0d58634f83351fc16540bfa6a17c1346d9442a81de4c8d41b52db"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "detail": "Source review: the request gives the longest dimension as 18 mm. The CT gives both dimensions, 18 × 15 mm. These measurements are compatible.",
+    "excerpts": {
+      "01_Prior_Auth_Request_Form.pdf#1:31": "18mm part-solid nodule",
+      "03_CT_Chest_Report.pdf#1:11": "18 x 15 mm part-solid nodule"
+    }
+  },
+  {
+    "detail": "Source review: the request uses “segment 2.” The consultation and chest CT both describe the posterior segment of the right upper lobe.",
+    "excerpts": {
+      "01_Prior_Auth_Request_Form.pdf#1:31": "right upper lobe posterior segment (segment 2)",
+      "02_Clinical_Notes_H_and_P.pdf#1:6": "right upper lobe, posterior segment",
+      "03_CT_Chest_Report.pdf#1:11": "right upper lobe, posterior segment"
+    }
+  }
+]

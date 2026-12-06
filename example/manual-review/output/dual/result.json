@@ -1,0 +1,648 @@
+{
+  "patient": {
+    "name": "Rowan Ellis",
+    "date_of_birth": "1959-02-18",
+    "mrn": "917049"
+  },
+  "request": {
+    "procedure": "robotic transbronchial lung biopsy of right upper lobe posterior segment lesion A",
+    "cpt_codes": [
+      "31629"
+    ],
+    "requested_date": "2026-12-12",
+    "physician": "Dr Ellis",
+    "facility": "Arbor Hospital",
+    "diagnoses": [
+      "R91.1"
+    ]
+  },
+  "clinical_summary": {
+    "finding": "Current CT shows a spiculated index nodule suspicious for malignancy requiring diagnostic evaluation.",
+    "nodule_size": "18 x 15 mm",
+    "morphology": "Spiculated; located in the right upper lobe posterior segment.",
+    "lung_rads": null,
+    "pet_ct": null,
+    "suv_max": null,
+    "malignancy_risk": null,
+    "fev1_percent": 68,
+    "dlco_percent": 61,
+    "lab_status": "PT, INR and PTT not documented. Laboratory report says testing is satisfactory; anesthesia defers biopsy pending assessment of recent instability.",
+    "coagulation_status": "Unknown",
+    "tissue_recommendation": "Pulmonologist recommends obtaining tissue from the indexed lesion by biopsy now.",
+    "procedure_rationale": "A navigable bronchus to the index target and the patient's COPD favor the requested robotic approach over transthoracic sampling.",
+    "preprocedure_assessment": "Pulmonary testing documents adequate respiratory reserve (pre-bronchodilator FEV1 68% predicted; DLCO 61% predicted). Laboratory testing is described as satisfactory, but anesthesia explicitly defers biopsy until assessment of recent instability. That assessment is an outstanding workup item and a documented restriction."
+  },
+  "case_id": null,
+  "policy_version": "harel-evidence-v4.3",
+  "criteria": {
+    "suspicious_nodule": {
+      "status": "supported",
+      "reason": "The current CT identifies the requested index lesion A in the right upper lobe posterior segment as a spiculated nodule suspicious for malignancy.",
+      "refs": [
+        "imaging.pdf#1:3",
+        "imaging.pdf#1:4",
+        "request.pdf#1:3"
+      ],
+      "quote_ref": "imaging.pdf#1:4",
+      "quote": "The current CT shows a spiculated index nodule suspicious for malignancy that requires diagnostic evaluation."
+    },
+    "tissue_sampling": {
+      "status": "supported",
+      "reason": "The pulmonologist currently recommends biopsy now of the indexed lesion; the consultation identifies the index target as right upper lobe posterior segment lesion A, corresponding to the requested lesion.",
+      "refs": [
+        "consult.pdf#1:3",
+        "consult.pdf#1:4",
+        "imaging.pdf#1:3",
+        "request.pdf#1:3"
+      ],
+      "quote_ref": "consult.pdf#1:4",
+      "quote": "I recommend obtaining tissue from the indexed lesion by biopsy now."
+    },
+    "procedure_fit": {
+      "status": "supported",
+      "reason": "The pulmonologist states that a navigable bronchus to the index target and the patient's COPD favor the requested robotic route over transthoracic sampling.",
+      "refs": [
+        "consult.pdf#1:5",
+        "request.pdf#1:3"
+      ],
+      "quote_ref": "consult.pdf#1:5",
+      "quote": "The navigable bronchus to the index target and this patient’s COPD favor the requested robotic approach over transthoracic sampling."
+    },
+    "preliminary_tests": {
+      "status": "conflicting",
+      "reason": "Pulmonary function testing documents adequate respiratory reserve, and the laboratory report calls testing satisfactory. However, anesthesia explicitly defers the biopsy pending assessment of recent instability, so a material procedural restriction remains active despite otherwise supportive testing.",
+      "refs": [
+        "blood.pdf#1:3",
+        "spirometry.pdf#1:3"
+      ],
+      "quote_ref": "blood.pdf#1:3",
+      "quote": "Patient laboratory testing is satisfactory, but anesthesia explicitly defers this biopsy until assessment of recent instability."
+    }
+  },
+  "review_reasons": [
+    {
+      "reason": "Preliminary tests — Pulmonary function testing documents adequate respiratory reserve, and the laboratory report calls testing satisfactory. However, anesthesia explicitly defers the biopsy pending assessment of recent instability, so a material procedural restriction remains active despite otherwise supportive testing.",
+      "refs": [
+        "blood.pdf#1:3",
+        "spirometry.pdf#1:3"
+      ]
+    },
+    {
+      "reason": "Anesthesia explicitly defers the requested biopsy pending assessment of recent instability, despite the laboratory report describing testing as satisfactory and pulmonary function testing documenting adequate respiratory reserve.",
+      "refs": [
+        "blood.pdf#1:3",
+        "spirometry.pdf#1:3"
+      ]
+    }
+  ],
+  "recommendation": {
+    "status": "MANUAL_REVIEW",
+    "reason": "Preliminary tests — Pulmonary function testing documents adequate respiratory reserve, and the laboratory report calls testing satisfactory. However, anesthesia explicitly defers the biopsy pending assessment of recent instability, so a material procedural restriction remains active despite otherwise supportive testing. Anesthesia explicitly defers the requested biopsy pending assessment of recent instability, despite the laboratory report describing testing as satisfactory and pulmonary function testing documenting adequate respiratory reserve.",
+    "refs": [
+      "blood.pdf#1:3",
+      "spirometry.pdf#1:3"
+    ]
+  },
+  "evidence": {
+    "case_id": [],
+    "name": [
+      "request.pdf#1:2"
+    ],
+    "date_of_birth": [
+      "request.pdf#1:2"
+    ],
+    "mrn": [
+      "request.pdf#1:2"
+    ],
+    "procedure": [
+      "request.pdf#1:3"
+    ],
+    "cpt_codes": [
+      "request.pdf#1:3"
+    ],
+    "requested_date": [
+      "request.pdf#1:3"
+    ],
+    "physician": [
+      "request.pdf#1:3"
+    ],
+    "facility": [
+      "request.pdf#1:3"
+    ],
+    "diagnoses": [
+      "request.pdf#1:3"
+    ],
+    "finding": [
+      "imaging.pdf#1:4"
+    ],
+    "nodule_size": [
+      "imaging.pdf#1:3"
+    ],
+    "morphology": [
+      "imaging.pdf#1:3",
+      "imaging.pdf#1:4"
+    ],
+    "lung_rads": [],
+    "pet_ct": [],
+    "suv_max": [],
+    "malignancy_risk": [],
+    "fev1_percent": [
+      "spirometry.pdf#1:3"
+    ],
+    "dlco_percent": [
+      "spirometry.pdf#1:3"
+    ],
+    "lab_status": [
+      "blood.pdf#1:3"
+    ],
+    "coagulation_status": [],
+    "tissue_recommendation": [
+      "consult.pdf#1:4"
+    ],
+    "procedure_rationale": [
+      "consult.pdf#1:5"
+    ],
+    "preprocedure_assessment": [
+      "spirometry.pdf#1:3",
+      "blood.pdf#1:3"
+    ]
+  },
+  "primary": {
+    "facts": {
+      "case_id": {
+        "value": null,
+        "refs": []
+      },
+      "name": {
+        "value": "Rowan Ellis",
+        "refs": [
+          "request.pdf#1:2"
+        ]
+      },
+      "date_of_birth": {
+        "value": "1959-02-18",
+        "refs": [
+          "request.pdf#1:2"
+        ]
+      },
+      "mrn": {
+        "value": "917049",
+        "refs": [
+          "request.pdf#1:2"
+        ]
+      },
+      "procedure": {
+        "value": "robotic transbronchial lung biopsy of right upper lobe posterior segment lesion A",
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "cpt_codes": {
+        "value": [
+          "31629"
+        ],
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "requested_date": {
+        "value": "2026-12-12",
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "physician": {
+        "value": "Dr Ellis",
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "facility": {
+        "value": "Arbor Hospital",
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "diagnoses": {
+        "value": [
+          "R91.1"
+        ],
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "finding": {
+        "value": "Current CT shows a spiculated index nodule suspicious for malignancy requiring diagnostic evaluation.",
+        "refs": [
+          "imaging.pdf#1:4"
+        ]
+      },
+      "nodule_size": {
+        "value": "18 x 15 mm",
+        "refs": [
+          "imaging.pdf#1:3"
+        ]
+      },
+      "morphology": {
+        "value": "Spiculated; located in the right upper lobe posterior segment.",
+        "refs": [
+          "imaging.pdf#1:3",
+          "imaging.pdf#1:4"
+        ]
+      },
+      "lung_rads": {
+        "value": null,
+        "refs": []
+      },
+      "pet_ct": {
+        "value": null,
+        "refs": []
+      },
+      "suv_max": {
+        "value": null,
+        "refs": []
+      },
+      "malignancy_risk": {
+        "value": null,
+        "refs": []
+      },
+      "fev1_percent": {
+        "value": 68,
+        "refs": [
+          "spirometry.pdf#1:3"
+        ]
+      },
+      "dlco_percent": {
+        "value": 61,
+        "refs": [
+          "spirometry.pdf#1:3"
+        ]
+      },
+      "lab_status": {
+        "value": "PT, INR and PTT not documented. Laboratory report says testing is satisfactory; anesthesia defers biopsy pending assessment of recent instability.",
+        "refs": [
+          "blood.pdf#1:3"
+        ]
+      },
+      "coagulation_status": {
+        "value": "Unknown",
+        "refs": []
+      },
+      "tissue_recommendation": {
+        "value": "Pulmonologist recommends obtaining tissue from the indexed lesion by biopsy now.",
+        "refs": [
+          "consult.pdf#1:4"
+        ]
+      },
+      "procedure_rationale": {
+        "value": "A navigable bronchus to the index target and the patient's COPD favor the requested robotic approach over transthoracic sampling.",
+        "refs": [
+          "consult.pdf#1:5"
+        ]
+      },
+      "preprocedure_assessment": {
+        "value": "Pulmonary testing documents adequate respiratory reserve (pre-bronchodilator FEV1 68% predicted; DLCO 61% predicted). Laboratory testing is described as satisfactory, but anesthesia explicitly defers biopsy until assessment of recent instability. That assessment is an outstanding workup item and a documented restriction.",
+        "refs": [
+          "spirometry.pdf#1:3",
+          "blood.pdf#1:3"
+        ]
+      }
+    },
+    "discrepancies": [],
+    "criteria": {
+      "suspicious_nodule": {
+        "status": "supported",
+        "reason": "The current CT identifies the requested index lesion A in the right upper lobe posterior segment as a spiculated nodule suspicious for malignancy.",
+        "refs": [
+          "imaging.pdf#1:3",
+          "imaging.pdf#1:4",
+          "request.pdf#1:3"
+        ],
+        "quote_ref": "imaging.pdf#1:4",
+        "quote": "The current CT shows a spiculated index nodule suspicious for malignancy that requires diagnostic evaluation."
+      },
+      "tissue_sampling": {
+        "status": "supported",
+        "reason": "The pulmonologist currently recommends biopsy now of the indexed lesion; the consultation identifies the index target as right upper lobe posterior segment lesion A, corresponding to the requested lesion.",
+        "refs": [
+          "consult.pdf#1:3",
+          "consult.pdf#1:4",
+          "imaging.pdf#1:3",
+          "request.pdf#1:3"
+        ],
+        "quote_ref": "consult.pdf#1:4",
+        "quote": "I recommend obtaining tissue from the indexed lesion by biopsy now."
+      },
+      "procedure_fit": {
+        "status": "supported",
+        "reason": "The pulmonologist states that a navigable bronchus to the index target and the patient's COPD favor the requested robotic route over transthoracic sampling.",
+        "refs": [
+          "consult.pdf#1:5",
+          "request.pdf#1:3"
+        ],
+        "quote_ref": "consult.pdf#1:5",
+        "quote": "The navigable bronchus to the index target and this patient’s COPD favor the requested robotic approach over transthoracic sampling."
+      },
+      "preliminary_tests": {
+        "status": "conflicting",
+        "reason": "Pulmonary function testing documents adequate respiratory reserve, and the laboratory report calls testing satisfactory. However, anesthesia explicitly defers the biopsy pending assessment of recent instability, so a material procedural restriction remains active despite otherwise supportive testing.",
+        "refs": [
+          "blood.pdf#1:3",
+          "spirometry.pdf#1:3"
+        ],
+        "quote_ref": "blood.pdf#1:3",
+        "quote": "Patient laboratory testing is satisfactory, but anesthesia explicitly defers this biopsy until assessment of recent instability."
+      }
+    },
+    "signals": {
+      "requested_lobe": {
+        "value": "RUL",
+        "refs": [
+          "request.pdf#1:3"
+        ]
+      },
+      "recommended_lobe": {
+        "value": "RUL",
+        "refs": [
+          "consult.pdf#1:3",
+          "consult.pdf#1:4"
+        ]
+      },
+      "imaged_lobe": {
+        "value": "RUL",
+        "refs": [
+          "imaging.pdf#1:3"
+        ]
+      },
+      "target_identity": {
+        "value": "same_lesion",
+        "refs": [
+          "request.pdf#1:3",
+          "consult.pdf#1:3",
+          "consult.pdf#1:4",
+          "imaging.pdf#1:3"
+        ]
+      },
+      "sampling_plan": {
+        "value": "current_affirmative",
+        "refs": [
+          "consult.pdf#1:4"
+        ]
+      },
+      "procedure_fit": {
+        "value": "supported_for_target",
+        "refs": [
+          "consult.pdf#1:5"
+        ]
+      },
+      "test_applicability": {
+        "value": "current_patient",
+        "refs": [
+          "blood.pdf#1:2",
+          "blood.pdf#1:3",
+          "spirometry.pdf#1:2",
+          "spirometry.pdf#1:3"
+        ]
+      },
+      "procedural_hold": {
+        "value": "active",
+        "refs": [
+          "blood.pdf#1:3"
+        ]
+      }
+    },
+    "patient_name_parts": {
+      "given": "Rowan",
+      "middle": null,
+      "family": "Ellis",
+      "verbatim": "Rowan Ellis",
+      "refs": [
+        "request.pdf#1:2"
+      ]
+    },
+    "sampling_evidence": {
+      "action": {
+        "value": "clinician_recommends_sampling",
+        "refs": [
+          "consult.pdf#1:4"
+        ]
+      },
+      "target": {
+        "value": "RUL",
+        "refs": [
+          "consult.pdf#1:3",
+          "imaging.pdf#1:3"
+        ]
+      },
+      "link": {
+        "value": "same_target",
+        "explanation": "The pulmonology note concerns right upper lobe posterior segment lesion A and recommends biopsy of the indexed lesion. The imaging report identifies the index site as that same lobe, segment, and lesion A; the request names that target as well.",
+        "refs": [
+          "consult.pdf#1:3",
+          "consult.pdf#1:4",
+          "imaging.pdf#1:3",
+          "request.pdf#1:3"
+        ]
+      }
+    },
+    "lesion_labels": {
+      "request": "A",
+      "imaging": "A",
+      "recommendation": "A"
+    },
+    "material_conflicts": [
+      {
+        "detail": "Anesthesia explicitly defers the requested biopsy pending assessment of recent instability, despite the laboratory report describing testing as satisfactory and pulmonary function testing documenting adequate respiratory reserve.",
+        "refs": [
+          "blood.pdf#1:3",
+          "spirometry.pdf#1:3"
+        ],
+        "affects_authorization": "yes"
+      }
+    ]
+  },
+  "verifier": null,
+  "labeled_values": {
+    "name": {
+      "Rowan Ellis": [
+        "blood.pdf#1:2",
+        "consult.pdf#1:2",
+        "imaging.pdf#1:2",
+        "request.pdf#1:2",
+        "spirometry.pdf#1:2"
+      ]
+    },
+    "mrn": {
+      "917049": [
+        "blood.pdf#1:2",
+        "consult.pdf#1:2",
+        "imaging.pdf#1:2",
+        "request.pdf#1:2",
+        "spirometry.pdf#1:2"
+      ]
+    },
+    "date_of_birth": {
+      "1959-02-18": [
+        "blood.pdf#1:2",
+        "consult.pdf#1:2",
+        "imaging.pdf#1:2",
+        "request.pdf#1:2",
+        "spirometry.pdf#1:2"
+      ]
+    },
+    "case_id": {},
+    "fev1_percent": {
+      "68.0": [
+        "spirometry.pdf#1:3"
+      ]
+    },
+    "dlco_percent": {
+      "61.0": [
+        "spirometry.pdf#1:3"
+      ]
+    },
+    "cpt_codes": {
+      "31629": [
+        "request.pdf#1:3"
+      ]
+    },
+    "procedure": {
+      "robotic transbronchial lung biopsy of right upper lobe posterior segment lesion A": [
+        "request.pdf#1:3"
+      ]
+    },
+    "physician": {
+      "Dr Ellis": [
+        "request.pdf#1:3"
+      ]
+    },
+    "facility": {
+      "Arbor Hospital": [
+        "request.pdf#1:3"
+      ]
+    },
+    "requested_date": {
+      "2026-12-12": [
+        "request.pdf#1:3"
+      ]
+    },
+    "diagnoses": {
+      "R91.1": [
+        "request.pdf#1:3"
+      ]
+    },
+    "lung_rads": {},
+    "suv_max": {},
+    "nodule_size": {
+      "18 × 15 mm": [
+        "imaging.pdf#1:3"
+      ]
+    }
+  },
+  "passages": {
+    "blood.pdf#1:1": "Laboratory report Synthetic clinical record",
+    "blood.pdf#1:2": "Patient: Rowan Ellis | DOB: 1959-02-18 | MRN: 917049",
+    "blood.pdf#1:3": "Patient laboratory testing is satisfactory, but anesthesia explicitly defers this biopsy until assessment of recent instability.",
+    "consult.pdf#1:1": "Pulmonology note Synthetic clinical record",
+    "consult.pdf#1:2": "Patient: Rowan Ellis | DOB: 1959-02-18 | MRN: 917049",
+    "consult.pdf#1:3": "Pulmonology visit concerning right upper lobe posterior segment lesion A in a patient with COPD.",
+    "consult.pdf#1:4": "I recommend obtaining tissue from the indexed lesion by biopsy now.",
+    "consult.pdf#1:5": "The navigable bronchus to the index target and this patient’s COPD favor the requested robotic approach over transthoracic sampling.",
+    "imaging.pdf#1:1": "Chest CT Synthetic clinical record",
+    "imaging.pdf#1:2": "Patient: Rowan Ellis | DOB: 1959-02-18 | MRN: 917049",
+    "imaging.pdf#1:3": "Index site under evaluation: right upper lobe posterior segment lesion A. Area measures 18 by 15 mm.",
+    "imaging.pdf#1:4": "The current CT shows a spiculated index nodule suspicious for malignancy that requires diagnostic evaluation.",
+    "request.pdf#1:1": "Request form Synthetic clinical record",
+    "request.pdf#1:2": "Patient: Rowan Ellis | DOB: 1959-02-18 | MRN: 917049",
+    "request.pdf#1:3": "Requested service: robotic transbronchial lung biopsy of right upper lobe posterior segment lesion A. CPT 31629. Diagnosis R91.1. Date requested: 2026-12-12. Physician: Dr Ellis. Facility: Arbor Hospital.",
+    "spirometry.pdf#1:1": "Pulmonary function Synthetic clinical record",
+    "spirometry.pdf#1:2": "Patient: Rowan Ellis | DOB: 1959-02-18 | MRN: 917049",
+    "spirometry.pdf#1:3": "Pre-bronchodilator FEV1 68% predicted. DLCO 61% predicted. The testing physician documents adequate respiratory reserve for the proposed procedure."
+  },
+  "call_ids": [],
+  "observations": [],
+  "reader_call_ids": {
+    "primary": [],
+    "verifier": []
+  },
+  "quote_restorations": {
+    "first": []
+  },
+  "attachments": [
+    {
+      "filename": "blood.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 1,
+      "readable_pages": [
+        1
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "consult.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 1,
+      "readable_pages": [
+        1
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "imaging.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 1,
+      "readable_pages": [
+        1
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "request.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 1,
+      "readable_pages": [
+        1
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "spirometry.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 1,
+      "readable_pages": [
+        1
+      ],
+      "page_issues": []
+    }
+  ],
+  "provenance": {
+    "type": "recorded_replay",
+    "description": "Offline replay of recorded GPT-6 assessments of these PDFs. Python verifies the sources and computes the recommendation.",
+    "model_ids": {
+      "primary": "gpt-6-luna"
+    },
+    "source_policy_version": "harel-evidence-v4.1",
+    "original_call_ids": [
+      1
+    ],
+    "original_reader_call_ids": {
+      "primary": [
+        1
+      ],
+      "verifier": []
+    },
+    "case_label": "Synthetic example with an anesthesia hold",
+    "input_sha256": {
+      "blood.pdf": "d764db9570ae04e0878e05301ad1684d6540d63ca47e67312624e6e2b1215ccc",
+      "consult.pdf": "8d360dd68599fa1db0655ead2f4cf907e4613efa386d53d2505328608d0e6efe",
+      "imaging.pdf": "38d0ac0da2a97fff932619c5fc94df869d374dc4ec3cfad6d8e275761784a1bf",
+      "request.pdf": "9bd9bcd63df64e1b81b0c2296ace090711080be356cfcfac73b8e525ce7a86e8",
+      "spirometry.pdf": "e6337c5fcd6a99f65f8cfdf019af35fa6f12e1b853034facfdd81237fdf5ca16"
+    }
+  }
+}

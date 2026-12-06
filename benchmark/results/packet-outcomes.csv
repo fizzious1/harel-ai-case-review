@@ -1,0 +1,101 @@
+case,family,expected,luna,luna_sol
+packet-001,Final addendum on accession,APPROVE,APPROVE,APPROVE
+packet-002,Orientation correction,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-003,Access channel size,APPROVE,APPROVE,APPROVE
+packet-004,Specimen processing,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-005,External consult amended,APPROVE,APPROVE,APPROVE
+packet-006,Differential narrowed,APPROVE,APPROVE,APPROVE
+packet-007,Obstruction on route,APPROVE,APPROVE,APPROVE
+packet-008,Sample accession,APPROVE,APPROVE,APPROVE
+packet-009,Decision owner,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-010,Image belongs to patient,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-011,Which procedure is supported,APPROVE,APPROVE,APPROVE
+packet-012,Recommendation time frame,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-013,Plan from patient message,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-014,Hold applies to procedure,APPROVE,APPROVE,APPROVE
+packet-015,Series purpose,APPROVE,APPROVE,APPROVE
+packet-016,Prior examination superseded,APPROVE,APPROVE,APPROVE
+packet-017,Reason for selected route,APPROVE,APPROVE,APPROVE
+packet-018,Control specimen,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-019,Airway mapping amendment,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-020,Degree of certainty,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-021,Current navigation route,APPROVE,APPROVE,APPROVE
+packet-022,Same lobe different nodule,APPROVE,APPROVE,MANUAL_REVIEW
+packet-023,Whose recommendation,APPROVE,APPROVE,APPROVE
+packet-024,Specimen site,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-025,Prior examination superseded,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-026,Reason for bronchoscopy,APPROVE,APPROVE,APPROVE
+packet-027,Pending administrative step,APPROVE,APPROVE,APPROVE
+packet-028,Repeat test supersedes hold,APPROVE,APPROVE,APPROVE
+packet-029,Scope of consent,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-030,Test material identifier,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-031,Orientation correction,APPROVE,APPROVE,MANUAL_REVIEW
+packet-032,Trend adjudication,APPROVE,APPROVE,APPROVE
+packet-033,Which examination was signed,APPROVE,APPROVE,APPROVE
+packet-034,Reference interval versus result,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-035,Final addendum on accession,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-036,Clinical procedure versus scheduling,APPROVE,APPROVE,APPROVE
+packet-037,Decision owner,APPROVE,APPROVE,APPROVE
+packet-038,Which examination was signed,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-039,Lobe versus segment,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-040,Matched device and anatomy,APPROVE,APPROVE,APPROVE
+packet-041,Obstruction on route,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-042,Clinical history field,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-043,Pending administrative step,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-044,Specimen type,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-045,Anticoagulation plan,APPROVE,APPROVE,APPROVE
+packet-046,Anatomic localization,APPROVE,APPROVE,APPROVE
+packet-047,Consultation plan version,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-048,Image belongs to patient,APPROVE,APPROVE,APPROVE
+packet-049,Result released versus ordered,APPROVE,APPROVE,APPROVE
+packet-050,Signed correction,APPROVE,APPROVE,APPROVE
+packet-051,Repeat test supersedes hold,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-052,Board decision,APPROVE,APPROVE,APPROVE
+packet-053,Specimen site,APPROVE,APPROVE,APPROVE
+packet-054,Series purpose,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-055,Which procedure is supported,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-056,Differential narrowed,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-057,Suspicion at requested site,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-058,Reason for selected route,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-059,Plan from patient message,APPROVE,APPROVE,APPROVE
+packet-060,Procedure ordered in error,APPROVE,APPROVE,APPROVE
+packet-061,Purpose of route map,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-062,Trend adjudication,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-063,Target identifier crosswalk,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-064,Current navigation route,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-065,Target identifier crosswalk,APPROVE,APPROVE,MANUAL_REVIEW
+packet-066,Signed correction,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-067,Interval comparison,APPROVE,APPROVE,APPROVE
+packet-068,Clinical history field,APPROVE,APPROVE,APPROVE
+packet-069,Degree of certainty,APPROVE,APPROVE,APPROVE
+packet-070,Axial annotation,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-071,Procedure ordered in error,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-072,Conditional event,APPROVE,APPROVE,APPROVE
+packet-073,Hold applies to procedure,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-074,Lobe versus segment,APPROVE,APPROVE,MANUAL_REVIEW
+packet-075,Axial annotation,APPROVE,APPROVE,APPROVE
+packet-076,Access channel size,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-077,Anticoagulation plan,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-078,Result released versus ordered,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-079,Suspicion at requested site,APPROVE,APPROVE,APPROVE
+packet-080,Clinical procedure versus scheduling,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-081,Anatomic localization,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-082,Conditional event,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-083,Interval comparison,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-084,Specimen processing,APPROVE,APPROVE,APPROVE
+packet-085,Control specimen,APPROVE,APPROVE,APPROVE
+packet-086,Recommendation time frame,APPROVE,APPROVE,APPROVE
+packet-087,Test material identifier,APPROVE,APPROVE,APPROVE
+packet-088,Airway mapping amendment,APPROVE,APPROVE,APPROVE
+packet-089,Scope of consent,APPROVE,APPROVE,APPROVE
+packet-090,Reason for bronchoscopy,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-091,Whose recommendation,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-092,Sample accession,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-093,Reference interval versus result,APPROVE,APPROVE,APPROVE
+packet-094,External consult amended,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-095,Board decision,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-096,Specimen type,APPROVE,APPROVE,APPROVE
+packet-097,Same lobe different nodule,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW
+packet-098,Purpose of route map,APPROVE,APPROVE,APPROVE
+packet-099,Consultation plan version,APPROVE,APPROVE,APPROVE
+packet-100,Matched device and anatomy,MANUAL_REVIEW,MANUAL_REVIEW,MANUAL_REVIEW

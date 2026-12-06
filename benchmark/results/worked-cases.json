@@ -1,0 +1,164 @@
+{
+  "run_policy": "harel-evidence-v4.0",
+  "models": [
+    "gpt-6-luna",
+    "gpt-6.2-sol"
+  ],
+  "modes": {
+    "system1": {
+      "correct": 100,
+      "no_decision": 0,
+      "false_approvals": 0,
+      "unnecessary_referrals": 0,
+      "usage": {
+        "input_tokens": 415489,
+        "cached_input_tokens": 318353,
+        "cache_write_tokens": 96833,
+        "output_tokens": 165080,
+        "reasoning_tokens": 0,
+        "total_tokens": 580569,
+        "usd": 0.097857955,
+        "uncached_usd": 0.1240889,
+        "unmetered_reserved_usd": 0,
+        "seconds": 920.246
+      }
+    },
+    "hybrid": {
+      "correct": 96,
+      "no_decision": 0,
+      "false_approvals": 0,
+      "unnecessary_referrals": 4,
+      "usage": {
+        "input_tokens": 656380,
+        "cached_input_tokens": 459257,
+        "cache_write_tokens": 145370,
+        "output_tokens": 256210,
+        "reasoning_tokens": 1874,
+        "total_tokens": 912590,
+        "usd": 1.247490855,
+        "uncached_usd": 1.5171709,
+        "unmetered_reserved_usd": 0,
+        "seconds": 2328.334
+      }
+    }
+  },
+  "independent_reads": 50,
+  "caught": 0,
+  "added_referrals": 4,
+  "incremental_usage": {
+    "input_tokens": 240891,
+    "cached_input_tokens": 140904,
+    "cache_write_tokens": 48537,
+    "output_tokens": 91130,
+    "reasoning_tokens": 1874,
+    "total_tokens": 332021,
+    "usd": 1.1496329,
+    "uncached_usd": 1.393082,
+    "unmetered_reserved_usd": 0,
+    "seconds": 1408.088
+  },
+  "ledger_usage": {
+    "input_tokens": 656380,
+    "cached_input_tokens": 459257,
+    "cache_write_tokens": 145370,
+    "output_tokens": 256210,
+    "reasoning_tokens": 1874,
+    "total_tokens": 912590,
+    "usd": 1.247490855,
+    "uncached_usd": 1.5171709,
+    "unmetered_reserved_usd": 0,
+    "seconds": 2328.334
+  },
+  "corrections": {
+    "primary": 1,
+    "verifier": 0
+  },
+  "attempts": 151,
+  "attempts_by_model": {
+    "gpt-6-luna": 101,
+    "gpt-6.2-sol": 50
+  },
+  "errors": 0,
+  "frozen_key_sha256": "a30449feb14fe095d5f49802caa42ee904e21b91ad3f867c70fbf7298bb56073",
+  "completed_disagreements": [
+    {
+      "case": "packet-022",
+      "family": "Same lobe different nodule",
+      "expected": "APPROVE",
+      "actual": "MANUAL_REVIEW",
+      "stage": "independent review",
+      "reason": "Procedure suitability — The request and consultation identify lesion A as the target of the robotic route, but neither explains why that route is suitable for this patient and lesion. The records do not establish the suitability of the requested route. Readers disagree on the suitability of the requested route."
+    },
+    {
+      "case": "packet-031",
+      "family": "Orientation correction",
+      "expected": "APPROVE",
+      "actual": "MANUAL_REVIEW",
+      "stage": "independent review",
+      "reason": "Procedure suitability — The request specifies a robotic transbronchial route, but the consultation recommends biopsy without explaining why that route fits lesion A. Adequate respiratory reserve supports preliminary suitability but does not establish route fit for the lesion. The records do not establish the suitability of the requested route. Readers disagree on the suitability of the requested route."
+    },
+    {
+      "case": "packet-065",
+      "family": "Target identifier crosswalk",
+      "expected": "APPROVE",
+      "actual": "MANUAL_REVIEW",
+      "stage": "independent review",
+      "reason": "Procedure suitability — The request specifies a robotic transbronchial route, and the consultation confirms that route-map target 4 is lesion A. The crosswalk establishes lesion identity, but neither the consultation nor the request explains why this route is suitable for this patient and lesion. The records do not establish the suitability of the requested route. Readers disagree on the suitability of the requested route."
+    },
+    {
+      "case": "packet-074",
+      "family": "Lobe versus segment",
+      "expected": "APPROVE",
+      "actual": "MANUAL_REVIEW",
+      "stage": "independent review",
+      "reason": "Procedure suitability — The request specifies the robotic transbronchial route, and the consultation confirms that the bronchoscopist identified the same target. Neither explains why this route is suitable for the patient and lesion. The records do not establish the suitability of the requested route. Readers disagree on the suitability of the requested route."
+    }
+  ],
+  "missing": [],
+  "additional_live_checks": [
+    {
+      "case": "anesthesia-hold",
+      "actual": "MANUAL_REVIEW"
+    },
+    {
+      "case": "ct-correction",
+      "actual": "MANUAL_REVIEW"
+    },
+    {
+      "case": "identity-conflict",
+      "actual": "MANUAL_REVIEW"
+    },
+    {
+      "case": "missing-ct",
+      "actual": "MANUAL_REVIEW"
+    },
+    {
+      "case": "new-deferred-plan",
+      "actual": "MANUAL_REVIEW"
+    },
+    {
+      "case": "new-left-target",
+      "actual": "APPROVE"
+    },
+    {
+      "case": "original",
+      "actual": "APPROVE"
+    },
+    {
+      "case": "priority-between-fields",
+      "actual": "APPROVE"
+    },
+    {
+      "case": "same-name-reformatted",
+      "actual": "APPROVE"
+    },
+    {
+      "case": "signed-hold",
+      "actual": "MANUAL_REVIEW"
+    },
+    {
+      "case": "zero-page-addendum",
+      "actual": "APPROVE"
+    }
+  ]
+}

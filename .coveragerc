@@ -1,0 +1,9 @@
+[run]
+branch = True
+source =
+    harel_review
+    benchmark
+
+[report]
+show_missing = True
+precision = 1

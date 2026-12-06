@@ -1,0 +1,14 @@
+.venv/
+.env
+.env.*
+__pycache__/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+coverage.json
+.DS_Store
+generated/
+run/
+benchmark-run/

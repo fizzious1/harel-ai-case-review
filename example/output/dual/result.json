@@ -1,0 +1,1365 @@
+{
+  "patient": {
+    "name": "Margaret A. Johnson",
+    "date_of_birth": "1952-03-15",
+    "mrn": "847291"
+  },
+  "request": {
+    "procedure": "Robotic-Assisted Transbronchial Lung Biopsy",
+    "cpt_codes": [
+      "31629",
+      "31632",
+      "77012"
+    ],
+    "requested_date": "2025-12-10",
+    "physician": "David Chen, MD",
+    "facility": "UC Davis Medical Center, Sacramento, CA",
+    "diagnoses": [
+      "R91.1",
+      "F17.211",
+      "J44.9",
+      "Z77.22"
+    ]
+  },
+  "clinical_summary": {
+    "finding": "Suspicious part-solid right upper lobe posterior-segment nodule; a separate 4 mm ground-glass left lower lobe nodule is described as likely benign.",
+    "nodule_size": "18 x 15 mm",
+    "morphology": "Part-solid, spiculated; solid component approximately 12 mm; ground-glass component approximately 6 mm; abuts the minor fissure.",
+    "lung_rads": "4B",
+    "pet_ct": "PET-CT (10/28/2025): FDG-avid RUL nodule, SUVmax 4.2. No mediastinal or hilar lymph node uptake. No evidence of distant metastatic disease.",
+    "suv_max": 4.2,
+    "malignancy_risk": "Brock model: 68%; Mayo Clinic Model: 71%.",
+    "fev1_percent": 62,
+    "dlco_percent": 58,
+    "lab_status": "CBC and metabolic panel within normal limits. PT 12.1 seconds, INR 1.0, PTT 28.4 seconds; laboratory interpretation states all values within normal limits.",
+    "coagulation_status": "Normal",
+    "tissue_recommendation": "Pulmonary consultant recommends robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance for the RUL posterior-segment nodule.",
+    "procedure_rationale": "The consultant describes the peripheral target as accessible via airways, with lower pneumothorax risk than CT-guided transthoracic biopsy—important given COPD—and ability to sample mediastinal nodes if needed.",
+    "preprocedure_assessment": "PFT interpretation supports bronchoscopic procedures and says FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions; lab report finds suitability for invasive procedures from hematologic and metabolic standpoints. CBC/CMP/PT/INR obtained; EKG remains to be obtained and anesthesia pre-op evaluation is scheduled."
+  },
+  "case_id": "PA-2025-847291",
+  "policy_version": "harel-evidence-v4.3",
+  "criteria": {
+    "suspicious_nodule": {
+      "status": "supported",
+      "reason": "The current CT describes the 18 x 15 mm part-solid RUL posterior-segment target as highly suspicious for primary lung malignancy, with spiculated margins and a 12 mm solid component; it assigns Lung-RADS 4B and recommends tissue sampling. The separate 4 mm LLL nodule is described as likely benign.",
+      "refs": [
+        "03_CT_Chest_Report.pdf#1:11",
+        "03_CT_Chest_Report.pdf#2:1",
+        "03_CT_Chest_Report.pdf#2:3"
+      ],
+      "quote_ref": "03_CT_Chest_Report.pdf#2:1",
+      "quote": "IMPRESSION: 1. 18mm part-solid nodule in the right upper lobe, posterior segment, with 12mm solid component and spiculated margins. This is highly suspicious for primary lung malignancy. Lung-RADS Category: 4B Recommendation: PET-CT and tissue sampling recommended. Consider multidisciplinary discussion."
+    },
+    "tissue_sampling": {
+      "status": "supported",
+      "reason": "The pulmonologist explicitly recommends robotic-assisted transbronchial biopsy for the RUL target; the consultation assessment also says tissue diagnosis is warranted. This is a current clinician recommendation, not merely a billing or scheduling entry.",
+      "refs": [
+        "02_Clinical_Notes_H_and_P.pdf#3:8",
+        "02_Clinical_Notes_H_and_P.pdf#3:11"
+      ],
+      "quote_ref": "02_Clinical_Notes_H_and_P.pdf#3:11",
+      "quote": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+    },
+    "procedure_fit": {
+      "status": "supported",
+      "reason": "The consultation identifies the peripheral RUL target as accessible via airways and states the robotic transbronchial route is preferred over CT-guided transthoracic biopsy because of lower pneumothorax risk in COPD; the plan also notes possible mediastinal-node sampling if needed.",
+      "refs": [
+        "02_Clinical_Notes_H_and_P.pdf#3:11"
+      ],
+      "quote_ref": "02_Clinical_Notes_H_and_P.pdf#3:11",
+      "quote": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+    },
+    "preliminary_tests": {
+      "status": "supported",
+      "reason": "Patient-specific labs are interpreted as within normal limits and suitable for invasive procedures from hematologic and metabolic standpoints, with no coagulopathy. The patient-specific PFT interpretation says bronchoscopic procedures are tolerable and FEV1 >60% suggests adequate respiratory reserve for general anesthesia with appropriate precautions. CBC/CMP/PT/INR are obtained; EKG is still to be obtained and anesthesia pre-op evaluation is scheduled. No active instruction to defer the requested procedure is documented.",
+      "refs": [
+        "04_Laboratory_Results.pdf#2:10",
+        "04_Laboratory_Results.pdf#2:11",
+        "04_Laboratory_Results.pdf#2:12",
+        "04_Laboratory_Results.pdf#2:13",
+        "05_Pulmonary_Function_Tests.pdf#2:4",
+        "02_Clinical_Notes_H_and_P.pdf#3:12"
+      ],
+      "quote_ref": "05_Pulmonary_Function_Tests.pdf#2:4",
+      "quote": "OVERALL ASSESSMENT: Findings consistent with moderate COPD (GOLD Stage 2). The reduced diffusion capacity correlates with emphysema seen on CT imaging. From a pulmonary function standpoint, patient would tolerate bronchoscopic procedures. FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions."
+    }
+  },
+  "review_reasons": [],
+  "recommendation": {
+    "status": "APPROVE",
+    "reason": "The current CT describes the 18 x 15 mm part-solid RUL posterior-segment target as highly suspicious for primary lung malignancy, with spiculated margins and a 12 mm solid component; it assigns Lung-RADS 4B and recommends tissue sampling. The separate 4 mm LLL nodule is described as likely benign. The pulmonologist explicitly recommends robotic-assisted transbronchial biopsy for the RUL target; the consultation assessment also says tissue diagnosis is warranted. This is a current clinician recommendation, not merely a billing or scheduling entry. The consultation identifies the peripheral RUL target as accessible via airways and states the robotic transbronchial route is preferred over CT-guided transthoracic biopsy because of lower pneumothorax risk in COPD; the plan also notes possible mediastinal-node sampling if needed. Patient-specific labs are interpreted as within normal limits and suitable for invasive procedures from hematologic and metabolic standpoints, with no coagulopathy. The patient-specific PFT interpretation says bronchoscopic procedures are tolerable and FEV1 >60% suggests adequate respiratory reserve for general anesthesia with appropriate precautions. CBC/CMP/PT/INR are obtained; EKG is still to be obtained and anesthesia pre-op evaluation is scheduled. No active instruction to defer the requested procedure is documented.",
+    "refs": [
+      "03_CT_Chest_Report.pdf#1:11",
+      "03_CT_Chest_Report.pdf#2:1",
+      "03_CT_Chest_Report.pdf#2:3",
+      "02_Clinical_Notes_H_and_P.pdf#3:8",
+      "02_Clinical_Notes_H_and_P.pdf#3:11",
+      "04_Laboratory_Results.pdf#2:10",
+      "04_Laboratory_Results.pdf#2:11",
+      "04_Laboratory_Results.pdf#2:12",
+      "04_Laboratory_Results.pdf#2:13",
+      "05_Pulmonary_Function_Tests.pdf#2:4",
+      "02_Clinical_Notes_H_and_P.pdf#3:12",
+      "01_Prior_Auth_Request_Form.pdf#1:31",
+      "02_Clinical_Notes_H_and_P.pdf#3:5",
+      "02_Clinical_Notes_H_and_P.pdf#3:4",
+      "01_Prior_Auth_Request_Form.pdf#1:17",
+      "01_Prior_Auth_Request_Form.pdf#2:4",
+      "02_Clinical_Notes_H_and_P.pdf#1:3",
+      "04_Laboratory_Results.pdf#1:3",
+      "04_Laboratory_Results.pdf#1:5",
+      "05_Pulmonary_Function_Tests.pdf#1:3",
+      "05_Pulmonary_Function_Tests.pdf#1:5",
+      "05_Pulmonary_Function_Tests.pdf#1:28",
+      "05_Pulmonary_Function_Tests.pdf#2:2"
+    ]
+  },
+  "evidence": {
+    "case_id": [
+      "01_Prior_Auth_Request_Form.pdf#1:3"
+    ],
+    "name": [
+      "01_Prior_Auth_Request_Form.pdf#1:5"
+    ],
+    "date_of_birth": [
+      "01_Prior_Auth_Request_Form.pdf#1:5"
+    ],
+    "mrn": [
+      "02_Clinical_Notes_H_and_P.pdf#1:3"
+    ],
+    "procedure": [
+      "01_Prior_Auth_Request_Form.pdf#1:17"
+    ],
+    "cpt_codes": [
+      "01_Prior_Auth_Request_Form.pdf#1:18",
+      "01_Prior_Auth_Request_Form.pdf#1:19",
+      "01_Prior_Auth_Request_Form.pdf#1:20"
+    ],
+    "requested_date": [
+      "01_Prior_Auth_Request_Form.pdf#1:28"
+    ],
+    "physician": [
+      "01_Prior_Auth_Request_Form.pdf#1:10"
+    ],
+    "facility": [
+      "01_Prior_Auth_Request_Form.pdf#1:26"
+    ],
+    "diagnoses": [
+      "01_Prior_Auth_Request_Form.pdf#1:21",
+      "01_Prior_Auth_Request_Form.pdf#1:22",
+      "01_Prior_Auth_Request_Form.pdf#1:23",
+      "01_Prior_Auth_Request_Form.pdf#1:24"
+    ],
+    "finding": [
+      "03_CT_Chest_Report.pdf#1:11",
+      "03_CT_Chest_Report.pdf#1:12",
+      "03_CT_Chest_Report.pdf#2:1",
+      "03_CT_Chest_Report.pdf#2:3"
+    ],
+    "nodule_size": [
+      "03_CT_Chest_Report.pdf#1:11"
+    ],
+    "morphology": [
+      "03_CT_Chest_Report.pdf#1:11"
+    ],
+    "lung_rads": [
+      "03_CT_Chest_Report.pdf#2:1"
+    ],
+    "pet_ct": [
+      "02_Clinical_Notes_H_and_P.pdf#3:5"
+    ],
+    "suv_max": [
+      "02_Clinical_Notes_H_and_P.pdf#3:5"
+    ],
+    "malignancy_risk": [
+      "01_Prior_Auth_Request_Form.pdf#2:3"
+    ],
+    "fev1_percent": [
+      "05_Pulmonary_Function_Tests.pdf#1:8",
+      "05_Pulmonary_Function_Tests.pdf#1:10"
+    ],
+    "dlco_percent": [
+      "05_Pulmonary_Function_Tests.pdf#1:23"
+    ],
+    "lab_status": [
+      "04_Laboratory_Results.pdf#1:7",
+      "04_Laboratory_Results.pdf#1:26",
+      "04_Laboratory_Results.pdf#2:9",
+      "04_Laboratory_Results.pdf#2:10",
+      "04_Laboratory_Results.pdf#2:11",
+      "04_Laboratory_Results.pdf#2:12",
+      "04_Laboratory_Results.pdf#2:13"
+    ],
+    "coagulation_status": [
+      "04_Laboratory_Results.pdf#2:10",
+      "04_Laboratory_Results.pdf#2:11",
+      "04_Laboratory_Results.pdf#2:12",
+      "04_Laboratory_Results.pdf#2:13"
+    ],
+    "tissue_recommendation": [
+      "02_Clinical_Notes_H_and_P.pdf#3:11"
+    ],
+    "procedure_rationale": [
+      "02_Clinical_Notes_H_and_P.pdf#3:11"
+    ],
+    "preprocedure_assessment": [
+      "05_Pulmonary_Function_Tests.pdf#2:4",
+      "04_Laboratory_Results.pdf#2:13",
+      "02_Clinical_Notes_H_and_P.pdf#3:12"
+    ]
+  },
+  "primary": {
+    "facts": {
+      "case_id": {
+        "value": "PA-2025-847291",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:3"
+        ]
+      },
+      "name": {
+        "value": "Margaret A. Johnson",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:5"
+        ]
+      },
+      "date_of_birth": {
+        "value": "1952-03-15",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:5"
+        ]
+      },
+      "mrn": {
+        "value": "847291",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#1:3"
+        ]
+      },
+      "procedure": {
+        "value": "Robotic-Assisted Transbronchial Lung Biopsy",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:17"
+        ]
+      },
+      "cpt_codes": {
+        "value": [
+          "31629",
+          "31632",
+          "77012"
+        ],
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:18",
+          "01_Prior_Auth_Request_Form.pdf#1:19",
+          "01_Prior_Auth_Request_Form.pdf#1:20"
+        ]
+      },
+      "requested_date": {
+        "value": "2025-12-10",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:28"
+        ]
+      },
+      "physician": {
+        "value": "David Chen, MD",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:10"
+        ]
+      },
+      "facility": {
+        "value": "UC Davis Medical Center, Sacramento, CA",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:26"
+        ]
+      },
+      "diagnoses": {
+        "value": [
+          "R91.1",
+          "F17.211",
+          "J44.9",
+          "Z77.22"
+        ],
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:21",
+          "01_Prior_Auth_Request_Form.pdf#1:22",
+          "01_Prior_Auth_Request_Form.pdf#1:23",
+          "01_Prior_Auth_Request_Form.pdf#1:24"
+        ]
+      },
+      "finding": {
+        "value": "Suspicious part-solid right upper lobe posterior-segment nodule; a separate 4 mm ground-glass left lower lobe nodule is described as likely benign.",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11",
+          "03_CT_Chest_Report.pdf#1:12",
+          "03_CT_Chest_Report.pdf#2:1",
+          "03_CT_Chest_Report.pdf#2:3"
+        ]
+      },
+      "nodule_size": {
+        "value": "18 x 15 mm",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11"
+        ]
+      },
+      "morphology": {
+        "value": "Part-solid, spiculated; solid component approximately 12 mm; ground-glass component approximately 6 mm; abuts the minor fissure.",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11"
+        ]
+      },
+      "lung_rads": {
+        "value": "4B",
+        "refs": [
+          "03_CT_Chest_Report.pdf#2:1"
+        ]
+      },
+      "pet_ct": {
+        "value": "RUL target nodule FDG-avid; no mediastinal or hilar nodal uptake and no distant metastatic disease.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:5"
+        ]
+      },
+      "suv_max": {
+        "value": 4.2,
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:5"
+        ]
+      },
+      "malignancy_risk": {
+        "value": "Brock model: 68%; Mayo Clinic Model: 71%.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#2:3"
+        ]
+      },
+      "fev1_percent": {
+        "value": 62,
+        "refs": [
+          "05_Pulmonary_Function_Tests.pdf#1:8",
+          "05_Pulmonary_Function_Tests.pdf#1:10"
+        ]
+      },
+      "dlco_percent": {
+        "value": 58,
+        "refs": [
+          "05_Pulmonary_Function_Tests.pdf#1:23"
+        ]
+      },
+      "lab_status": {
+        "value": "CBC and metabolic panel within normal limits. PT 12.1 seconds, INR 1.0, PTT 28.4 seconds; laboratory interpretation states all values within normal limits.",
+        "refs": [
+          "04_Laboratory_Results.pdf#1:7",
+          "04_Laboratory_Results.pdf#1:26",
+          "04_Laboratory_Results.pdf#2:9",
+          "04_Laboratory_Results.pdf#2:10",
+          "04_Laboratory_Results.pdf#2:11",
+          "04_Laboratory_Results.pdf#2:12",
+          "04_Laboratory_Results.pdf#2:13"
+        ]
+      },
+      "coagulation_status": {
+        "value": "Normal",
+        "refs": [
+          "04_Laboratory_Results.pdf#2:10",
+          "04_Laboratory_Results.pdf#2:11",
+          "04_Laboratory_Results.pdf#2:12",
+          "04_Laboratory_Results.pdf#2:13"
+        ]
+      },
+      "tissue_recommendation": {
+        "value": "Pulmonary consultant recommends robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance for the RUL posterior-segment nodule.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "procedure_rationale": {
+        "value": "The consultant describes the peripheral target as accessible via airways, with lower pneumothorax risk than CT-guided transthoracic biopsy—important given COPD—and ability to sample mediastinal nodes if needed.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "preprocedure_assessment": {
+        "value": "PFT interpretation supports bronchoscopic procedures and says FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions; lab report finds suitability for invasive procedures from hematologic and metabolic standpoints. CBC/CMP/PT/INR obtained; EKG remains to be obtained and anesthesia pre-op evaluation is scheduled.",
+        "refs": [
+          "05_Pulmonary_Function_Tests.pdf#2:4",
+          "04_Laboratory_Results.pdf#2:13",
+          "02_Clinical_Notes_H_and_P.pdf#3:12"
+        ]
+      }
+    },
+    "discrepancies": [
+      {
+        "detail": "Requested CPT codes include 31632 (each additional lobe) and 77012 (CT guidance for needle placement), while the clinical plan recommends robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance for the RUL target. The records do not identify a second clinical target or document a separate-lobe sampling plan; the billing entries alone do not establish one.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:18",
+          "01_Prior_Auth_Request_Form.pdf#1:19",
+          "01_Prior_Auth_Request_Form.pdf#1:20",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ],
+        "affects_authorization": "no"
+      }
+    ],
+    "criteria": {
+      "suspicious_nodule": {
+        "status": "supported",
+        "reason": "The current CT describes the 18 x 15 mm part-solid RUL posterior-segment target as highly suspicious for primary lung malignancy, with spiculated margins and a 12 mm solid component; it assigns Lung-RADS 4B and recommends tissue sampling. The separate 4 mm LLL nodule is described as likely benign.",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11",
+          "03_CT_Chest_Report.pdf#2:1",
+          "03_CT_Chest_Report.pdf#2:3"
+        ],
+        "quote_ref": "03_CT_Chest_Report.pdf#2:1",
+        "quote": "IMPRESSION: 1. 18mm part-solid nodule in the right upper lobe, posterior segment, with 12mm solid component and spiculated margins. This is highly suspicious for primary lung malignancy. Lung-RADS Category: 4B Recommendation: PET-CT and tissue sampling recommended. Consider multidisciplinary discussion."
+      },
+      "tissue_sampling": {
+        "status": "supported",
+        "reason": "The pulmonologist explicitly recommends robotic-assisted transbronchial biopsy for the RUL target; the consultation assessment also says tissue diagnosis is warranted. This is a current clinician recommendation, not merely a billing or scheduling entry.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ],
+        "quote_ref": "02_Clinical_Notes_H_and_P.pdf#3:11",
+        "quote": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+      },
+      "procedure_fit": {
+        "status": "supported",
+        "reason": "The consultation identifies the peripheral RUL target as accessible via airways and states the robotic transbronchial route is preferred over CT-guided transthoracic biopsy because of lower pneumothorax risk in COPD; the plan also notes possible mediastinal-node sampling if needed.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ],
+        "quote_ref": "02_Clinical_Notes_H_and_P.pdf#3:11",
+        "quote": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+      },
+      "preliminary_tests": {
+        "status": "supported",
+        "reason": "Patient-specific labs are interpreted as within normal limits and suitable for invasive procedures from hematologic and metabolic standpoints, with no coagulopathy. The patient-specific PFT interpretation says bronchoscopic procedures are tolerable and FEV1 >60% suggests adequate respiratory reserve for general anesthesia with appropriate precautions. CBC/CMP/PT/INR are obtained; EKG is still to be obtained and anesthesia pre-op evaluation is scheduled. No active instruction to defer the requested procedure is documented.",
+        "refs": [
+          "04_Laboratory_Results.pdf#2:10",
+          "04_Laboratory_Results.pdf#2:11",
+          "04_Laboratory_Results.pdf#2:12",
+          "04_Laboratory_Results.pdf#2:13",
+          "05_Pulmonary_Function_Tests.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:12"
+        ],
+        "quote_ref": "05_Pulmonary_Function_Tests.pdf#2:4",
+        "quote": "OVERALL ASSESSMENT: Findings consistent with moderate COPD (GOLD Stage 2). The reduced diffusion capacity correlates with emphysema seen on CT imaging. From a pulmonary function standpoint, patient would tolerate bronchoscopic procedures. FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions."
+      }
+    },
+    "signals": {
+      "requested_lobe": {
+        "value": "RUL",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:30",
+          "01_Prior_Auth_Request_Form.pdf#2:4"
+        ]
+      },
+      "recommended_lobe": {
+        "value": "RUL",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "imaged_lobe": {
+        "value": "RUL",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11"
+        ]
+      },
+      "target_identity": {
+        "value": "same_lesion",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:30",
+          "01_Prior_Auth_Request_Form.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#1:6",
+          "02_Clinical_Notes_H_and_P.pdf#3:11",
+          "03_CT_Chest_Report.pdf#1:11"
+        ]
+      },
+      "sampling_plan": {
+        "value": "current_affirmative",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "procedure_fit": {
+        "value": "supported_for_target",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "test_applicability": {
+        "value": "current_patient",
+        "refs": [
+          "04_Laboratory_Results.pdf#1:3",
+          "05_Pulmonary_Function_Tests.pdf#1:3"
+        ]
+      },
+      "procedural_hold": {
+        "value": "no_documented_barrier",
+        "refs": [
+          "04_Laboratory_Results.pdf#2:13",
+          "05_Pulmonary_Function_Tests.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:12"
+        ]
+      }
+    },
+    "patient_name_parts": {
+      "given": "MARGARET",
+      "middle": "A.",
+      "family": "JOHNSON",
+      "verbatim": "JOHNSON, MARGARET A.",
+      "refs": [
+        "01_Prior_Auth_Request_Form.pdf#1:5"
+      ]
+    },
+    "sampling_evidence": {
+      "action": {
+        "value": "clinician_recommends_sampling",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "target": {
+        "value": "RUL",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "link": {
+        "value": "same_target",
+        "explanation": "The consultation history identifies the imaged 18 mm part-solid nodule in the RUL posterior segment; the diagnostic-study block describes that same target, and the plan recommends robotic biopsy in the context of the RUL nodule assessment.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#1:6",
+          "02_Clinical_Notes_H_and_P.pdf#3:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      }
+    },
+    "lesion_labels": {
+      "request": null,
+      "imaging": null,
+      "recommendation": null
+    },
+    "material_conflicts": []
+  },
+  "verifier": {
+    "facts": {
+      "case_id": {
+        "value": "PA-2025-847291",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:3"
+        ]
+      },
+      "name": {
+        "value": "Margaret A. Johnson",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:5"
+        ]
+      },
+      "date_of_birth": {
+        "value": "1952-03-15",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:5"
+        ]
+      },
+      "mrn": {
+        "value": "847291",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#1:3"
+        ]
+      },
+      "procedure": {
+        "value": "Robotic-Assisted Transbronchial Lung Biopsy",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:17"
+        ]
+      },
+      "cpt_codes": {
+        "value": [
+          "31629",
+          "31632",
+          "77012"
+        ],
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:18",
+          "01_Prior_Auth_Request_Form.pdf#1:19",
+          "01_Prior_Auth_Request_Form.pdf#1:20"
+        ]
+      },
+      "requested_date": {
+        "value": "2025-12-10",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:28"
+        ]
+      },
+      "physician": {
+        "value": "David Chen, MD",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:10"
+        ]
+      },
+      "facility": {
+        "value": "UC Davis Medical Center, Sacramento, CA",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:26"
+        ]
+      },
+      "diagnoses": {
+        "value": [
+          "R91.1",
+          "F17.211",
+          "J44.9",
+          "Z77.22"
+        ],
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:21",
+          "01_Prior_Auth_Request_Form.pdf#1:22",
+          "01_Prior_Auth_Request_Form.pdf#1:23",
+          "01_Prior_Auth_Request_Form.pdf#1:24"
+        ]
+      },
+      "finding": {
+        "value": "CT shows a highly suspicious posterior-segment right upper lobe nodule. The separate 4 mm left lower lobe ground-glass nodule is considered likely benign and is not the biopsy target.",
+        "refs": [
+          "03_CT_Chest_Report.pdf#2:1",
+          "03_CT_Chest_Report.pdf#2:3",
+          "01_Prior_Auth_Request_Form.pdf#2:4"
+        ]
+      },
+      "nodule_size": {
+        "value": "18 x 15 mm",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11"
+        ]
+      },
+      "morphology": {
+        "value": "Part-solid with spiculated margins, an approximately 12 mm solid component, and an approximately 6 mm ground-glass component. Abuts the minor fissure; no cavitation or calcification.",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11"
+        ]
+      },
+      "lung_rads": {
+        "value": "4B",
+        "refs": [
+          "03_CT_Chest_Report.pdf#2:1"
+        ]
+      },
+      "pet_ct": {
+        "value": "The 2025-10-28 PET-CT showed an FDG-avid right upper lobe target, SUVmax 4.2, with no mediastinal or hilar nodal uptake and no evidence of distant metastases, per the pulmonary consultation.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:5"
+        ]
+      },
+      "suv_max": {
+        "value": 4.2,
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:5"
+        ]
+      },
+      "malignancy_risk": {
+        "value": "Brock Model: 68%; Mayo Clinic Model: 71%.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#2:3"
+        ]
+      },
+      "fev1_percent": {
+        "value": 62,
+        "refs": [
+          "05_Pulmonary_Function_Tests.pdf#1:8",
+          "05_Pulmonary_Function_Tests.pdf#1:10"
+        ]
+      },
+      "dlco_percent": {
+        "value": 58,
+        "refs": [
+          "05_Pulmonary_Function_Tests.pdf#1:22",
+          "05_Pulmonary_Function_Tests.pdf#1:23"
+        ]
+      },
+      "lab_status": {
+        "value": "2025-11-08 CBC and CMP within reference ranges; renal function adequate. PT 12.1 seconds, INR 1.0, and PTT 28.4 seconds, all within reference ranges.",
+        "refs": [
+          "04_Laboratory_Results.pdf#1:3",
+          "04_Laboratory_Results.pdf#2:10",
+          "04_Laboratory_Results.pdf#2:11",
+          "04_Laboratory_Results.pdf#2:12",
+          "04_Laboratory_Results.pdf#2:13"
+        ]
+      },
+      "coagulation_status": {
+        "value": "Normal",
+        "refs": [
+          "04_Laboratory_Results.pdf#2:10",
+          "04_Laboratory_Results.pdf#2:11",
+          "04_Laboratory_Results.pdf#2:12",
+          "04_Laboratory_Results.pdf#2:13"
+        ]
+      },
+      "tissue_recommendation": {
+        "value": "David Chen, MD, recommends robotic-assisted transbronchial biopsy of the suspicious right upper lobe nodule before consideration of definitive therapy.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11",
+          "02_Clinical_Notes_H_and_P.pdf#4:4"
+        ]
+      },
+      "procedure_rationale": {
+        "value": "The peripheral posterior right upper lobe target is not accessible by conventional bronchoscopy but is accessible via navigated airways. Robotic assistance with electromagnetic navigation and CT fluoroscopy is preferred because of the lower pneumothorax risk compared with transthoracic biopsy in this patient with COPD.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "preprocedure_assessment": {
+        "value": "Labs support hematologic and metabolic suitability. PFTs show moderate obstruction and reduced diffusion capacity (DLCO 58% predicted) but support bronchoscopic tolerance and adequate respiratory reserve for general anesthesia with precautions. EKG remains to be obtained; anesthesia pre-op evaluation is scheduled.",
+        "refs": [
+          "04_Laboratory_Results.pdf#2:13",
+          "05_Pulmonary_Function_Tests.pdf#1:28",
+          "05_Pulmonary_Function_Tests.pdf#2:2",
+          "05_Pulmonary_Function_Tests.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:12"
+        ]
+      }
+    },
+    "discrepancies": [
+      {
+        "detail": "The request includes CPT 31632 for an additional lobe, but the clinical request and consultation identify only the right upper lobe nodule for biopsy. The separate left lower lobe nodule is recommended for surveillance, not sampling. This is a billing ambiguity, not a second clinical target.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:19",
+          "01_Prior_Auth_Request_Form.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11",
+          "03_CT_Chest_Report.pdf#2:3"
+        ],
+        "affects_authorization": "no"
+      },
+      {
+        "detail": "The request and consultation describe the patient as 72; the PFT report lists age 73, consistent with the shared date of birth and the 2025 encounter dates.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:5",
+          "01_Prior_Auth_Request_Form.pdf#1:30",
+          "02_Clinical_Notes_H_and_P.pdf#1:6",
+          "05_Pulmonary_Function_Tests.pdf#1:4"
+        ],
+        "affects_authorization": "no"
+      },
+      {
+        "detail": "The request describes initial detection on a 2025-10-01 chest X-ray, while the consultation describes discovery on the 2025-10-15 screening CT. Both identify the same posterior right upper lobe lesion on CT.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:31",
+          "02_Clinical_Notes_H_and_P.pdf#1:5",
+          "02_Clinical_Notes_H_and_P.pdf#1:6",
+          "03_CT_Chest_Report.pdf#1:11"
+        ],
+        "affects_authorization": "no"
+      },
+      {
+        "detail": "The consultation's diagnostic summary calls the chemistry panel a BMP; the direct laboratory report and the consultation's preprocedure plan identify a CMP.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:7",
+          "02_Clinical_Notes_H_and_P.pdf#3:12",
+          "04_Laboratory_Results.pdf#1:26"
+        ],
+        "affects_authorization": "no"
+      }
+    ],
+    "criteria": {
+      "suspicious_nodule": {
+        "status": "supported",
+        "reason": "The CT matches the requested posterior right upper lobe target and classifies it as Lung-RADS 4B. It is an 18 x 15 mm spiculated part-solid nodule with an approximately 12 mm solid component; the consultation also documents FDG uptake with SUVmax 4.2.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:31",
+          "03_CT_Chest_Report.pdf#1:11",
+          "03_CT_Chest_Report.pdf#2:1",
+          "02_Clinical_Notes_H_and_P.pdf#3:5"
+        ],
+        "quote_ref": "03_CT_Chest_Report.pdf#2:1",
+        "quote": "IMPRESSION: 1. 18mm part-solid nodule in the right upper lobe, posterior segment, with 12mm solid component and spiculated margins. This is highly suspicious for primary lung malignancy. Lung-RADS Category: 4B Recommendation: PET-CT and tissue sampling recommended. Consider multidisciplinary discussion."
+      },
+      "tissue_sampling": {
+        "status": "supported",
+        "reason": "The pulmonologist identifies the suspicious posterior right upper lobe nodule in the CT review and assessment, states that tissue diagnosis is warranted, and explicitly recommends robotic-assisted transbronchial biopsy in the plan.",
+        "refs": [
+          "03_CT_Chest_Report.pdf#2:1",
+          "02_Clinical_Notes_H_and_P.pdf#3:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ],
+        "quote_ref": "02_Clinical_Notes_H_and_P.pdf#3:11",
+        "quote": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+      },
+      "procedure_fit": {
+        "status": "supported",
+        "reason": "The peripheral target is beyond conventional bronchoscopic access but reachable via navigated airways. The clinician favors the requested robotic approach with navigation and CT fluoroscopy over transthoracic biopsy because of pneumothorax risk in this patient with COPD.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:17",
+          "01_Prior_Auth_Request_Form.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ],
+        "quote_ref": "02_Clinical_Notes_H_and_P.pdf#3:11",
+        "quote": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed"
+      },
+      "preliminary_tests": {
+        "status": "supported",
+        "reason": "The laboratory and PFT reports match the patient's identity. CBC, CMP and coagulation studies are normal, with no laboratory barrier documented. Despite moderate obstruction and reduced DLCO, the PFT interpretation supports bronchoscopy and respiratory reserve for general anesthesia with precautions. The EKG and scheduled anesthesia evaluation remain pending, but no clinical hold is documented. This supports preliminary suitability, not final clearance.",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#1:3",
+          "04_Laboratory_Results.pdf#1:3",
+          "04_Laboratory_Results.pdf#1:5",
+          "04_Laboratory_Results.pdf#2:13",
+          "05_Pulmonary_Function_Tests.pdf#1:3",
+          "05_Pulmonary_Function_Tests.pdf#1:5",
+          "05_Pulmonary_Function_Tests.pdf#1:28",
+          "05_Pulmonary_Function_Tests.pdf#2:2",
+          "05_Pulmonary_Function_Tests.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:12"
+        ],
+        "quote_ref": "05_Pulmonary_Function_Tests.pdf#2:4",
+        "quote": "OVERALL ASSESSMENT: Findings consistent with moderate COPD (GOLD Stage 2). The reduced diffusion capacity correlates with emphysema seen on CT imaging. From a pulmonary function standpoint, patient would tolerate bronchoscopic procedures. FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions."
+      }
+    },
+    "signals": {
+      "requested_lobe": {
+        "value": "RUL",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:31",
+          "01_Prior_Auth_Request_Form.pdf#2:4"
+        ]
+      },
+      "recommended_lobe": {
+        "value": "RUL",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "imaged_lobe": {
+        "value": "RUL",
+        "refs": [
+          "03_CT_Chest_Report.pdf#1:11",
+          "03_CT_Chest_Report.pdf#2:1"
+        ]
+      },
+      "target_identity": {
+        "value": "same_lesion",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:31",
+          "03_CT_Chest_Report.pdf#1:11",
+          "02_Clinical_Notes_H_and_P.pdf#3:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "sampling_plan": {
+        "value": "current_affirmative",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "procedure_fit": {
+        "value": "supported_for_target",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "test_applicability": {
+        "value": "current_patient",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#1:3",
+          "04_Laboratory_Results.pdf#1:3",
+          "04_Laboratory_Results.pdf#1:4",
+          "04_Laboratory_Results.pdf#1:5",
+          "05_Pulmonary_Function_Tests.pdf#1:3",
+          "05_Pulmonary_Function_Tests.pdf#1:4",
+          "05_Pulmonary_Function_Tests.pdf#1:5"
+        ]
+      },
+      "procedural_hold": {
+        "value": "no_documented_barrier",
+        "refs": [
+          "04_Laboratory_Results.pdf#2:13",
+          "05_Pulmonary_Function_Tests.pdf#2:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:12"
+        ]
+      }
+    },
+    "patient_name_parts": {
+      "given": "MARGARET",
+      "middle": "A.",
+      "family": "JOHNSON",
+      "verbatim": "JOHNSON, MARGARET A.",
+      "refs": [
+        "01_Prior_Auth_Request_Form.pdf#1:5"
+      ]
+    },
+    "sampling_evidence": {
+      "action": {
+        "value": "clinician_recommends_sampling",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "target": {
+        "value": "RUL",
+        "refs": [
+          "02_Clinical_Notes_H_and_P.pdf#3:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      },
+      "link": {
+        "value": "same_target",
+        "explanation": "The request and CT identify the same 18 mm spiculated, part-solid posterior right upper lobe nodule. The consultation reviews that CT finding, identifies the FDG-avid right upper lobe nodule as requiring tissue diagnosis, and then specifies robotic-assisted transbronchial biopsy in its tissue-diagnosis plan. The separate 4 mm left lower lobe nodule is recommended for surveillance.",
+        "refs": [
+          "01_Prior_Auth_Request_Form.pdf#1:31",
+          "03_CT_Chest_Report.pdf#1:11",
+          "03_CT_Chest_Report.pdf#2:3",
+          "02_Clinical_Notes_H_and_P.pdf#3:4",
+          "02_Clinical_Notes_H_and_P.pdf#3:8",
+          "02_Clinical_Notes_H_and_P.pdf#3:11"
+        ]
+      }
+    },
+    "lesion_labels": {
+      "request": null,
+      "imaging": null,
+      "recommendation": null
+    },
+    "material_conflicts": []
+  },
+  "labeled_values": {
+    "name": {
+      "JOHNSON, MARGARET A": [
+        "01_Prior_Auth_Request_Form.pdf#1:5",
+        "02_Clinical_Notes_H_and_P.pdf#1:3",
+        "02_Clinical_Notes_H_and_P.pdf#3:2",
+        "03_CT_Chest_Report.pdf#1:3",
+        "04_Laboratory_Results.pdf#1:3",
+        "05_Pulmonary_Function_Tests.pdf#1:3"
+      ]
+    },
+    "mrn": {
+      "847291": [
+        "02_Clinical_Notes_H_and_P.pdf#1:3",
+        "02_Clinical_Notes_H_and_P.pdf#3:2",
+        "03_CT_Chest_Report.pdf#1:5",
+        "04_Laboratory_Results.pdf#1:5",
+        "05_Pulmonary_Function_Tests.pdf#1:5"
+      ]
+    },
+    "date_of_birth": {
+      "1952-03-15": [
+        "01_Prior_Auth_Request_Form.pdf#1:5",
+        "02_Clinical_Notes_H_and_P.pdf#1:3",
+        "02_Clinical_Notes_H_and_P.pdf#3:2",
+        "03_CT_Chest_Report.pdf#1:4",
+        "04_Laboratory_Results.pdf#1:4",
+        "05_Pulmonary_Function_Tests.pdf#1:4"
+      ]
+    },
+    "case_id": {
+      "PA-2025-847291": [
+        "01_Prior_Auth_Request_Form.pdf#1:3"
+      ]
+    },
+    "fev1_percent": {
+      "62.0": [
+        "05_Pulmonary_Function_Tests.pdf#1:8",
+        "05_Pulmonary_Function_Tests.pdf#1:10"
+      ]
+    },
+    "dlco_percent": {
+      "58.0": [
+        "02_Clinical_Notes_H_and_P.pdf#3:6",
+        "05_Pulmonary_Function_Tests.pdf#2:2",
+        "05_Pulmonary_Function_Tests.pdf#1:23"
+      ]
+    },
+    "cpt_codes": {
+      "31629": [
+        "01_Prior_Auth_Request_Form.pdf#1:18"
+      ],
+      "31632": [
+        "01_Prior_Auth_Request_Form.pdf#1:19"
+      ],
+      "77012": [
+        "01_Prior_Auth_Request_Form.pdf#1:20"
+      ]
+    },
+    "procedure": {
+      "Robotic-Assisted Transbronchial Lung Biopsy": [
+        "01_Prior_Auth_Request_Form.pdf#1:17"
+      ]
+    },
+    "physician": {
+      "David Chen, MD": [
+        "01_Prior_Auth_Request_Form.pdf#1:10"
+      ]
+    },
+    "facility": {
+      "UC Davis Medical Center, Sacramento, CA": [
+        "01_Prior_Auth_Request_Form.pdf#1:26"
+      ]
+    },
+    "requested_date": {
+      "2025-12-10": [
+        "01_Prior_Auth_Request_Form.pdf#1:28"
+      ]
+    },
+    "diagnoses": {
+      "R91.1": [
+        "01_Prior_Auth_Request_Form.pdf#1:21"
+      ],
+      "F17.211": [
+        "01_Prior_Auth_Request_Form.pdf#1:22"
+      ],
+      "J44.9": [
+        "01_Prior_Auth_Request_Form.pdf#1:23"
+      ],
+      "Z77.22": [
+        "01_Prior_Auth_Request_Form.pdf#1:24"
+      ]
+    },
+    "lung_rads": {
+      "4B": [
+        "03_CT_Chest_Report.pdf#2:1"
+      ]
+    },
+    "suv_max": {
+      "4.2": [
+        "01_Prior_Auth_Request_Form.pdf#2:1",
+        "02_Clinical_Notes_H_and_P.pdf#1:7",
+        "02_Clinical_Notes_H_and_P.pdf#3:5"
+      ]
+    },
+    "nodule_size": {
+      "18 × 15 mm": [
+        "03_CT_Chest_Report.pdf#1:11"
+      ]
+    }
+  },
+  "passages": {
+    "01_Prior_Auth_Request_Form.pdf#1:1": "MEDICARE PRIOR AUTHORIZATION REQUEST Form CMS-20034 (Organizational Determination Request)",
+    "01_Prior_Auth_Request_Form.pdf#1:2": "Date Submitted: November 15, 2025 Request Type: ■ Standard ■ Expedited",
+    "01_Prior_Auth_Request_Form.pdf#1:3": "Tracking #: PA-2025-847291 Priority: ■ Urgent ■ Routine",
+    "01_Prior_Auth_Request_Form.pdf#1:4": "SECTION 1: BENEFICIARY INFORMATION",
+    "01_Prior_Auth_Request_Form.pdf#1:5": "Beneficiary Name: JOHNSON, MARGARET A. Date of Birth: 03/15/1952",
+    "01_Prior_Auth_Request_Form.pdf#1:6": "Medicare ID (MBI): 1EG4-TE5-MK72 Gender: Female",
+    "01_Prior_Auth_Request_Form.pdf#1:7": "Address: 4521 Oak Valley Drive City/State/ZIP: Sacramento, CA 95823",
+    "01_Prior_Auth_Request_Form.pdf#1:8": "Phone: (916) 555-0147 Alt Phone: (916) 555-0198",
+    "01_Prior_Auth_Request_Form.pdf#1:9": "SECTION 2: REQUESTING PROVIDER INFORMATION",
+    "01_Prior_Auth_Request_Form.pdf#1:10": "Provider Name: David Chen, MD Specialty: Pulmonology",
+    "01_Prior_Auth_Request_Form.pdf#1:11": "NPI: 1234567890 Tax ID: 94-1234567",
+    "01_Prior_Auth_Request_Form.pdf#1:12": "Practice Name: Sacramento Pulmonary & Critical Care Associates",
+    "01_Prior_Auth_Request_Form.pdf#1:13": "Address: 2500 Medical Plaza Drive, Suite 320 City/State/ZIP: Sacramento, CA 95816",
+    "01_Prior_Auth_Request_Form.pdf#1:14": "Phone: (916) 555-2800 Fax: (916) 555-2801",
+    "01_Prior_Auth_Request_Form.pdf#1:15": "Contact Person: Jennifer Martinez, RN Email: jmartinez@sacpulm.com",
+    "01_Prior_Auth_Request_Form.pdf#1:16": "SECTION 3: SERVICE/PROCEDURE REQUESTED",
+    "01_Prior_Auth_Request_Form.pdf#1:17": "Procedure/Service: Robotic-Assisted Transbronchial Lung Biopsy",
+    "01_Prior_Auth_Request_Form.pdf#1:18": "CPT Code(s): 31629 - Bronchoscopy with transbronchial lung biopsy",
+    "01_Prior_Auth_Request_Form.pdf#1:19": "31632 - Bronchoscopy with transbronchial lung biopsy, each additional lobe",
+    "01_Prior_Auth_Request_Form.pdf#1:20": "77012 - CT guidance for needle placement",
+    "01_Prior_Auth_Request_Form.pdf#1:21": "ICD-10 Diagnosis: R91.1 - Solitary pulmonary nodule",
+    "01_Prior_Auth_Request_Form.pdf#1:22": "F17.211 - Nicotine dependence, cigarettes, in remission",
+    "01_Prior_Auth_Request_Form.pdf#1:23": "J44.9 - Chronic obstructive pulmonary disease, unspecified",
+    "01_Prior_Auth_Request_Form.pdf#1:24": "Z77.22 - Contact with and exposure to environmental tobacco smoke",
+    "01_Prior_Auth_Request_Form.pdf#1:25": "Place of Service: Hospital Outpatient (22)",
+    "01_Prior_Auth_Request_Form.pdf#1:26": "Facility: UC Davis Medical Center, Sacramento, CA",
+    "01_Prior_Auth_Request_Form.pdf#1:27": "Facility NPI: 1982736450",
+    "01_Prior_Auth_Request_Form.pdf#1:28": "Requested DOS: December 10, 2025",
+    "01_Prior_Auth_Request_Form.pdf#1:29": "SECTION 4: CLINICAL JUSTIFICATION",
+    "01_Prior_Auth_Request_Form.pdf#1:30": "Chief Complaint: 72-year-old female with incidentally discovered 18mm right upper lobe pulmonary nodule.",
+    "01_Prior_Auth_Request_Form.pdf#1:31": "Clinical History: Patient underwent routine chest X-ray on 10/01/2025 as part of lung cancer screening (eligible due to 40 pack-year smoking history, quit 8 years ago). CXR revealed suspicious density in RUL. Follow-up low-dose CT on 10/15/2025 confirmed 18mm part-solid nodule with spiculated margins in the right upper lobe posterior segment (segment 2). PET-CT on 10/28/2025 demonstrated moderate FDG uptake",
+    "01_Prior_Auth_Request_Form.pdf#2:1": "(SUVmax 4.2), concerning for malignancy.",
+    "01_Prior_Auth_Request_Form.pdf#2:2": "Lung-RADS Classification: Category 4B (>15mm solid nodule or part-solid with solid component ≥8mm)",
+    "01_Prior_Auth_Request_Form.pdf#2:3": "Risk Assessment: Brock Model probability of malignancy: 68%. Mayo Clinic Model: 71%.",
+    "01_Prior_Auth_Request_Form.pdf#2:4": "Medical Necessity: Given the high probability of malignancy and nodule characteristics, tissue diagnosis is required. The nodule location in the peripheral RUL (segment 2) is not accessible via conventional bronchoscopy. Robotic-assisted bronchoscopy with electromagnetic navigation and CT fluoroscopy guidance provides optimal approach for this peripheral lesion while minimizing pneumothorax risk compared to CT-guided transthoracic needle biopsy (patient has underlying COPD with FEV1 62% predicted).",
+    "01_Prior_Auth_Request_Form.pdf#2:5": "Alternative Treatments Considered:  CT-guided transthoracic needle biopsy - Higher pneumothorax risk given COPD  Surgical resection without biopsy - Not recommended given benign etiology possible  Watchful waiting - Not appropriate given high malignancy probability",
+    "01_Prior_Auth_Request_Form.pdf#2:6": "SECTION 5: ATTACHED DOCUMENTATION",
+    "01_Prior_Auth_Request_Form.pdf#2:7": "■ Clinical notes/History & Physical ■ CT scan report (10/15/2025)",
+    "01_Prior_Auth_Request_Form.pdf#2:8": "■ PET-CT scan report (10/28/2025) ■ Pulmonary function test results",
+    "01_Prior_Auth_Request_Form.pdf#2:9": "■ Laboratory results ■ Prior authorization from other payer",
+    "01_Prior_Auth_Request_Form.pdf#2:10": "■ Radiology images (CD enclosed) ■ Other: _________________",
+    "01_Prior_Auth_Request_Form.pdf#2:11": "SECTION 6: PROVIDER ATTESTATION",
+    "01_Prior_Auth_Request_Form.pdf#2:12": "I certify that the information provided is true and accurate to the best of my knowledge. I attest that the requested service is medically necessary for this patient and that I have reviewed the applicable Medicare coverage criteria. I understand that payment of this claim will be from Federal funds and that any false claims, statements, or documents may be prosecuted under applicable Federal laws.",
+    "01_Prior_Auth_Request_Form.pdf#2:13": "Physician Signature: _______________________________ Date: 11/15/2025",
+    "01_Prior_Auth_Request_Form.pdf#2:14": "David Chen, MD",
+    "01_Prior_Auth_Request_Form.pdf#2:15": "Printed Name: DAVID CHEN, MD NPI: 1234567890",
+    "01_Prior_Auth_Request_Form.pdf#2:16": "Submit to: Medicare Administrative Contractor - Noridian Healthcare Solutions Fax: 1-866-xxx-xxxx | Portal: provider.noridianmedicare.com | Phone: 1-855-xxx-xxxx Standard processing: 14 calendar days | Expedited (if applicable): 72 hours",
+    "02_Clinical_Notes_H_and_P.pdf#1:1": "SACRAMENTO PULMONARY & CRITICAL CARE ASSOCIATES 2500 Medical Plaza Drive, Suite 320 Sacramento, CA 95816 Phone: (916) 555-2800 | Fax: (916) 555-2801",
+    "02_Clinical_Notes_H_and_P.pdf#1:2": "PULMONARY CONSULTATION NOTE",
+    "02_Clinical_Notes_H_and_P.pdf#1:3": "Patient: JOHNSON, MARGARET A. DOB: 03/15/1952 MRN: 847291",
+    "02_Clinical_Notes_H_and_P.pdf#1:4": "DOS: 11/10/2025 Provider:David Chen, MD Visit Type: New Consult",
+    "02_Clinical_Notes_H_and_P.pdf#1:5": "CHIEF COMPLAINT Evaluation of pulmonary nodule discovered on screening CT.",
+    "02_Clinical_Notes_H_and_P.pdf#1:6": "HISTORY OF PRESENT ILLNESS Mrs. Johnson is a 72-year-old female referred for evaluation of a pulmonary nodule. She underwent annual low-dose CT lung cancer screening on 10/15/2025 given her significant smoking history. The CT revealed an 18mm part-solid nodule in the right upper lobe, posterior segment. She denies any respiratory symptoms including cough, hemoptysis, dyspnea, or chest pain. She reports stable exercise tolerance, able to walk 1-2 blocks before mild dyspnea related to her known COPD. No recent weight loss, night sweats, or fever. No history of tuberculosis exposure or prior lung disease other than COPD.",
+    "02_Clinical_Notes_H_and_P.pdf#1:7": "Follow-up PET-CT on 10/28/2025 showed the nodule to be FDG-avid with SUVmax of 4.2, which raises concern for malignancy. No evidence of mediastinal lymphadenopathy or distant metastases.",
+    "02_Clinical_Notes_H_and_P.pdf#1:8": "PAST MEDICAL HISTORY 1. COPD - diagnosed 2018, currently on tiotropium and albuterol PRN 2. Hypertension - well controlled on lisinopril 3. Hyperlipidemia - on atorvastatin 4. Osteoarthritis - bilateral knees 5. Former smoker - 40 pack-year history, quit 2017",
+    "02_Clinical_Notes_H_and_P.pdf#1:9": "SURGICAL HISTORY Cholecystectomy (2005), Right total knee replacement (2019)",
+    "02_Clinical_Notes_H_and_P.pdf#1:10": "CURRENT MEDICATIONS 1. Tiotropium 18mcg inhaler daily 2. Albuterol 90mcg inhaler PRN 3. Lisinopril 10mg daily 4. Atorvastatin 20mg daily 5. Acetaminophen 650mg PRN for arthritis 6. Calcium/Vitamin D supplement daily",
+    "02_Clinical_Notes_H_and_P.pdf#1:11": "ALLERGIES Penicillin (rash), Sulfa drugs (hives)",
+    "02_Clinical_Notes_H_and_P.pdf#1:12": "SOCIAL HISTORY Former smoker: 40 pack-years (1 pack/day x 40 years), quit 8 years ago in 2017. Alcohol: Occasional glass of wine with dinner. Occupation: Retired school teacher. Lives with husband. Independent in all ADLs. Has two adult children locally.",
+    "02_Clinical_Notes_H_and_P.pdf#2:1": "FAMILY HISTORY Father died of lung cancer at age 68 (heavy smoker). Mother died of stroke at 82. Brother with COPD. No family history of other malignancies.",
+    "02_Clinical_Notes_H_and_P.pdf#2:2": "REVIEW OF SYSTEMS Constitutional: No fever, chills, night sweats, or unintentional weight loss. Respiratory: Baseline mild dyspnea on exertion. No cough, hemoptysis, wheezing. Cardiovascular: No chest pain, palpitations, or edema. Gastrointestinal: No nausea, vomiting, abdominal pain, or changes in bowel habits. Musculoskeletal: Chronic bilateral knee pain, stable. Neurological: No headaches, weakness, or sensory changes. All other systems reviewed and negative.",
+    "02_Clinical_Notes_H_and_P.pdf#2:3": "PHYSICAL EXAMINATION Vitals: BP 132/78, HR 76, RR 16, Temp 98.4°F, SpO2 96% on room air, Weight 156 lbs, Height 5'4\" General: Well-appearing, comfortable, in no acute distress. HEENT: Normocephalic, atraumatic. Oropharynx clear. No cervical lymphadenopathy. Cardiovascular: Regular rate and rhythm. No murmurs, rubs, or gallops. Pulmonary: Decreased breath sounds bilaterally consistent with COPD. No wheezes, rhonchi, or crackles. No dullness to percussion. Normal chest wall expansion. Abdomen: Soft, non-tender, non-distended. No hepatosplenomegaly. Extremities: No clubbing, cyanosis, or edema. Bilateral knee surgical scars noted. Neurological: Alert and oriented x3. Grossly non-focal.",
+    "02_Clinical_Notes_H_and_P.pdf#3:1": "SACRAMENTO PULMONARY & CRITICAL CARE ASSOCIATES 2500 Medical Plaza Drive, Suite 320 Sacramento, CA 95816 Phone: (916) 555-2800 | Fax: (916) 555-2801",
+    "02_Clinical_Notes_H_and_P.pdf#3:2": "Patient: JOHNSON, MARGARET A. DOB: 03/15/1952 MRN: 847291",
+    "02_Clinical_Notes_H_and_P.pdf#3:3": "DOS: 11/10/2025 Provider:David Chen, MD Visit Type: New Consult Page 2 of 2",
+    "02_Clinical_Notes_H_and_P.pdf#3:4": "DIAGNOSTIC STUDIES CT Chest (10/15/2025): 18mm part-solid nodule in RUL posterior segment with spiculated margins and 12mm solid component. No lymphadenopathy. Emphysematous changes bilaterally.",
+    "02_Clinical_Notes_H_and_P.pdf#3:5": "PET-CT (10/28/2025): FDG-avid RUL nodule, SUVmax 4.2. No mediastinal or hilar lymph node uptake. No evidence of distant metastatic disease.",
+    "02_Clinical_Notes_H_and_P.pdf#3:6": "Pulmonary Function Tests (11/05/2025): - FEV1: 1.52L (62% predicted) - FVC: 2.38L (78% predicted) - FEV1/FVC: 64% - DLCO: 58% predicted Interpretation: Moderate obstructive ventilatory defect with reduced diffusion capacity.",
+    "02_Clinical_Notes_H_and_P.pdf#3:7": "Labs (11/08/2025): CBC within normal limits. BMP normal. PT/INR normal.",
+    "02_Clinical_Notes_H_and_P.pdf#3:8": "ASSESSMENT 1. Right upper lobe pulmonary nodule, suspicious for malignancy - 18mm part-solid nodule with spiculated margins and FDG-avidity (SUVmax 4.2). Lung-RADS 4B. Brock model probability of malignancy 68%. Given patient's smoking history and PET findings, tissue diagnosis is warranted prior to consideration of definitive therapy.",
+    "02_Clinical_Notes_H_and_P.pdf#3:9": "2. COPD, moderate severity - Stable on current regimen. FEV1 62% predicted. Will factor into procedure planning.",
+    "02_Clinical_Notes_H_and_P.pdf#3:10": "3. Former smoker - 40 pack-year history, quit 8 years. High risk for lung cancer.",
+    "02_Clinical_Notes_H_and_P.pdf#3:11": "PLAN 1. Tissue Diagnosis: Recommend robotic-assisted transbronchial biopsy with electromagnetic navigation and CT fluoroscopy guidance. This approach is preferred over CT-guided transthoracic biopsy given: - Peripheral location accessible via airways - Lower pneumothorax risk (important given underlying COPD) - Ability to sample mediastinal nodes if needed",
+    "02_Clinical_Notes_H_and_P.pdf#3:12": "2. Pre-procedure workup: - Labs: CBC, CMP, PT/INR - obtained - EKG - to be obtained - Anesthesia pre-op evaluation scheduled",
+    "02_Clinical_Notes_H_and_P.pdf#3:13": "3. Prior Authorization: Will submit request to Medicare for robotic bronchoscopy procedure. Medical necessity",
+    "02_Clinical_Notes_H_and_P.pdf#4:1": "documentation attached.",
+    "02_Clinical_Notes_H_and_P.pdf#4:2": "4. Patient Education: Discussed findings, differential diagnosis, and procedural options with patient and husband. They understand the concern for malignancy and agree with proceeding to biopsy. Risks, benefits, and alternatives discussed. Questions answered. Patient consents to proceed pending insurance authorization.",
+    "02_Clinical_Notes_H_and_P.pdf#4:3": "5. Follow-up: Will schedule procedure once authorization obtained. Results to be discussed at follow-up visit. If malignancy confirmed, will coordinate with thoracic surgery and oncology.",
+    "02_Clinical_Notes_H_and_P.pdf#4:4": "___________________________________ David Chen, MD Pulmonary & Critical Care Medicine Board Certified - Pulmonary Disease, Critical Care Medicine NPI: 1234567890",
+    "02_Clinical_Notes_H_and_P.pdf#4:5": "Electronically signed: 11/10/2025 4:32 PM Document ID: DOC-2025-847291-001",
+    "03_CT_Chest_Report.pdf#1:1": "UC DAVIS MEDICAL CENTER Department of Radiology 2315 Stockton Boulevard, Sacramento, CA 95817 Phone: (916) 734-2111",
+    "03_CT_Chest_Report.pdf#1:2": "DIAGNOSTIC IMAGING REPORT",
+    "03_CT_Chest_Report.pdf#1:3": "Patient: JOHNSON, MARGARET A. Accession #: CT-2025-284751",
+    "03_CT_Chest_Report.pdf#1:4": "DOB: 03/15/1952 Exam Date: 10/15/2025",
+    "03_CT_Chest_Report.pdf#1:5": "MRN: 847291 Exam Time: 10:42 AM",
+    "03_CT_Chest_Report.pdf#1:6": "Ordering MD: Susan Williams, MD Radiologist: Robert Kim, MD",
+    "03_CT_Chest_Report.pdf#1:7": "EXAMINATION: CT Chest Low-Dose Lung Cancer Screening",
+    "03_CT_Chest_Report.pdf#1:8": "CLINICAL HISTORY: 72-year-old female, former smoker with 40 pack-year history. Annual lung cancer screening.",
+    "03_CT_Chest_Report.pdf#1:9": "COMPARISON: No prior imaging available for comparison.",
+    "03_CT_Chest_Report.pdf#1:10": "TECHNIQUE: Low-dose helical CT of the chest was performed without intravenous contrast. Axial images were obtained at 1.25mm slice thickness. Coronal and sagittal reformations provided.",
+    "03_CT_Chest_Report.pdf#1:11": "FINDINGS: LUNGS AND AIRWAYS: There is an 18 x 15 mm part-solid nodule in the right upper lobe, posterior segment (series 3, image 47). The nodule demonstrates spiculated margins with a solid component measuring approximately 12mm. The ground-glass component measures approximately 6mm in greatest dimension. No cavitation or calcification is identified. The nodule abuts the minor fissure.",
+    "03_CT_Chest_Report.pdf#1:12": "Additional findings: - 4mm ground-glass nodule in the left lower lobe (series 3, image 112) - likely benign - Centrilobular and paraseptal emphysema, moderate severity, bilateral upper lobe predominant - Mild bronchial wall thickening consistent with chronic bronchitis - Airways are patent to the subsegmental level",
+    "03_CT_Chest_Report.pdf#1:13": "PLEURA: No pleural effusion or pneumothorax. No pleural thickening or masses.",
+    "03_CT_Chest_Report.pdf#1:14": "MEDIASTINUM: The heart size is normal. No pericardial effusion. Coronary artery calcifications are present. The thoracic aorta is normal in caliber without aneurysm. No mediastinal or hilar lymphadenopathy by size criteria (no nodes exceed 1cm in short axis).",
+    "03_CT_Chest_Report.pdf#1:15": "CHEST WALL AND BONES: No suspicious osseous lesions. Mild degenerative changes of the thoracic spine. Breast tissue appears unremarkable.",
+    "03_CT_Chest_Report.pdf#1:16": "UPPER ABDOMEN (Limited evaluation): Visualized portions of the liver, spleen, and adrenal glands appear unremarkable.",
+    "03_CT_Chest_Report.pdf#2:1": "IMPRESSION: 1. 18mm part-solid nodule in the right upper lobe, posterior segment, with 12mm solid component and spiculated margins. This is highly suspicious for primary lung malignancy. Lung-RADS Category: 4B Recommendation: PET-CT and tissue sampling recommended. Consider multidisciplinary discussion.",
+    "03_CT_Chest_Report.pdf#2:2": "2. Moderate centrilobular and paraseptal emphysema, consistent with COPD.",
+    "03_CT_Chest_Report.pdf#2:3": "3. 4mm ground-glass nodule in left lower lobe, likely benign. Recommend follow-up in 12 months if no prior imaging demonstrates stability.",
+    "03_CT_Chest_Report.pdf#2:4": "4. Coronary artery calcifications noted. Clinical correlation recommended.",
+    "03_CT_Chest_Report.pdf#2:5": "Electronically Signed By: Robert Kim, MD Board Certified Diagnostic Radiology Fellowship Trained Thoracic Imaging",
+    "03_CT_Chest_Report.pdf#2:6": "Signed: 10/15/2025 2:18 PM Report ID: RAD-2025-CT-284751",
+    "03_CT_Chest_Report.pdf#2:7": "CRITICAL/SIGNIFICANT RESULTS COMMUNICATION",
+    "03_CT_Chest_Report.pdf#2:8": "Findings communicated to Dr. Susan Williams (ordering provider) by telephone",
+    "03_CT_Chest_Report.pdf#2:9": "at 2:25 PM on 10/15/2025 by Dr. Robert Kim.",
+    "03_CT_Chest_Report.pdf#2:10": "Read-back confirmed.",
+    "04_Laboratory_Results.pdf#1:1": "UC DAVIS HEALTH CLINICAL LABORATORIES 2315 Stockton Boulevard, Sacramento, CA 95817 CLIA #: 05D0543890 | CAP #: 1234567",
+    "04_Laboratory_Results.pdf#1:2": "LABORATORY REPORT",
+    "04_Laboratory_Results.pdf#1:3": "Patient: JOHNSON, MARGARET A. Collection Date: 11/08/2025 08:15",
+    "04_Laboratory_Results.pdf#1:4": "DOB: 03/15/1952 Report Date: 11/08/2025 14:32",
+    "04_Laboratory_Results.pdf#1:5": "MRN: 847291 Accession #: LAB-2025-9847291",
+    "04_Laboratory_Results.pdf#1:6": "Ordering MD: David Chen, MD Status: FINAL",
+    "04_Laboratory_Results.pdf#1:7": "COMPLETE BLOOD COUNT (CBC) Test Result Units Reference Range Flag",
+    "04_Laboratory_Results.pdf#1:8": "WBC 7.2 x10³/µL 4.0-11.0",
+    "04_Laboratory_Results.pdf#1:9": "RBC 4.52 x10■/µL 3.80-5.20",
+    "04_Laboratory_Results.pdf#1:10": "Hemoglobin 13.8 g/dL 12.0-16.0",
+    "04_Laboratory_Results.pdf#1:11": "Hematocrit 41.2 % 36.0-46.0",
+    "04_Laboratory_Results.pdf#1:12": "MCV 91.2 fL 80.0-100.0",
+    "04_Laboratory_Results.pdf#1:13": "MCH 30.5 pg 27.0-33.0",
+    "04_Laboratory_Results.pdf#1:14": "MCHC 33.5 g/dL 32.0-36.0",
+    "04_Laboratory_Results.pdf#1:15": "RDW 13.1 % 11.5-14.5",
+    "04_Laboratory_Results.pdf#1:16": "Platelet Count 245 x10³/µL 150-400",
+    "04_Laboratory_Results.pdf#1:17": "MPV 9.8 fL 7.5-11.5",
+    "04_Laboratory_Results.pdf#1:18": "DIFFERENTIAL Test Result Units Reference Range Flag",
+    "04_Laboratory_Results.pdf#1:19": "Neutrophils % 58.2 % 40.0-70.0",
+    "04_Laboratory_Results.pdf#1:20": "Lymphocytes % 30.1 % 20.0-45.0",
+    "04_Laboratory_Results.pdf#1:21": "Monocytes % 7.8 % 2.0-10.0",
+    "04_Laboratory_Results.pdf#1:22": "Eosinophils % 3.2 % 1.0-6.0",
+    "04_Laboratory_Results.pdf#1:23": "Basophils % 0.7 % 0.0-2.0",
+    "04_Laboratory_Results.pdf#1:24": "Absolute Neutrophils 4.19 x10³/µL 1.8-7.7",
+    "04_Laboratory_Results.pdf#1:25": "Absolute Lymphocytes 2.17 x10³/µL 1.0-4.8",
+    "04_Laboratory_Results.pdf#1:26": "COMPREHENSIVE METABOLIC PANEL Test Result Units Reference Range Flag",
+    "04_Laboratory_Results.pdf#1:27": "Sodium 141 mEq/L 136-145",
+    "04_Laboratory_Results.pdf#1:28": "Potassium 4.2 mEq/L 3.5-5.1",
+    "04_Laboratory_Results.pdf#1:29": "Chloride 102 mEq/L 98-107",
+    "04_Laboratory_Results.pdf#1:30": "CO2 25 mEq/L 22-30",
+    "04_Laboratory_Results.pdf#1:31": "BUN 18 mg/dL 7-20",
+    "04_Laboratory_Results.pdf#1:32": "Creatinine 0.92 mg/dL 0.60-1.20",
+    "04_Laboratory_Results.pdf#1:33": "eGFR 72 mL/min/1.73m² >60",
+    "04_Laboratory_Results.pdf#2:1": "Glucose, Fasting 98 mg/dL 70-100",
+    "04_Laboratory_Results.pdf#2:2": "Calcium 9.4 mg/dL 8.5-10.5",
+    "04_Laboratory_Results.pdf#2:3": "Total Protein 7.1 g/dL 6.0-8.3",
+    "04_Laboratory_Results.pdf#2:4": "Albumin 4.2 g/dL 3.5-5.0",
+    "04_Laboratory_Results.pdf#2:5": "Total Bilirubin 0.8 mg/dL 0.1-1.2",
+    "04_Laboratory_Results.pdf#2:6": "Alkaline Phosphatase 72 U/L 35-105",
+    "04_Laboratory_Results.pdf#2:7": "AST 24 U/L 10-40",
+    "04_Laboratory_Results.pdf#2:8": "ALT 19 U/L 7-56",
+    "04_Laboratory_Results.pdf#2:9": "COAGULATION STUDIES Test Result Units Reference Range Flag",
+    "04_Laboratory_Results.pdf#2:10": "PT 12.1 seconds 11.0-13.5",
+    "04_Laboratory_Results.pdf#2:11": "INR 1.0 0.9-1.1",
+    "04_Laboratory_Results.pdf#2:12": "PTT 28.4 seconds 25.0-35.0",
+    "04_Laboratory_Results.pdf#2:13": "INTERPRETATION: All values within normal limits. Patient is suitable for invasive procedures from a hematologic and metabolic standpoint. No evidence of coagulopathy. Renal function adequate.",
+    "04_Laboratory_Results.pdf#2:14": "Reviewed and Released By: Laboratory Medical Director This report contains confidential medical information. STAT results called to ordering provider. Report ID: LAB-2025-9847291 | Printed: 11/08/2025 14:35",
+    "05_Pulmonary_Function_Tests.pdf#1:1": "UC DAVIS PULMONARY FUNCTION LABORATORY Department of Pulmonary & Critical Care Medicine 2315 Stockton Boulevard, Sacramento, CA 95817",
+    "05_Pulmonary_Function_Tests.pdf#1:2": "PULMONARY FUNCTION TEST REPORT",
+    "05_Pulmonary_Function_Tests.pdf#1:3": "Patient: JOHNSON, MARGARET A. Test Date: 11/05/2025",
+    "05_Pulmonary_Function_Tests.pdf#1:4": "DOB: 03/15/1952 (Age: 73) Report Date: 11/05/2025",
+    "05_Pulmonary_Function_Tests.pdf#1:5": "MRN: 847291 Height: 64 inches (163 cm)",
+    "05_Pulmonary_Function_Tests.pdf#1:6": "Ordering MD: David Chen, MD Weight: 156 lbs (70.8 kg)",
+    "05_Pulmonary_Function_Tests.pdf#1:7": "Technician: Sarah Thompson, RPFT Race/Ethnicity: Caucasian",
+    "05_Pulmonary_Function_Tests.pdf#1:8": "SPIROMETRY Parameter Pre-BD Pred % Pred Post-BD % Pred % Change",
+    "05_Pulmonary_Function_Tests.pdf#1:9": "FVC (L) 2.38 3.05 78% 2.45 80% +3%",
+    "05_Pulmonary_Function_Tests.pdf#1:10": "FEV1 (L) 1.52 2.45 62% 1.61 66% +6%",
+    "05_Pulmonary_Function_Tests.pdf#1:11": "FEV1/FVC (%) 64% 80% 80% 66% 82% +2%",
+    "05_Pulmonary_Function_Tests.pdf#1:12": "FEF 25-75% (L/s) 0.92 2.18 42% 1.08 50% +17%",
+    "05_Pulmonary_Function_Tests.pdf#1:13": "PEF (L/s) 4.82 5.95 81% 5.12 86% +6%",
+    "05_Pulmonary_Function_Tests.pdf#1:14": "Pre-BD = Pre-bronchodilator; Post-BD = Post-bronchodilator (Albuterol 400mcg)",
+    "05_Pulmonary_Function_Tests.pdf#1:15": "LUNG VOLUMES (Plethysmography) Parameter Measured Predicted % Predicted Interpretation",
+    "05_Pulmonary_Function_Tests.pdf#1:16": "TLC (L) 5.82 5.45 107% Normal",
+    "05_Pulmonary_Function_Tests.pdf#1:17": "RV (L) 2.64 2.15 123% Elevated",
+    "05_Pulmonary_Function_Tests.pdf#1:18": "RV/TLC (%) 45% 39% 115% Elevated",
+    "05_Pulmonary_Function_Tests.pdf#1:19": "FRC (L) 3.45 2.85 121% Elevated",
+    "05_Pulmonary_Function_Tests.pdf#1:20": "IC (L) 2.37 2.60 91% Normal",
+    "05_Pulmonary_Function_Tests.pdf#1:21": "ERV (L) 0.81 0.70 116% Normal",
+    "05_Pulmonary_Function_Tests.pdf#1:22": "DIFFUSION CAPACITY Parameter Measured Predicted % Predicted Interpretation",
+    "05_Pulmonary_Function_Tests.pdf#1:23": "DLCO (mL/min/mmHg) 14.2 24.5 58% Moderately Reduced",
+    "05_Pulmonary_Function_Tests.pdf#1:24": "DLCO/VA 3.42 4.85 71% Mildly Reduced",
+    "05_Pulmonary_Function_Tests.pdf#1:25": "VA (L) 4.15 5.05 82% Normal",
+    "05_Pulmonary_Function_Tests.pdf#1:26": "DLCO corrected for hemoglobin (Hgb 13.8 g/dL)",
+    "05_Pulmonary_Function_Tests.pdf#1:27": "QUALITY ASSESSMENT: Acceptable and reproducible. Three acceptable FVC maneuvers obtained with <150mL variability between best two efforts. ATS/ERS criteria met.",
+    "05_Pulmonary_Function_Tests.pdf#1:28": "INTERPRETATION: 1. Moderate obstructive ventilatory defect (FEV1 62% predicted, FEV1/FVC 64%)",
+    "05_Pulmonary_Function_Tests.pdf#1:29": "2. Partial bronchodilator response - FEV1 improved 90mL (6%) post-bronchodilator, not meeting criteria for significant reversibility (>12% and >200mL)",
+    "05_Pulmonary_Function_Tests.pdf#2:1": "3. Air trapping - Elevated RV (123% predicted) and RV/TLC ratio (45%), consistent with obstructive physiology",
+    "05_Pulmonary_Function_Tests.pdf#2:2": "4. Moderately reduced diffusion capacity (DLCO 58% predicted) - May reflect emphysematous changes and/or pulmonary vascular component",
+    "05_Pulmonary_Function_Tests.pdf#2:3": "5. Normal total lung capacity - No evidence of restrictive defect",
+    "05_Pulmonary_Function_Tests.pdf#2:4": "OVERALL ASSESSMENT: Findings consistent with moderate COPD (GOLD Stage 2). The reduced diffusion capacity correlates with emphysema seen on CT imaging. From a pulmonary function standpoint, patient would tolerate bronchoscopic procedures. FEV1 >60% predicted suggests adequate respiratory reserve for general anesthesia with appropriate precautions.",
+    "05_Pulmonary_Function_Tests.pdf#2:5": "Interpreting Physician: David Chen, MD Pulmonary & Critical Care Medicine Board Certified - Pulmonary Disease",
+    "05_Pulmonary_Function_Tests.pdf#2:6": "Electronically Signed: 11/05/2025 3:45 PM Report ID: PFT-2025-847291"
+  },
+  "call_ids": [],
+  "observations": [
+    {
+      "kind": "calculated_age_check",
+      "detail": "Recorded age 72 differs from age 73 calculated from the documented birth and encounter dates. Another record explicitly gives age 73.",
+      "refs": [
+        "01_Prior_Auth_Request_Form.pdf#1:30",
+        "01_Prior_Auth_Request_Form.pdf#1:5",
+        "01_Prior_Auth_Request_Form.pdf#1:2",
+        "02_Clinical_Notes_H_and_P.pdf#1:6",
+        "02_Clinical_Notes_H_and_P.pdf#1:3",
+        "02_Clinical_Notes_H_and_P.pdf#1:4",
+        "03_CT_Chest_Report.pdf#1:8",
+        "03_CT_Chest_Report.pdf#1:4",
+        "05_Pulmonary_Function_Tests.pdf#1:4",
+        "05_Pulmonary_Function_Tests.pdf#1:3"
+      ]
+    },
+    {
+      "kind": "curated_source_review",
+      "detail": "Source review: the request gives the longest dimension as 18 mm. The CT gives both dimensions, 18 × 15 mm. These measurements are compatible.",
+      "refs": [
+        "01_Prior_Auth_Request_Form.pdf#1:31",
+        "03_CT_Chest_Report.pdf#1:11"
+      ]
+    },
+    {
+      "kind": "curated_source_review",
+      "detail": "Source review: the request uses “segment 2.” The consultation and chest CT both describe the posterior segment of the right upper lobe.",
+      "refs": [
+        "01_Prior_Auth_Request_Form.pdf#1:31",
+        "02_Clinical_Notes_H_and_P.pdf#1:6",
+        "03_CT_Chest_Report.pdf#1:11"
+      ]
+    }
+  ],
+  "reader_call_ids": {
+    "primary": [],
+    "verifier": []
+  },
+  "quote_restorations": {
+    "first": [],
+    "blind_review": []
+  },
+  "attachments": [
+    {
+      "filename": "01_Prior_Auth_Request_Form.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 2,
+      "readable_pages": [
+        1,
+        2
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "02_Clinical_Notes_H_and_P.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 4,
+      "readable_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "03_CT_Chest_Report.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 2,
+      "readable_pages": [
+        1,
+        2
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "04_Laboratory_Results.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 2,
+      "readable_pages": [
+        1,
+        2
+      ],
+      "page_issues": []
+    },
+    {
+      "filename": "05_Pulmonary_Function_Tests.pdf",
+      "status": "readable",
+      "detail": "All pages yielded searchable text.",
+      "page_count": 2,
+      "readable_pages": [
+        1,
+        2
+      ],
+      "page_issues": []
+    }
+  ],
+  "provenance": {
+    "type": "recorded_replay",
+    "description": "Offline replay of recorded GPT-6 assessments of these PDFs. Python verifies the sources and computes the recommendation.",
+    "model_ids": {
+      "primary": "gpt-6-luna",
+      "verifier": "gpt-6.2-sol"
+    },
+    "source_policy_version": "harel-evidence-v4.1",
+    "original_call_ids": [
+      1,
+      2
+    ],
+    "original_reader_call_ids": {
+      "primary": [
+        1
+      ],
+      "verifier": [
+        2
+      ]
+    },
+    "case_label": "Harel’s supplied case",
+    "input_sha256": {
+      "01_Prior_Auth_Request_Form.pdf": "8cc1adb3f261d1183e60672326f2cf4b8e561e4bb2eba322ca7321b47aa2c9de",
+      "02_Clinical_Notes_H_and_P.pdf": "db9222ca8acf389f6b946a6acf0ed563c7dc3c507364dd436e24546b0f47114a",
+      "03_CT_Chest_Report.pdf": "71071288f5b96f4bd06ff0d40cddc18467870c4039c7315737c4a996f878016d",
+      "04_Laboratory_Results.pdf": "15be6164506b8ecc441b14c12d056212c56762e805e93b62913a88bfb3315ed4",
+      "05_Pulmonary_Function_Tests.pdf": "d33254223980c8fc693701618dceab9fb0d4d86975dd570e3ab6cbe7d9ba5bd4"
+    }
+  }
+}

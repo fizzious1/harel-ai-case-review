@@ -1,0 +1,48 @@
+<dialog id="feedback-dialog" aria-labelledby="feedback-heading">
+  <form id="feedback-form">
+    <div class="dialog-head"><span class="eyebrow">Reviewer feedback</span><button type="button" id="dismiss" data-dismiss aria-label="Close feedback form">×</button></div>
+    <h2 id="feedback-heading">Correct this finding</h2>
+    <p id="feedback-context"></p>
+    <label for="observation">What did you find?</label>
+    <select id="observation" required>
+      <option value="confirmed">The finding is correct</option>
+      <option value="missed_evidence">The report missed evidence</option>
+      <option value="incorrect_citation">The citation is incorrect</option>
+      <option value="interpretation">I interpret the evidence differently</option>
+      <option value="missing_documentation">The records do not establish this finding</option>
+      <option value="other">Another issue</option>
+    </select>
+    <fieldset><legend>Where is the evidence?</legend>
+      <div class="source-modes">
+        <label><input type="radio" name="source-mode" value="indexed"> Indexed passage</label>
+        <label><input type="radio" name="source-mode" value="manual"> PDF location</label>
+        <label><input type="radio" name="source-mode" value="none"> No passage</label>
+      </div>
+      <div id="indexed-fields">
+        <label for="source-search">Search all passages</label>
+        <input type="search" id="source-search" placeholder="Document, page or words from the record">
+        <label for="source-picker">Matching passages</label><select id="source-picker"></select>
+        <blockquote id="picked-text"></blockquote>
+      </div>
+      <div id="manual-fields" hidden>
+        <label for="manual-doc">Source document</label><select id="manual-doc"></select>
+        <div class="field-pair"><div><label for="manual-page">Physical page</label><input type="number" id="manual-page" min="1" step="1"></div>
+        <div><label for="manual-line">Printed line or section (optional)</label><input id="manual-line"></div></div>
+        <label for="manual-quote">Exact words from the page</label><textarea id="manual-quote" rows="2"></textarea>
+      </div>
+    </fieldset>
+    <label id="correction-label" for="correction">What should the finding say?</label>
+    <textarea id="correction" rows="2"></textarea>
+    <label for="disposition">Your assessment of the case</label>
+    <select id="disposition" required>
+      <option value="not_assessed">I’m only reviewing this finding</option>
+      <option value="MANUAL_REVIEW">Recommend human review</option>
+      <option value="APPROVE">Recommend approval</option>
+      <option value="uncertain">Unsure</option>
+    </select>
+    <div class="dialog-foot"><button type="submit" class="solid">Confirm</button>
+      <button type="button" data-dismiss>Cancel</button>
+      <small>Confirm downloads a feedback file to this device.</small></div>
+  </form>
+</dialog>
+<div id="notice" class="toast" role="status" aria-live="polite"></div>
